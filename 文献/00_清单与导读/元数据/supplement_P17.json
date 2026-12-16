@@ -1,0 +1,149 @@
+{
+  "arxiv": "",
+  "short": "Subtask_Level_Memory",
+  "category": "04_经验反思与程序性记忆",
+  "title": "Structurally Aligned Subtask-Level Memory for Software Engineering Agents",
+  "authors": [
+    "Kangning Shen",
+    "Jingyuan Zhang",
+    "Chenxi Sun",
+    "Wencong Zeng",
+    "Yang Yue"
+  ],
+  "date": "2026",
+  "updated": "",
+  "venue": "ICML 2026",
+  "venue_source": "https://proceedings.mlr.press/v306/shen26ad.html",
+  "source": "https://proceedings.mlr.press/v306/shen26ad.html",
+  "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/shen26ad/shen26ad.pdf",
+  "local_file": "04_经验反思与程序性记忆/2026_Subtask_Level_Memory_P17.pdf",
+  "priority": "P1",
+  "note": "软件工程智能体的子任务粒度存储、检索和更新对齐",
+  "abstract": "Large Language Models (LLMs) have demonstrated significant potential as autonomous software engineering (SWE) agents. Recent work has further explored augmenting these agents with memory mechanisms to support long-horizon reasoning. However, these approaches typically operate at a coarse instance granularity, treating the entire problem-solving episode as the atomic unit of storage and retrieval. We empirically demonstrate that instance-level memory suffers from a fundamental granularity mismatch, resulting in misguided retrieval when tasks with similar surface descriptions require distinct reasoning logic at specific stages. To address this, we propose Structurally Aligned Subtask-Level Memory, a method that aligns memory storage, retrieval, and updating with the agent’s functional decomposition. Extensive experiments on SWE-bench Verified demonstrate that our method consistently outperforms both vanilla agents and strong instance-level memory baselines across diverse backbones, improving mean Pass@1 over the vanilla agent by +4.7 pp on average (e.g., +6.8 pp on Gemini 2.5 Pro). Performance gains grow with more interaction steps, showing that leveraging past experience benefits long-horizon reasoning in complex software engineering tasks.",
+  "metadata": {
+    "": [
+      "",
+      "IE=edge"
+    ],
+    "viewport": [
+      "width=device-width, initial-scale=1"
+    ],
+    "description": [
+      "Structurally Aligned Subtask-Level Memory for Software Engineering AgentsKangning Shen, Jingyuan Zhang, Chenxi Sun, Wencong Zeng, Yang Yu..."
+    ],
+    "citation_publisher": [
+      "PMLR"
+    ],
+    "citation_title": [
+      "Structurally Aligned Subtask-Level Memory for Software Engineering Agents"
+    ],
+    "citation_language": [
+      "en"
+    ],
+    "citation_abstract_html_url": [
+      "https://proceedings.mlr.press/v306/shen26ad.html"
+    ],
+    "citation_pdf_url": [
+      "https://raw.githubusercontent.com/mlresearch/v306/main/assets/shen26ad/shen26ad.pdf"
+    ],
+    "citation_firstpage": [
+      "111510"
+    ],
+    "citation_lastpage": [
+      "111521"
+    ],
+    "citation_author": [
+      "Kangning Shen",
+      "Jingyuan Zhang",
+      "Chenxi Sun",
+      "Wencong Zeng",
+      "Yang Yue"
+    ],
+    "citation_publication_date": [
+      "2026/09/29"
+    ],
+    "citation_inbook_title": [
+      "International Conference on Machine Learning"
+    ],
+    "citation_conference_title": [
+      "International Conference on Machine Learning"
+    ],
+    "citation_issn": [
+      "2640-3498"
+    ],
+    "twitter:card": [
+      "summary"
+    ],
+    "twitter:title": [
+      "Structurally Aligned Subtask-Level Memory for Software Engineering Agents"
+    ],
+    "twitter:site": [
+      "@MLResearchPress"
+    ],
+    "twitter:description": [
+      "Large Language Models (LLMs) have demonstrated significant potential as autonomous software engineering (SWE) agents. Recent work has further explored augmen..."
+    ],
+    "twitter:image": [
+      "https://proceedings.mlr.press/v306/assets/images/logo-pmlr.png"
+    ],
+    "twitter:image:alt": [
+      "PMLR Logo"
+    ],
+    "og:title": [
+      "Structurally Aligned Subtask-Level Memory for Software Engineering Agents"
+    ],
+    "og:description": [
+      "Large Language Models (LLMs) have demonstrated significant potential as autonomous software engineering (SWE) agents. Recent work has further explored augmenting these agents with memory mechanisms..."
+    ],
+    "og:type": [
+      "article"
+    ],
+    "article:published_time": [
+      "2026-09-29T00:00:00+00:00"
+    ],
+    "og:url": [
+      "https://proceedings.mlr.press/v306/shen26ad.html"
+    ],
+    "og:image": [
+      "https://proceedings.mlr.press/v306/assets/images/logo-pmlr.png"
+    ],
+    "og:site_name": [
+      "PMLR"
+    ]
+  },
+  "attempts": [
+    {
+      "url": "https://proceedings.mlr.press/v306/shen26ad.html",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/shen26ad/shen26ad.pdf",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "original_report_key": "P17",
+  "source_type": "conference",
+  "date_kind": "正式会议年份；原页面更细日期保留于metadata_date，不据此推断首发日期",
+  "version_note": "会议官方页面链接的公开全文；作者信息取自该页面",
+  "citation_metrics": null,
+  "status": "已下载并通过PDF解析",
+  "bytes": 4283375,
+  "sha256": "bea34bc4ae91ab75a2420c04b8c094181be4af051a6040a31f0501d97060b25a",
+  "comments": [],
+  "metadata_date": "2026/09/29",
+  "pages": 12,
+  "pdf_parse": "通过",
+  "pdf_eof": true,
+  "pdf_version_detected": [],
+  "id": "M069",
+  "translations": [
+    {
+      "provider": "doc2x",
+      "path": "翻译/02_doc2x/2026_Subtask_Level_Memory_P17.pdf_ot_dbdhpr491nqc73869e6g/2026_Subtask_Level_Memory_P17_translated.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/02_doc2x/2026_Subtask_Level_Memory_P17.pdf_ot_dbdhpr491nqc73869e6g/2026_Subtask_Level_Memory_P17_translated.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

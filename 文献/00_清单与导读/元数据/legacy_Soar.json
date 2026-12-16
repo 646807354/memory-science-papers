@@ -1,0 +1,49 @@
+{
+  "short": "Soar",
+  "title": "SOAR: An architecture for general intelligence",
+  "date": "1987",
+  "authors": [
+    "Laird, John E.",
+    "Newell, Allen",
+    "Rosenbloom, Paul S."
+  ],
+  "venue": "Artificial Intelligence 1987",
+  "priority": "P1",
+  "note": "认知架构历史起点之一；工作记忆、长期知识与组块学习，不宣称是全部智能体记忆的唯一开山之作",
+  "source": "https://doi.org/10.1016/0004-3702(87)90050-6",
+  "pdf_url": "https://ndownloader.figshare.com/files/12112646",
+  "category": "01_历史基础与神经记忆",
+  "arxiv": "",
+  "updated": "",
+  "abstract": "",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [],
+  "attempts": [
+    {
+      "url": "https://iiif.library.cmu.edu/file/Newell_box00016_fld01182_doc0001/Newell_box00016_fld01182_doc0001.pdf",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "local_file": "01_历史基础与神经记忆/1987_Soar.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 7371174,
+  "sha256": "e4d4b083844fa4f871494233c6c7857488abf0f04190a65efcaccfece629ab3e",
+  "pdf_eof": true,
+  "pages": 75,
+  "pdf_parse": "通过",
+  "venue_source": "https://doi.org/10.1016/0004-3702(87)90050-6",
+  "citation_metrics": null,
+  "version_note": "CMU存档的1987年作者技术报告AIP-9，与期刊论文对应；扫描件含前置页",
+  "pdf_version_detected": [],
+  "id": "M001",
+  "translations": [
+    {
+      "provider": "doc2x",
+      "path": "翻译/02_doc2x/1987_Soar.pdf_ot_dbdh4milb0pc73fr6bm0/1987_Soar_translated.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/02_doc2x/1987_Soar.pdf_ot_dbdh4milb0pc73fr6bm0/1987_Soar_translated.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

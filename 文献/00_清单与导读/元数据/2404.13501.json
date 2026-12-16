@@ -1,0 +1,86 @@
+{
+  "category": "08_综述",
+  "arxiv": "2404.13501",
+  "short": "Memory_Mechanism_Survey",
+  "venue": "ACM TOIS 2025",
+  "note": "较早系统综述；适合追溯2023至2024文献",
+  "priority": "P0",
+  "source": "https://arxiv.org/abs/2404.13501",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "A Survey on the Memory Mechanism of Large Language Model based Agents"
+    ],
+    "citation_author": [
+      "Zhang, Zeyu",
+      "Bo, Xiaohe",
+      "Ma, Chen",
+      "Li, Rui",
+      "Chen, Xu",
+      "Dai, Quanyu",
+      "Zhu, Jieming",
+      "Dong, Zhenhua",
+      "Wen, Ji-Rong"
+    ],
+    "citation_date": [
+      "2024/04/21"
+    ],
+    "citation_online_date": [
+      "2024/04/21"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2404.13501"
+    ],
+    "citation_arxiv_id": [
+      "2404.13501"
+    ],
+    "citation_abstract": [
+      "Large language model (LLM) based agents have recently attracted much attention from the research and industry communities. Compared with original LLMs, LLM-based agents are featured in their self-evolving capability, which is the basis for solving real-world problems that need long-term and complex agent-environment interactions. The key component to support agent-environment interactions is the memory of the agents. While previous studies have proposed many promising memory mechanisms, they are scattered in different papers, and there lacks a systematical review to summarize and compare these works from a holistic perspective, failing to abstract common and effective designing patterns for inspiring future studies. To bridge this gap, in this paper, we propose a comprehensive survey on the memory mechanism of LLM-based agents. In specific, we first discuss ''what is'' and ''why do we need'' the memory in LLM-based agents. Then, we systematically review previous studies on how to design and evaluate the memory module. In addition, we also present many agent applications, where the memory module plays an important role. At last, we analyze the limitations of existing work and show important future directions. To keep up with the latest advances in this field, we create a repository at \\url{https://github.com/nuster1128/LLM_Agent_Memory_Survey}."
+    ]
+  },
+  "title": "A Survey on the Memory Mechanism of Large Language Model based Agents",
+  "authors": [
+    "Zhang, Zeyu",
+    "Bo, Xiaohe",
+    "Ma, Chen",
+    "Li, Rui",
+    "Chen, Xu",
+    "Dai, Quanyu",
+    "Zhu, Jieming",
+    "Dong, Zhenhua",
+    "Wen, Ji-Rong"
+  ],
+  "date": "2024/04/21",
+  "updated": "2024/04/21",
+  "abstract": "Large language model (LLM) based agents have recently attracted much attention from the research and industry communities. Compared with original LLMs, LLM-based agents are featured in their self-evolving capability, which is the basis for solving real-world problems that need long-term and complex agent-environment interactions. The key component to support agent-environment interactions is the memory of the agents. While previous studies have proposed many promising memory mechanisms, they are scattered in different papers, and there lacks a systematical review to summarize and compare these works from a holistic perspective, failing to abstract common and effective designing patterns for inspiring future studies. To bridge this gap, in this paper, we propose a comprehensive survey on the memory mechanism of LLM-based agents. In specific, we first discuss ''what is'' and ''why do we need'' the memory in LLM-based agents. Then, we systematically review previous studies on how to design and evaluate the memory module. In addition, we also present many agent applications, where the memory module plays an important role. At last, we analyze the limitations of existing work and show important future directions. To keep up with the latest advances in this field, we create a repository at \\url{https://github.com/nuster1128/LLM_Agent_Memory_Survey}.",
+  "comments": [
+    "39 pages, 5 figures, 4 tables"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2404.13501",
+  "local_file": "08_综述/2024_Memory_Mechanism_Survey_2404.13501.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 2040345,
+  "sha256": "aae2f9537f748f30f0ca59fd66c499b7df7bdb199d24ce43cab0a6170f7dceef",
+  "pdf_eof": true,
+  "venue_source": "https://doi.org/10.1145/3748302",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 39,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2404.13501v1"
+  ],
+  "id": "M053",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M053_Memory_Mechanism_Survey_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M053_Memory_Mechanism_Survey_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

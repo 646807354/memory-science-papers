@@ -1,0 +1,49 @@
+JUST-IN-TIMEAGENTMEMORY WITHRUNTIME
+AGENTICRESEARCH
+Bingyu Yan1, Chaofan Li1, Hongjin Qian1,2, Shuqi Lu1, Chaozhuo Li1, Zheng Liu1,3∗
+1 Beijing Academy of Artificial Intelligence
+2 Peking University
+3 Hong Kong Polytechnic University
+{zhengliu1026}@gmail.com
+ABSTRACT
+Memory is critical for AI agents. Many existing agent-memory systems follow an
+Ahead-of-Time (AOT) design, constructing memory before a specific request ar-
+rives. While this reduces online serving cost, such request-agnostic memory con-
+struction can discard fine-grained information that later becomes important. To
+address this limitation, we propose Just-In-Time Agent Memory (JAM), a train-
+able framework for query-conditioned context construction at runtime. A Mem-
+orizer preserves complete raw histories in a hierarchical page-store with compact
+navigational summaries, while a Researcher iteratively retrieves, inspects, and
+integrates evidence for each request. To train these memory-use behaviors, we
+introduce Memory-Gym, an evidence-grounded data synthesis pipeline covering
+nine task types across six domains, and optimize the Researcher through verified-
+trajectory supervised fine-tuning followed by Hint-guided Group Relative Policy
+Optimization. We demonstrate the effectiveness of JAM across a variety of bench-
+marks on agent memory and long-context processing, where it achieves stronger
+task performance than AOT-style memory systems while remaining substantially
+more efficient than prior trained agentic memory approaches. To support repro-
+ducibility and future research, we release our anonymized source code athttps:
+//github.com/VectorSpaceLab/general-agentic-memory.
+1 INTRODUCTION
+Recent progress in large language models (LLMs) has accelerated the development of AI agents ca-
+pable of carrying out increasingly complex workflows, such as deep research, software engineering,
+and other multi-stage applications Huang et al. (2025); He et al. (2025). Such workflows continu-
+ously produce long and evolving histories of observations, reasoning traces, and interactions, making
+agent memory essential for constructing the context needed by downstream tasks Hu et al. (2025).
+Existing agent memory systems often follow an Ahead-of-Time (AOT) design philosophy. They
+compress or organize raw histories before any concrete request arrives, producing pre-constructed
+memories such as summaries or memory notes Xu et al. (2025); Kang et al. (2025); Fang et al.
+(2025). Although this request-agnostic preprocessing reduces online serving cost, it can discard
+fine-grained details and cross-session dependencies that may later become crucial. Such information
+loss is particularly problematic when task-relevant evidence is dispersed across large, evolving, and
+temporally interdependent histories, rather than contained in a single retrievable passage Maharana
+et al. (2024); Wu et al. (2024). Consequently, fixed retrieval or summarization pipelines struggle to
+assemble the query-specific context needed for downstream reasoning.
+These limitations suggest that agent memory should not be viewed merely as storing past infor-
+mation, but as constructing query-relevant context at runtime. We therefore proposeJust-In-Time
+Agent Memory (JAM), a dual-component framework that follows a Just-In-Time (JIT) design phi-
+losophy. Instead of relying on fully pre-compiled memory, JAM separates offline memory organiza-
+tion from runtime memory construction. During the offline stage, aMemorizerpreserves complete
+∗Project lead
+1
+arXiv:2609.34385v1  [cs.CL]  28 Sep 2026

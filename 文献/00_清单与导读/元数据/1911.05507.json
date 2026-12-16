@@ -1,0 +1,76 @@
+{
+  "category": "02_检索与长上下文技术基础",
+  "arxiv": "1911.05507",
+  "short": "Compressive_Transformer",
+  "venue": "ICLR 2020",
+  "note": "压缩旧激活形成多层时间记忆",
+  "priority": "P2",
+  "source": "https://arxiv.org/abs/1911.05507",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Compressive Transformers for Long-Range Sequence Modelling"
+    ],
+    "citation_author": [
+      "Rae, Jack W.",
+      "Potapenko, Anna",
+      "Jayakumar, Siddhant M.",
+      "Lillicrap, Timothy P."
+    ],
+    "citation_date": [
+      "2019/11/13"
+    ],
+    "citation_online_date": [
+      "2019/11/13"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/1911.05507"
+    ],
+    "citation_arxiv_id": [
+      "1911.05507"
+    ],
+    "citation_abstract": [
+      "We present the Compressive Transformer, an attentive sequence model which compresses past memories for long-range sequence learning. We find the Compressive Transformer obtains state-of-the-art language modelling results in the WikiText-103 and Enwik8 benchmarks, achieving 17.1 ppl and 0.97 bpc respectively. We also find it can model high-frequency speech effectively and can be used as a memory mechanism for RL, demonstrated on an object matching task. To promote the domain of long-range sequence learning, we propose a new open-vocabulary language modelling benchmark derived from books, PG-19."
+    ]
+  },
+  "title": "Compressive Transformers for Long-Range Sequence Modelling",
+  "authors": [
+    "Rae, Jack W.",
+    "Potapenko, Anna",
+    "Jayakumar, Siddhant M.",
+    "Lillicrap, Timothy P."
+  ],
+  "date": "2019/11/13",
+  "updated": "2019/11/13",
+  "abstract": "We present the Compressive Transformer, an attentive sequence model which compresses past memories for long-range sequence learning. We find the Compressive Transformer obtains state-of-the-art language modelling results in the WikiText-103 and Enwik8 benchmarks, achieving 17.1 ppl and 0.97 bpc respectively. We also find it can model high-frequency speech effectively and can be used as a memory mechanism for RL, demonstrated on an object matching task. To promote the domain of long-range sequence learning, we propose a new open-vocabulary language modelling benchmark derived from books, PG-19.",
+  "comments": [
+    "19 pages, 6 figures, 10 tables"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/1911.05507",
+  "local_file": "02_检索与长上下文技术基础/2019_Compressive_Transformer_1911.05507.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 584093,
+  "sha256": "0c650936864a36739c8c34f4860e64fa01ab146c21494e0ebd3a701b4f608768",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/1911.05507",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 19,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "1911.05507v1"
+  ],
+  "id": "M012",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M012_Compressive_Transformer_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M012_Compressive_Transformer_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

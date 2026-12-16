@@ -1,0 +1,93 @@
+{
+  "category": "06_学习式记忆管理",
+  "arxiv": "2507.02259",
+  "short": "MemAgent_2025",
+  "venue": "ICLR 2026 Oral",
+  "note": "分段阅读及RL训练的覆写记忆；勿与2026同名论文混淆",
+  "priority": "P0",
+  "source": "https://arxiv.org/abs/2507.02259",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent"
+    ],
+    "citation_author": [
+      "Yu, Hongli",
+      "Chen, Tinghong",
+      "Feng, Jiangtao",
+      "Chen, Jiangjie",
+      "Dai, Weinan",
+      "Yu, Qiying",
+      "Zhang, Ya-Qin",
+      "Ma, Wei-Ying",
+      "Liu, Jingjing",
+      "Wang, Mingxuan",
+      "Zhou, Hao"
+    ],
+    "citation_date": [
+      "2025/07/03"
+    ],
+    "citation_online_date": [
+      "2026/07/29"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2507.02259"
+    ],
+    "citation_arxiv_id": [
+      "2507.02259"
+    ],
+    "citation_abstract": [
+      "Despite improvements by length extrapolation, efficient attention and memory modules, handling infinitely long documents with linear complexity without performance degradation during extrapolation remains the ultimate challenge in long-text processing. We directly optimize for long-text tasks in an end-to-end fashion and introduce a novel agent workflow, MemAgent, which reads text in segments and updates the memory using an overwrite strategy. We extend the DAPO algorithm to facilitate training via independent-context multi-conversation generation. MemAgent has demonstrated superb long-context capabilities, being able to extrapolate from an 8K context trained on 32K text to a 3.5M QA task with performance loss < 5% and achieves 95%+ in 512K RULER test."
+    ]
+  },
+  "title": "MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent",
+  "authors": [
+    "Yu, Hongli",
+    "Chen, Tinghong",
+    "Feng, Jiangtao",
+    "Chen, Jiangjie",
+    "Dai, Weinan",
+    "Yu, Qiying",
+    "Zhang, Ya-Qin",
+    "Ma, Wei-Ying",
+    "Liu, Jingjing",
+    "Wang, Mingxuan",
+    "Zhou, Hao"
+  ],
+  "date": "2025/07/03",
+  "updated": "2026/07/29",
+  "abstract": "Despite improvements by length extrapolation, efficient attention and memory modules, handling infinitely long documents with linear complexity without performance degradation during extrapolation remains the ultimate challenge in long-text processing. We directly optimize for long-text tasks in an end-to-end fashion and introduce a novel agent workflow, MemAgent, which reads text in segments and updates the memory using an overwrite strategy. We extend the DAPO algorithm to facilitate training via independent-context multi-conversation generation. MemAgent has demonstrated superb long-context capabilities, being able to extrapolate from an 8K context trained on 32K text to a 3.5M QA task with performance loss < 5% and achieves 95%+ in 512K RULER test.",
+  "comments": [
+    "Accepted to ICLR 2026 as an Oral presentation. OpenReview: <a href=\"https://openreview.net/forum?id=k5nIOvYGCL\" rel=\"external noopener nofollow\" class=\"link-external link-https\">this https URL</a> Project page: <a href=\"https://memagent-sialab.github.io/\" rel=\"external noopener nofollow\" class=\"link-external link-https\">this https URL</a>"
+  ],
+  "journal_ref": [
+    "International Conference on Learning Representations (ICLR), 2026"
+  ],
+  "versions": [
+    "1",
+    "2"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2507.02259",
+  "local_file": "06_学习式记忆管理/2025_MemAgent_2025_2507.02259.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 6085243,
+  "sha256": "690330cb239650f620b68b4b286d1ba6866bebb7d9291863bdf807cb94388322",
+  "pdf_eof": true,
+  "venue_source": "https://openreview.net/forum?id=k5nIOvYGCL",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 29,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2507.02259v2"
+  ],
+  "id": "M045",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M045_MemAgent_2025_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M045_MemAgent_2025_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

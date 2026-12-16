@@ -1,0 +1,84 @@
+{
+  "category": "02_检索与长上下文技术基础",
+  "arxiv": "2307.03172",
+  "short": "Lost_in_the_Middle",
+  "venue": "TACL 2024",
+  "note": "长上下文中的位置偏差；必须考虑的评测基线",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2307.03172",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Lost in the Middle: How Language Models Use Long Contexts"
+    ],
+    "citation_author": [
+      "Liu, Nelson F.",
+      "Lin, Kevin",
+      "Hewitt, John",
+      "Paranjape, Ashwin",
+      "Bevilacqua, Michele",
+      "Petroni, Fabio",
+      "Liang, Percy"
+    ],
+    "citation_date": [
+      "2023/07/06"
+    ],
+    "citation_online_date": [
+      "2023/11/20"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2307.03172"
+    ],
+    "citation_arxiv_id": [
+      "2307.03172"
+    ],
+    "citation_abstract": [
+      "While recent language models have the ability to take long contexts as input, relatively little is known about how well they use longer context. We analyze the performance of language models on two tasks that require identifying relevant information in their input contexts: multi-document question answering and key-value retrieval. We find that performance can degrade significantly when changing the position of relevant information, indicating that current language models do not robustly make use of information in long input contexts. In particular, we observe that performance is often highest when relevant information occurs at the beginning or end of the input context, and significantly degrades when models must access relevant information in the middle of long contexts, even for explicitly long-context models. Our analysis provides a better understanding of how language models use their input context and provides new evaluation protocols for future long-context language models."
+    ]
+  },
+  "title": "Lost in the Middle: How Language Models Use Long Contexts",
+  "authors": [
+    "Liu, Nelson F.",
+    "Lin, Kevin",
+    "Hewitt, John",
+    "Paranjape, Ashwin",
+    "Bevilacqua, Michele",
+    "Petroni, Fabio",
+    "Liang, Percy"
+  ],
+  "date": "2023/07/06",
+  "updated": "2023/11/20",
+  "abstract": "While recent language models have the ability to take long contexts as input, relatively little is known about how well they use longer context. We analyze the performance of language models on two tasks that require identifying relevant information in their input contexts: multi-document question answering and key-value retrieval. We find that performance can degrade significantly when changing the position of relevant information, indicating that current language models do not robustly make use of information in long input contexts. In particular, we observe that performance is often highest when relevant information occurs at the beginning or end of the input context, and significantly degrades when models must access relevant information in the middle of long contexts, even for explicitly long-context models. Our analysis provides a better understanding of how language models use their input context and provides new evaluation protocols for future long-context language models.",
+  "comments": [
+    "18 pages, 16 figures. Accepted for publication in Transactions of the Association for Computational Linguistics (TACL), 2023"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2",
+    "3"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2307.03172",
+  "local_file": "02_检索与长上下文技术基础/2023_Lost_in_the_Middle_2307.03172.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 747542,
+  "sha256": "653b29619eae2ae4b361d7bdcdc06db4bedcb1b0eabe31814036beca8c1af0b1",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2307.03172",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 18,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2307.03172v3"
+  ],
+  "id": "M016",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M016_Lost_in_the_Middle_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M016_Lost_in_the_Middle_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

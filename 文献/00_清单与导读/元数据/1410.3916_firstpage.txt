@@ -1,0 +1,46 @@
+arXiv:1410.3916v11  [cs.AI]  29 Nov 2015
+Published as a conference paper at ICLR 2015
+MEMORY NETWORKS
+Jason Weston, Sumit Chopra & Antoine Bordes
+Facebook AI Research
+770 Broadway
+New York, USA
+{jase,spchopra,abordes}@fb.com
+ABSTRACT
+We describe a new class of learning models called memory networks . Memory
+networks reason with inference components combined with a l ong-term memory
+component; they learn how to use these jointly. The long-ter m memory can be
+read and written to, with the goal of using it for prediction. We investigate these
+models in the context of question answering (QA) where the lo ng-term mem-
+ory effectively acts as a (dynamic) knowledge base, and the o utput is a textual
+response. We evaluate them on a large-scale QA task, and a sma ller, but more
+complex, toy task generated from a simulated world. In the la tter, we show the
+reasoning power of such models by chaining multiple supporting sentences to an-
+swer questions that require understanding the intension of verbs.
+1 I NTRODUCTION
+Most machine learning models lack an easy way to read and writ e to part of a (potentially very
+large) long-term memory component, and to combine this seam lessly with inference. Hence, they
+do not take advantage of one of the great assets of a modern day computer. For example, consider
+the task of being told a set of facts or a story, and then having to answer questions on that subject.
+In principle this could be achieved by a language modeler such as a recurrent neural network (RNN)
+(Mikolov et al., 2010; Hochreiter & Schmidhuber, 1997) as th ese models are trained to predict the
+next (set of) word(s) to output after having read a stream of w ords. However, their memory (en-
+coded by hidden states and weights) is typically too small, a nd is not compartmentalized enough
+to accurately remember facts from the past (knowledge is com pressed into dense vectors). RNNs
+are known to have difﬁculty in performing memorization, for example the simple copying task of
+outputting the same input sequence they have just read (Zaremba & Sutskever, 2014). The situation
+is similar for other tasks, e.g., in the vision and audio doma ins a long term memory is required to
+watch a movie and answer questions about it.
+In this work, we introduce a class of models called memory net works that attempt to rectify this
+problem. The central idea is to combine the successful learning strategies developed in the machine
+learning literature for inference with a memory component t hat can be read and written to. The
+model is then trained to learn how to operate effectively with the memory component. We introduce
+the general framework in Section 2, and present a speciﬁc imp lementation in the text domain for
+the task of question answering in Section 3. We discuss relat ed work in Section 4, describe our
+experiments in 5, and ﬁnally conclude in Section 6.
+2 M EMORY NETWORKS
+A memory network consists of a memory m (an array of objects1 indexed by mi) and four (poten-
+tially learned) components I, G, O and R as follows:
+I: (input feature map) – converts the incoming input to the in ternal feature representation.
+1For example an array of vectors or an array of strings.
+1

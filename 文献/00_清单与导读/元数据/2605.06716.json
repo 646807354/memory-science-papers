@@ -1,0 +1,86 @@
+{
+  "category": "08_综述",
+  "arxiv": "2605.06716",
+  "short": "Storage_to_Experience",
+  "venue": "Findings of ACL 2026",
+  "note": "轨迹保存、反思和经验抽象；Findings单独标注",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2605.06716",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms"
+    ],
+    "citation_author": [
+      "Luo, Jinghao",
+      "Tian, Yuchen",
+      "Cao, Chuxue",
+      "Luo, Ziyang",
+      "Lin, Hongzhan",
+      "Li, Kaixin",
+      "Kong, Chuyi",
+      "Yang, Ruichao",
+      "Ma, Jing"
+    ],
+    "citation_date": [
+      "2026/05/07"
+    ],
+    "citation_online_date": [
+      "2026/05/07"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2605.06716"
+    ],
+    "citation_arxiv_id": [
+      "2605.06716"
+    ],
+    "citation_abstract": [
+      "Large Language Model (LLM)-based agents have fundamentally reshaped artificial intelligence by integrating external tools and planning capabilities. While memory mechanisms have emerged as the architectural cornerstone of these systems, current research remains fragmented, oscillating between operating system engineering and cognitive science. This theoretical divide prevents a unified view of technological synthesis and a coherent evolutionary perspective. To bridge this gap, this survey proposes a novel evolutionary framework for LLM agent memory mechanisms, formalizing the development process into three stages: Storage (trajectory preservation), Reflection (trajectory refinement), and Experience (trajectory abstraction). We first formally define these three stages before analyzing the three core drivers of this evolution: the necessity for long-range consistency, the challenges in dynamic environments, and the ultimate goal of continual learning. Furthermore, we specifically explore two transformative mechanisms in the frontier Experience stage: proactive exploration and cross-trajectory abstraction. By synthesizing these disparate views, this work offers robust design principles and a clear roadmap for the development of next-generation LLM agents."
+    ]
+  },
+  "title": "From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms",
+  "authors": [
+    "Luo, Jinghao",
+    "Tian, Yuchen",
+    "Cao, Chuxue",
+    "Luo, Ziyang",
+    "Lin, Hongzhan",
+    "Li, Kaixin",
+    "Kong, Chuyi",
+    "Yang, Ruichao",
+    "Ma, Jing"
+  ],
+  "date": "2026/05/07",
+  "updated": "2026/05/07",
+  "abstract": "Large Language Model (LLM)-based agents have fundamentally reshaped artificial intelligence by integrating external tools and planning capabilities. While memory mechanisms have emerged as the architectural cornerstone of these systems, current research remains fragmented, oscillating between operating system engineering and cognitive science. This theoretical divide prevents a unified view of technological synthesis and a coherent evolutionary perspective. To bridge this gap, this survey proposes a novel evolutionary framework for LLM agent memory mechanisms, formalizing the development process into three stages: Storage (trajectory preservation), Reflection (trajectory refinement), and Experience (trajectory abstraction). We first formally define these three stages before analyzing the three core drivers of this evolution: the necessity for long-range consistency, the challenges in dynamic environments, and the ultimate goal of continual learning. Furthermore, we specifically explore two transformative mechanisms in the frontier Experience stage: proactive exploration and cross-trajectory abstraction. By synthesizing these disparate views, this work offers robust design principles and a clear roadmap for the development of next-generation LLM agents.",
+  "comments": [
+    "Accepted by ACL 2026 Findings"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2605.06716",
+  "local_file": "08_综述/2026_Storage_to_Experience_2605.06716.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 1152256,
+  "sha256": "7d682f57992ca059e499a655b4d90b0f3233cfd57dc0992e122b052d17a9b714",
+  "pdf_eof": true,
+  "venue_source": "https://aclanthology.org/2026.findings-acl.2069/",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 31,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2605.06716v1"
+  ],
+  "id": "M057",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M057_Storage_to_Experience_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M057_Storage_to_Experience_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

@@ -1,0 +1,76 @@
+{
+  "category": "02_检索与长上下文技术基础",
+  "arxiv": "2203.08913",
+  "short": "Memorizing_Transformers",
+  "venue": "ICLR 2022",
+  "note": "近邻检索历史激活；模型级外部记忆",
+  "priority": "P2",
+  "source": "https://arxiv.org/abs/2203.08913",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Memorizing Transformers"
+    ],
+    "citation_author": [
+      "Wu, Yuhuai",
+      "Rabe, Markus N.",
+      "Hutchins, DeLesley",
+      "Szegedy, Christian"
+    ],
+    "citation_date": [
+      "2022/03/16"
+    ],
+    "citation_online_date": [
+      "2022/03/16"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2203.08913"
+    ],
+    "citation_arxiv_id": [
+      "2203.08913"
+    ],
+    "citation_abstract": [
+      "Language models typically need to be trained or finetuned in order to acquire new knowledge, which involves updating their weights. We instead envision language models that can simply read and memorize new data at inference time, thus acquiring new knowledge immediately. In this work, we extend language models with the ability to memorize the internal representations of past inputs. We demonstrate that an approximate kNN lookup into a non-differentiable memory of recent (key, value) pairs improves language modeling across various benchmarks and tasks, including generic webtext (C4), math papers (arXiv), books (PG-19), code (Github), as well as formal theorems (Isabelle). We show that the performance steadily improves when we increase the size of memory up to 262K tokens. On benchmarks including code and mathematics, we find that the model is capable of making use of newly defined functions and theorems during test time."
+    ]
+  },
+  "title": "Memorizing Transformers",
+  "authors": [
+    "Wu, Yuhuai",
+    "Rabe, Markus N.",
+    "Hutchins, DeLesley",
+    "Szegedy, Christian"
+  ],
+  "date": "2022/03/16",
+  "updated": "2022/03/16",
+  "abstract": "Language models typically need to be trained or finetuned in order to acquire new knowledge, which involves updating their weights. We instead envision language models that can simply read and memorize new data at inference time, thus acquiring new knowledge immediately. In this work, we extend language models with the ability to memorize the internal representations of past inputs. We demonstrate that an approximate kNN lookup into a non-differentiable memory of recent (key, value) pairs improves language modeling across various benchmarks and tasks, including generic webtext (C4), math papers (arXiv), books (PG-19), code (Github), as well as formal theorems (Isabelle). We show that the performance steadily improves when we increase the size of memory up to 262K tokens. On benchmarks including code and mathematics, we find that the model is capable of making use of newly defined functions and theorems during test time.",
+  "comments": [
+    "Published as a conference paper at ICLR 2022 (spotlight)"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2203.08913",
+  "local_file": "02_检索与长上下文技术基础/2022_Memorizing_Transformers_2203.08913.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 1047591,
+  "sha256": "757462f39eb2b305a30738c6e96c5c3b8fb94a77f67284d900419607f14ae065",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2203.08913",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 19,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2203.08913v1"
+  ],
+  "id": "M014",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M014_Memorizing_Transformers_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M014_Memorizing_Transformers_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

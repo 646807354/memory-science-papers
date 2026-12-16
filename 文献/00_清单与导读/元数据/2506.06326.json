@@ -1,0 +1,74 @@
+{
+  "category": "05_长期结构化记忆系统",
+  "arxiv": "2506.06326",
+  "short": "MemoryOS",
+  "venue": "EMNLP 2025",
+  "note": "短期、中期和长期个人记忆的分层管理",
+  "priority": "P0",
+  "source": "https://arxiv.org/abs/2506.06326",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Memory OS of AI Agent"
+    ],
+    "citation_author": [
+      "Kang, Jiazheng",
+      "Ji, Mingming",
+      "Zhao, Zhe",
+      "Bai, Ting"
+    ],
+    "citation_date": [
+      "2025/05/30"
+    ],
+    "citation_online_date": [
+      "2025/05/30"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2506.06326"
+    ],
+    "citation_arxiv_id": [
+      "2506.06326"
+    ],
+    "citation_abstract": [
+      "Large Language Models (LLMs) face a crucial challenge from fixed context windows and inadequate memory management, leading to a severe shortage of long-term memory capabilities and limited personalization in the interactive experience with AI agents. To overcome this challenge, we innovatively propose a Memory Operating System, i.e., MemoryOS, to achieve comprehensive and efficient memory management for AI agents. Inspired by the memory management principles in operating systems, MemoryOS designs a hierarchical storage architecture and consists of four key modules: Memory Storage, Updating, Retrieval, and Generation. Specifically, the architecture comprises three levels of storage units: short-term memory, mid-term memory, and long-term personal memory. Key operations within MemoryOS include dynamic updates between storage units: short-term to mid-term updates follow a dialogue-chain-based FIFO principle, while mid-term to long-term updates use a segmented page organization strategy. Our pioneering MemoryOS enables hierarchical memory integration and dynamic updating. Extensive experiments on the LoCoMo benchmark show an average improvement of 49.11% on F1 and 46.18% on BLEU-1 over the baselines on GPT-4o-mini, showing contextual coherence and personalized memory retention in long conversations. The implementation code is open-sourced at https://github.com/BAI-LAB/MemoryOS."
+    ]
+  },
+  "title": "Memory OS of AI Agent",
+  "authors": [
+    "Kang, Jiazheng",
+    "Ji, Mingming",
+    "Zhao, Zhe",
+    "Bai, Ting"
+  ],
+  "date": "2025/05/30",
+  "updated": "2025/05/30",
+  "abstract": "Large Language Models (LLMs) face a crucial challenge from fixed context windows and inadequate memory management, leading to a severe shortage of long-term memory capabilities and limited personalization in the interactive experience with AI agents. To overcome this challenge, we innovatively propose a Memory Operating System, i.e., MemoryOS, to achieve comprehensive and efficient memory management for AI agents. Inspired by the memory management principles in operating systems, MemoryOS designs a hierarchical storage architecture and consists of four key modules: Memory Storage, Updating, Retrieval, and Generation. Specifically, the architecture comprises three levels of storage units: short-term memory, mid-term memory, and long-term personal memory. Key operations within MemoryOS include dynamic updates between storage units: short-term to mid-term updates follow a dialogue-chain-based FIFO principle, while mid-term to long-term updates use a segmented page organization strategy. Our pioneering MemoryOS enables hierarchical memory integration and dynamic updating. Extensive experiments on the LoCoMo benchmark show an average improvement of 49.11% on F1 and 46.18% on BLEU-1 over the baselines on GPT-4o-mini, showing contextual coherence and personalized memory retention in long conversations. The implementation code is open-sourced at https://github.com/BAI-LAB/MemoryOS.",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2506.06326",
+  "local_file": "05_长期结构化记忆系统/2025_MemoryOS_2506.06326.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 849565,
+  "sha256": "4b3cbeb6a94d6b5a996f7bbeabe651929fbf7dd15a5e00cd28e728530d9ff730",
+  "pdf_eof": true,
+  "venue_source": "https://aclanthology.org/2025.emnlp-main.1318/",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 9,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2506.06326v1"
+  ],
+  "id": "M040",
+  "translations": [
+    {
+      "provider": "doc2x",
+      "path": "翻译/02_doc2x/2025_MemoryOS_2506.06326.pdf_ot_dbdh6k2lb0pc73aja55g/2025_MemoryOS_2506.06326_translated.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/02_doc2x/2025_MemoryOS_2506.06326.pdf_ot_dbdh6k2lb0pc73aja55g/2025_MemoryOS_2506.06326_translated.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

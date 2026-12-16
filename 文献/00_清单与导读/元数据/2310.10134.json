@@ -1,0 +1,84 @@
+{
+  "category": "04_经验反思与程序性记忆",
+  "arxiv": "2310.10134",
+  "short": "CLIN",
+  "venue": "COLM 2024",
+  "note": "跨任务增量学习与因果经验记忆",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2310.10134",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization"
+    ],
+    "citation_author": [
+      "Majumder, Bodhisattwa Prasad",
+      "Mishra, Bhavana Dalvi",
+      "Jansen, Peter",
+      "Tafjord, Oyvind",
+      "Tandon, Niket",
+      "Zhang, Li",
+      "Callison-Burch, Chris",
+      "Clark, Peter"
+    ],
+    "citation_date": [
+      "2023/10/16"
+    ],
+    "citation_online_date": [
+      "2023/10/16"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2310.10134"
+    ],
+    "citation_arxiv_id": [
+      "2310.10134"
+    ],
+    "citation_abstract": [
+      "Language agents have shown some ability to interact with an external environment, e.g., a virtual world such as ScienceWorld, to perform complex tasks, e.g., growing a plant, without the startup costs of reinforcement learning. However, despite their zero-shot capabilities, these agents to date do not continually improve over time beyond performance refinement on a specific task. Here we present CLIN, the first language-based agent to achieve this, so that it continually improves over multiple trials, including when both the environment and task are varied, and without requiring parameter updates. Our approach is to use a persistent, dynamic, textual memory centered on causal abstractions (rather than general \"helpful hints\") that is regularly updated after each trial so that the agent gradually learns useful knowledge for new trials. In the ScienceWorld benchmark, CLIN is able to continually improve on repeated trials on the same task and environment, outperforming state-of-the-art reflective language agents like Reflexion by 23 absolute points. CLIN can also transfer its learning to new environments (or new tasks), improving its zero-shot performance by 4 points (13 for new tasks) and can further improve performance there through continual memory updates, enhancing performance by an additional 17 points (7 for new tasks). This suggests a new architecture for agents built on frozen models that can still continually and rapidly improve over time."
+    ]
+  },
+  "title": "CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization",
+  "authors": [
+    "Majumder, Bodhisattwa Prasad",
+    "Mishra, Bhavana Dalvi",
+    "Jansen, Peter",
+    "Tafjord, Oyvind",
+    "Tandon, Niket",
+    "Zhang, Li",
+    "Callison-Burch, Chris",
+    "Clark, Peter"
+  ],
+  "date": "2023/10/16",
+  "updated": "2023/10/16",
+  "abstract": "Language agents have shown some ability to interact with an external environment, e.g., a virtual world such as ScienceWorld, to perform complex tasks, e.g., growing a plant, without the startup costs of reinforcement learning. However, despite their zero-shot capabilities, these agents to date do not continually improve over time beyond performance refinement on a specific task. Here we present CLIN, the first language-based agent to achieve this, so that it continually improves over multiple trials, including when both the environment and task are varied, and without requiring parameter updates. Our approach is to use a persistent, dynamic, textual memory centered on causal abstractions (rather than general \"helpful hints\") that is regularly updated after each trial so that the agent gradually learns useful knowledge for new trials. In the ScienceWorld benchmark, CLIN is able to continually improve on repeated trials on the same task and environment, outperforming state-of-the-art reflective language agents like Reflexion by 23 absolute points. CLIN can also transfer its learning to new environments (or new tasks), improving its zero-shot performance by 4 points (13 for new tasks) and can further improve performance there through continual memory updates, enhancing performance by an additional 17 points (7 for new tasks). This suggests a new architecture for agents built on frozen models that can still continually and rapidly improve over time.",
+  "comments": [
+    "Project page: <a href=\"https://allenai.github.io/clin/\" rel=\"external noopener nofollow\" class=\"link-external link-https\">this https URL</a>"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2310.10134",
+  "local_file": "04_经验反思与程序性记忆/2023_CLIN_2310.10134.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 3544221,
+  "sha256": "411ea8e130bac7dfc2d06078df7f7b6046910956bce5db25dd16eb74447cb5e9",
+  "pdf_eof": true,
+  "venue_source": "https://www.cis.upenn.edu/~ccb/publications/clin-continual-learning-from-interactions.pdf",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 20,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2310.10134v1"
+  ],
+  "id": "M030",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M030_CLIN_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M030_CLIN_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

@@ -1,0 +1,51 @@
+Published as a conference paper at ICLR 2026
+Evaluating Memory in LLM Agents via Incre-
+mental Multi-Turn Interactions
+Yuanzhe Hu∗ †*†, Yu Wang*†, Julian McAuley
+University of California, San Diego
+{yuh127, yuw164, jmcauley}@ucsd.edu
+Datasets
+ Source Code
+Abstract
+Recent benchmarks for Large Language Model (LLM) agents primarily fo-
+cus on evaluating reasoning, planning, and execution capabilities, while
+another critical component—memory, encompassing how agents memorize,
+update, and retrieve long-term information—is under-evaluated due to the
+lack of benchmarks. We term agents with memory mechanisms asmem-
+ory agents. In this paper, based on classic theories from memory sci-
+ence and cognitive science, we identify four core competencies essential
+for memory agents: accurate retrieval, test-time learning, long-range un-
+derstanding, and selective forgetting. Existing benchmarks either rely on
+limited context lengths or are tailored for static, long-context settings like
+book-based QA, which do not reflect the interactive, multi-turn nature
+of memory agents that incrementally accumulate information. Moreover,
+no existing benchmarks cover all four competencies. We introduceMemo-
+ryAgentBench, anewbenchmarkspecificallydesignedformemoryagents.
+Our benchmark transforms existing long-context datasets and incorporates
+newly constructed datasets into a multi-turn format, effectively simulating
+the incremental information processing characteristic of memory agents.
+By carefully selecting and curating datasets, our benchmark provides com-
+prehensive coverage of the four core memory competencies outlined above,
+thereby offering a systematic and challenging testbed for assessing memory
+quality. We evaluate a diverse set of memory agents, ranging from sim-
+ple context-based and retrieval-augmented generation (RAG) systems to
+advanced agents with external memory modules and tool integration. Em-
+pirical results reveal that current methods fall short of mastering all four
+competencies, underscoring the need for further research into comprehen-
+sive memory mechanisms for LLM agents.
+1 Introduction
+Large Language Model (LLM) agents have rapidly transitioned from proof-of-concept
+chatbots to end-to-end systems that can write software (Wang et al., 2024c), control
+browsers (Müller & Žunič, 2024), and reason over multi-modal inputs. Frameworks such as
+Manus,OWL(Hu et al., 2025),OpenHands(Wang et al., 2024c), andCodexroutinely
+solve complex, tool-rich tasks and achieve state-of-the-art results on agentic benchmarks
+like GAIA (Mialon et al., 2023) and SWE-Bench (Jimenez et al., 2023). Yet these eval-
+uations focus almost exclusively onreasoning(planning, tool using, code synthesis) and
+leave the equally important question ofmemorization(abstraction, storing, updating, re-
+trieving) largely under-explored. Recent memory-centric architectures—ranging from para-
+metric memory systems like MemoryLLM (Wang et al., 2024d), SELF-PARAM (Wang
+et al.), and M+ (Wang et al., 2025) to commercial token-level memory solutions such
+asMemGPT(Packer et al., 2023; Lin et al., 2025),Mem0(Chhikara et al., 2025),
+∗These authors contributed equally to this work.
+†Joint corresponding authors.
+1

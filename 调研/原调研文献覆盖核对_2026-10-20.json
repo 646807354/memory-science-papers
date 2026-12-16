@@ -1,0 +1,243 @@
+{
+  "source_file": "/Users/gali/Nutstore Files/obsidian/中移物联-工作/智能体记忆系统研究意义调研_2026-10-12.md",
+  "source_sha256": "61cccc6fad37689ad2ffc750413dbb567d8ebc7ac55d295e46ce09db8fb02f57",
+  "library_records": 81,
+  "total_references": 25,
+  "included": 25,
+  "missing": 0,
+  "references": [
+    {
+      "key": "P01",
+      "title": "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/6ddc001d07ca4f319af96a3024f6dbd1-Abstract-Conference.html",
+      "source_line": 137,
+      "library_id": "M035",
+      "downloaded": true,
+      "local_file": "05_长期结构化记忆系统/2024_HippoRAG_2405.14831.pdf"
+    },
+    {
+      "key": "P02",
+      "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/d813d324dbf0598bbdc9c8e79740ed01-Abstract-Conference.html",
+      "source_line": 138,
+      "library_id": "M049",
+      "downloaded": true,
+      "local_file": "07_评测与基准/2024_LongMemEval_2410.10813.pdf"
+    },
+    {
+      "key": "P03",
+      "title": "From RAG to Memory: Non-Parametric Continual Learning for Large Language Models",
+      "url": "https://proceedings.mlr.press/v267/gutierrez25a.html",
+      "source_line": 139,
+      "library_id": "M038",
+      "downloaded": true,
+      "local_file": "05_长期结构化记忆系统/2025_HippoRAG2_2502.14802.pdf"
+    },
+    {
+      "key": "P04",
+      "title": "A-Mem: Agentic Memory for LLM Agents",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/19909c36f51abc4856b4560aff3d36d6-Abstract-Conference.html",
+      "source_line": 140,
+      "library_id": "M037",
+      "downloaded": true,
+      "local_file": "05_长期结构化记忆系统/2025_A_Mem_2502.12110.pdf"
+    },
+    {
+      "key": "P05",
+      "title": "In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents",
+      "url": "https://aclanthology.org/2025.acl-long.413/",
+      "source_line": 141,
+      "library_id": "M072",
+      "downloaded": true,
+      "local_file": "06_学习式记忆管理/2025_RMM_P05.pdf"
+    },
+    {
+      "key": "P06",
+      "title": "G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/136a45cd9b841bf785625709a19c6508-Abstract-Conference.html",
+      "source_line": 142,
+      "library_id": "M041",
+      "downloaded": true,
+      "local_file": "05_长期结构化记忆系统/2025_G_Memory_2506.07398.pdf"
+    },
+    {
+      "key": "P07",
+      "title": "Memory OS of AI Agent",
+      "url": "https://aclanthology.org/2025.emnlp-main.1318/",
+      "source_line": 143,
+      "library_id": "M040",
+      "downloaded": true,
+      "local_file": "05_长期结构化记忆系统/2025_MemoryOS_2506.06326.pdf"
+    },
+    {
+      "key": "P08",
+      "title": "Titans: Learning to Memorize at Test Time",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/a4ca07aa108036f80cbb5b82285fd4b1-Abstract-Conference.html",
+      "source_line": 144,
+      "library_id": "M020",
+      "downloaded": true,
+      "local_file": "02_检索与长上下文技术基础/2024_Titans_2501.00663.pdf"
+    },
+    {
+      "key": "P09",
+      "title": "Memory Injection Attacks on LLM Agents via Query-Only Interaction",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/42a97bbd9844d2bf68596730af80bcdf-Abstract-Conference.html",
+      "source_line": 145,
+      "library_id": "M079",
+      "downloaded": true,
+      "local_file": "10_可靠性与安全/2025_MINJA_P09.pdf"
+    },
+    {
+      "key": "P10",
+      "title": "Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fd1eff9dd295df50a41f2521942fa31d-Abstract-Conference.html",
+      "source_line": 146,
+      "library_id": "M076",
+      "downloaded": true,
+      "local_file": "07_评测与基准/2026_MemoryAgentBench_P10.pdf"
+    },
+    {
+      "key": "P11",
+      "title": "MemGen: Weaving Generative Latent Memory for Self-Evolving Agents",
+      "url": "https://arxiv.org/abs/2509.24704",
+      "source_line": 147,
+      "library_id": "M073",
+      "downloaded": true,
+      "local_file": "06_学习式记忆管理/2025_MemGen_2509.24704.pdf"
+    },
+    {
+      "key": "P12",
+      "title": "Memory-T1: Reinforcement Learning for Temporal Reasoning in Multi-session Agents",
+      "url": "https://arxiv.org/abs/2512.20092",
+      "source_line": 148,
+      "library_id": "M074",
+      "downloaded": true,
+      "local_file": "06_学习式记忆管理/2025_Memory_T1_2512.20092.pdf"
+    },
+    {
+      "key": "P13",
+      "title": "Memento: Toward an All-Day Proactive Assistant for Ultra-Long Streaming Video",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/3b5f4587a0bdb81ecc6ce9d82320a5c2-Abstract-Conference.html",
+      "source_line": 149,
+      "library_id": "M081",
+      "downloaded": true,
+      "local_file": "11_多模态与主动记忆/2026_Memento_P13.pdf"
+    },
+    {
+      "key": "P14",
+      "title": "StratMem-Bench: Evaluating Strategic Memory Use in Virtual Character Conversation Beyond Factual Recall",
+      "url": "https://aclanthology.org/2026.acl-long.1491/",
+      "source_line": 150,
+      "library_id": "M078",
+      "downloaded": true,
+      "local_file": "07_评测与基准/2026_StratMem_Bench_P14.pdf"
+    },
+    {
+      "key": "P15",
+      "title": "Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks",
+      "url": "https://proceedings.mlr.press/v306/he26am.html",
+      "source_line": 151,
+      "library_id": "M077",
+      "downloaded": true,
+      "local_file": "07_评测与基准/2026_MemoryArena_P15.pdf"
+    },
+    {
+      "key": "P16",
+      "title": "AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications",
+      "url": "https://proceedings.mlr.press/v306/zhao26bs.html",
+      "source_line": 152,
+      "library_id": "M075",
+      "downloaded": true,
+      "local_file": "07_评测与基准/2026_AMA_Bench_P16.pdf"
+    },
+    {
+      "key": "P17",
+      "title": "Structurally Aligned Subtask-Level Memory for Software Engineering Agents",
+      "url": "https://proceedings.mlr.press/v306/shen26ad.html",
+      "source_line": 153,
+      "library_id": "M069",
+      "downloaded": true,
+      "local_file": "04_经验反思与程序性记忆/2026_Subtask_Level_Memory_P17.pdf"
+    },
+    {
+      "key": "P18",
+      "title": "A-MemGuard: A Proactive Defense Framework For LLM-Based Agent Memory",
+      "url": "https://proceedings.mlr.press/v306/wei26ac.html",
+      "source_line": 154,
+      "library_id": "M080",
+      "downloaded": true,
+      "local_file": "10_可靠性与安全/2026_A_MemGuard_P18.pdf"
+    },
+    {
+      "key": "P19",
+      "title": "PlugMem: A Task-Agnostic Plugin Memory Module for LLM Agents",
+      "url": "https://proceedings.mlr.press/v306/yang26g.html",
+      "source_line": 155,
+      "library_id": "M071",
+      "downloaded": true,
+      "local_file": "05_长期结构化记忆系统/2026_PlugMem_P19.pdf"
+    },
+    {
+      "key": "P20",
+      "title": "MemEvolve: Meta-Evolution of Agent Memory Systems",
+      "url": "https://proceedings.mlr.press/v306/zhang26fa.html",
+      "source_line": 156,
+      "library_id": "M034",
+      "downloaded": true,
+      "local_file": "04_经验反思与程序性记忆/2025_MemEvolve_2512.18746.pdf"
+    },
+    {
+      "key": "P21",
+      "title": "Lightweight LLM Agent Memory with Small Language Models",
+      "url": "https://aclanthology.org/2026.acl-long.588/",
+      "source_line": 157,
+      "library_id": "M070",
+      "downloaded": true,
+      "local_file": "05_长期结构化记忆系统/2026_LightMem_P21.pdf"
+    },
+    {
+      "key": "B01",
+      "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+      "url": "https://arxiv.org/abs/2504.19413",
+      "source_line": 165,
+      "library_id": "M039",
+      "downloaded": true,
+      "local_file": "05_长期结构化记忆系统/2025_Mem0_2504.19413.pdf"
+    },
+    {
+      "key": "B02",
+      "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+      "url": "https://arxiv.org/abs/2501.13956",
+      "source_line": 166,
+      "library_id": "M036",
+      "downloaded": true,
+      "local_file": "05_长期结构化记忆系统/2025_Zep_2501.13956.pdf"
+    },
+    {
+      "key": "B03",
+      "title": "Memory in the Age of AI Agents",
+      "url": "https://arxiv.org/abs/2512.13564",
+      "source_line": 167,
+      "library_id": "M054",
+      "downloaded": true,
+      "local_file": "08_综述/2025_Memory_in_Age_of_Agents_2512.13564.pdf"
+    },
+    {
+      "key": "H01",
+      "title": "Evaluating Very Long-Term Conversational Memory of LLM Agents",
+      "url": "https://aclanthology.org/2024.acl-long.747/",
+      "source_line": 168,
+      "library_id": "M048",
+      "downloaded": true,
+      "local_file": "07_评测与基准/2024_LoCoMo_2402.17753.pdf"
+    }
+  ],
+  "previous_state": {
+    "library_records": 68,
+    "total_references": 25,
+    "included": 12,
+    "missing": 13
+  },
+  "supplemented_count": 13,
+  "updated": "2026-10-20"
+}

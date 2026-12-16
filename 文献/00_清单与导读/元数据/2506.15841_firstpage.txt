@@ -1,0 +1,44 @@
+MEM1: Learning to Synergize Memory and
+Reasoning for Efficient Long-Horizon Agents
+Zijian Zhou*12 Ao Qu*13 Zhaoxuan Wu1 Sunghwan Kim4
+Alok Prakash1 Daniela Rus13 Jinhua Zhao13 Bryan Kian Hsiang Low13
+Paul Pu Liang3
+1Singapore-MIT Alliance for Research and Technology Centre
+2National University of Singapore
+3MIT
+4Yonsei University
+Abstract
+Modern language agents must operate over long-horizon, multi-turn interactions,
+where they retrieve external information, adapt to observations, and answer in-
+terdependent queries. Yet, most LLM systems rely on full-context prompting,
+appending all past turns regardless of their relevance. This leads to unbounded
+memory growth, increased computational costs, and degraded reasoning perfor-
+mance on out-of-distribution input lengths. We introduce MEM1 , an end-to-end
+reinforcement learning framework that enables agents to operate with constant
+memory across long multi-turn tasks. At each turn, MEM1 updates a compact
+shared internal state that jointly supports memory consolidation and reasoning.
+This state integrates prior memory with new observations from the environment
+while strategically discarding irrelevant or redundant information. To support
+training in more realistic and compositional settings, we propose a simple yet
+effective and scalable approach to constructing multi-turn environments by com-
+posing existing datasets into arbitrarily complex task sequences. Experiments
+across three domains, including internal retrieval QA, open-domain web QA, and
+multi-turn web shopping, show that MEM1 -7B improves performance by 3.5×
+while reducing memory usage by 3.7× compared to Qwen2.5-14B-Instruct on a
+16-objective multi-hop QA task, and generalizes beyond the training horizon.
+Our results demonstrate the promise of reasoning-driven memory consolidation
+as a scalable alternative to existing solutions for training long-horizon interactive
+agents, where both efficiency and performance are optimized. Code can be found
+athttps://github.com/MIT-MI/MEM1.
+1 Introduction
+Large language models (LLMs) have shown remarkable performance in single-turn tasks such
+as question answering, summarization, and code generation [ 7, 51, 3]. However, emerging real-
+world applications increasingly operate over multiple turns—searching documents, interacting with
+environments [70], and making decisions based on evolving external information [53]. Examples
+include research agents such as OpenAI and Gemini Deep Research [37, 18] that automate complex
+tasks by iteratively gathering information, and web-navigation agents such as OpenManus [50] and
+BrowserUse [34], which must complete goals across dozens of interactive turns.
+Unlike traditional tasks where the input is static or self-contained, long-horizon settings often
+involve answering a sequence of related questions, requiring the agent to continuously retrieve new
+* Equal contribution. Correspondence: zhou_zijian@u.nus.edu, qua@mit.edu
+arXiv:2506.15841v2  [cs.CL]  17 Jul 2025

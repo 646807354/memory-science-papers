@@ -1,0 +1,96 @@
+{
+  "category": "06_学习式记忆管理",
+  "arxiv": "2508.19828",
+  "short": "Memory_R1",
+  "venue": "ACL 2026",
+  "note": "RL学习增删改及记忆使用",
+  "priority": "P0",
+  "source": "https://arxiv.org/abs/2508.19828",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Memory-R1: Enhancing Large Language Model Agents to Manage and Utilize Memories via Reinforcement Learning"
+    ],
+    "citation_author": [
+      "Yan, Sikuan",
+      "Yang, Xiufeng",
+      "Huang, Zuchao",
+      "Nie, Ercong",
+      "Ding, Zifeng",
+      "Li, Zonggen",
+      "Ma, Xiaowen",
+      "Bi, Jinhe",
+      "Kersting, Kristian",
+      "Pan, Jeff Z.",
+      "Schütze, Hinrich",
+      "Tresp, Volker",
+      "Ma, Yunpu"
+    ],
+    "citation_date": [
+      "2025/08/27"
+    ],
+    "citation_online_date": [
+      "2026/01/14"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2508.19828"
+    ],
+    "citation_arxiv_id": [
+      "2508.19828"
+    ],
+    "citation_abstract": [
+      "Large Language Models (LLMs) have demonstrated impressive capabilities across a wide range of NLP tasks, but they remain fundamentally stateless, constrained by limited context windows that hinder long-horizon reasoning. Recent efforts to address this limitation often augment LLMs with an external memory bank, yet most existing pipelines are static and heuristic-driven, lacking a learned mechanism for deciding what to store, update, or retrieve. We present Memory-R1, a reinforcement learning (RL) framework that equips LLMs with the ability to actively manage and utilize external memory through two specialized agents: a Memory Manager that learns structured operations, including ADD, UPDATE, DELETE, and NOOP; and an Answer Agent that pre-selects and reasons over relevant entries. Both agents are fine-tuned with outcome-driven RL (PPO and GRPO), enabling adaptive memory management with minimal supervision. With only 152 training QA pairs, Memory-R1 outperforms strong baselines and generalizes across diverse question types, three benchmarks (LoCoMo, MSC, LongMemEval), and multiple model scales (3B-14B)."
+    ]
+  },
+  "title": "Memory-R1: Enhancing Large Language Model Agents to Manage and Utilize Memories via Reinforcement Learning",
+  "authors": [
+    "Yan, Sikuan",
+    "Yang, Xiufeng",
+    "Huang, Zuchao",
+    "Nie, Ercong",
+    "Ding, Zifeng",
+    "Li, Zonggen",
+    "Ma, Xiaowen",
+    "Bi, Jinhe",
+    "Kersting, Kristian",
+    "Pan, Jeff Z.",
+    "Schütze, Hinrich",
+    "Tresp, Volker",
+    "Ma, Yunpu"
+  ],
+  "date": "2025/08/27",
+  "updated": "2026/01/14",
+  "abstract": "Large Language Models (LLMs) have demonstrated impressive capabilities across a wide range of NLP tasks, but they remain fundamentally stateless, constrained by limited context windows that hinder long-horizon reasoning. Recent efforts to address this limitation often augment LLMs with an external memory bank, yet most existing pipelines are static and heuristic-driven, lacking a learned mechanism for deciding what to store, update, or retrieve. We present Memory-R1, a reinforcement learning (RL) framework that equips LLMs with the ability to actively manage and utilize external memory through two specialized agents: a Memory Manager that learns structured operations, including ADD, UPDATE, DELETE, and NOOP; and an Answer Agent that pre-selects and reasons over relevant entries. Both agents are fine-tuned with outcome-driven RL (PPO and GRPO), enabling adaptive memory management with minimal supervision. With only 152 training QA pairs, Memory-R1 outperforms strong baselines and generalizes across diverse question types, three benchmarks (LoCoMo, MSC, LongMemEval), and multiple model scales (3B-14B).",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2508.19828",
+  "local_file": "06_学习式记忆管理/2025_Memory_R1_2508.19828.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 3472962,
+  "sha256": "c206af4e792e9550f2aaec8a6c4d9b141d1ddcb587e781d7866870c8f3e4dd4f",
+  "pdf_eof": true,
+  "venue_source": "https://aclanthology.org/2026.acl-long.583/",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 20,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2508.19828v5"
+  ],
+  "id": "M046",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M046_Memory_R1_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M046_Memory_R1_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

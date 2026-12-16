@@ -1,0 +1,81 @@
+{
+  "category": "09_2026近期前沿",
+  "arxiv": "2603.29493",
+  "short": "MemFactory",
+  "venue": "arXiv 2026（正式发表未核实）",
+  "note": "记忆智能体统一训练与推理基础设施",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2603.29493",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "MemFactory: Unified Inference & Training Framework for Agent Memory"
+    ],
+    "citation_author": [
+      "Guo, Ziliang",
+      "Li, Ziheng",
+      "Tang, Bo",
+      "Xiong, Feiyu",
+      "Li, Zhiyu"
+    ],
+    "citation_date": [
+      "2026/03/31"
+    ],
+    "citation_online_date": [
+      "2026/04/07"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2603.29493"
+    ],
+    "citation_arxiv_id": [
+      "2603.29493"
+    ],
+    "citation_abstract": [
+      "Memory-augmented Large Language Models (LLMs) are essential for developing capable, long-term AI agents. Recently, applying Reinforcement Learning (RL) to optimize memory operations, such as extraction, updating, and retrieval, has emerged as a highly promising research direction. However, existing implementations remain highly fragmented and task-specific, lacking a unified infrastructure to streamline the integration, training, and evaluation of these complex pipelines. To address this gap, we present MemFactory, the first unified, highly modular training and inference framework specifically designed for memory-augmented agents. Inspired by the success of unified fine-tuning frameworks like LLaMA-Factory, MemFactory abstracts the memory lifecycle into atomic, plug-and-play components, enabling researchers to seamlessly construct custom memory agents via a \"Lego-like\" architecture. Furthermore, the framework natively integrates Group Relative Policy Optimization (GRPO) to fine-tune internal memory management policies driven by multi-dimensional environmental rewards. MemFactory provides out-of-the-box support for recent cutting-edge paradigms, including Memory-R1, RMM, and MemAgent. We empirically validate MemFactory on the open-source MemAgent architecture using its publicly available training and evaluation data. Across the evaluation sets, MemFactory improves performance over the corresponding base models on average, with relative gains of up to 14.8%. By providing a standardized, extensible, and easy-to-use infrastructure, MemFactory significantly lowers the barrier to entry, paving the way for future innovations in memory-driven AI agents."
+    ]
+  },
+  "title": "MemFactory: Unified Inference & Training Framework for Agent Memory",
+  "authors": [
+    "Guo, Ziliang",
+    "Li, Ziheng",
+    "Tang, Bo",
+    "Xiong, Feiyu",
+    "Li, Zhiyu"
+  ],
+  "date": "2026/03/31",
+  "updated": "2026/04/07",
+  "abstract": "Memory-augmented Large Language Models (LLMs) are essential for developing capable, long-term AI agents. Recently, applying Reinforcement Learning (RL) to optimize memory operations, such as extraction, updating, and retrieval, has emerged as a highly promising research direction. However, existing implementations remain highly fragmented and task-specific, lacking a unified infrastructure to streamline the integration, training, and evaluation of these complex pipelines. To address this gap, we present MemFactory, the first unified, highly modular training and inference framework specifically designed for memory-augmented agents. Inspired by the success of unified fine-tuning frameworks like LLaMA-Factory, MemFactory abstracts the memory lifecycle into atomic, plug-and-play components, enabling researchers to seamlessly construct custom memory agents via a \"Lego-like\" architecture. Furthermore, the framework natively integrates Group Relative Policy Optimization (GRPO) to fine-tune internal memory management policies driven by multi-dimensional environmental rewards. MemFactory provides out-of-the-box support for recent cutting-edge paradigms, including Memory-R1, RMM, and MemAgent. We empirically validate MemFactory on the open-source MemAgent architecture using its publicly available training and evaluation data. Across the evaluation sets, MemFactory improves performance over the corresponding base models on average, with relative gains of up to 14.8%. By providing a standardized, extensible, and easy-to-use infrastructure, MemFactory significantly lowers the barrier to entry, paving the way for future innovations in memory-driven AI agents.",
+  "comments": [
+    "fixed Figure 1 typos, clarified ambiguous wording in the abstract, added 1 missing citation, Code: <a href=\"https://github.com/MemTensor/MemFactory\" rel=\"external noopener nofollow\" class=\"link-external link-https\">this https URL</a>"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2603.29493",
+  "local_file": "09_2026近期前沿/2026_MemFactory_2603.29493.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 547072,
+  "sha256": "14d3a9610109182c346d234cadc0ac2652de60c9d91bc538195087ebbf2f0cef",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2603.29493",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 10,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2603.29493v4"
+  ],
+  "id": "M058",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M058_MemFactory_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M058_MemFactory_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

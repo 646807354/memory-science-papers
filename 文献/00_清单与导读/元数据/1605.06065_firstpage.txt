@@ -1,0 +1,78 @@
+One-shot Learning with Memory-Augmented Neural Networks
+Adam Santoro ADAMSANTORO @GOOGLE .COM
+Google DeepMind
+Sergey Bartunov SBOS @SBOS .IN
+Google DeepMind, National Research University Higher School of Economics (HSE)
+Matthew Botvinick BOTVINICK @GOOGLE .COM
+Daan Wierstra WIERSTRA @GOOGLE .COM
+Timothy Lillicrap COUNTZERO @GOOGLE .COM
+Google DeepMind
+Abstract
+Despite recent breakthroughs in the applications
+of deep neural networks, one setting that presents
+a persistent challenge is that of “one-shot learn-
+ing.” Traditional gradient-based networks require
+a lot of data to learn, often through extensive it-
+erative training. When new data is encountered,
+the models must inefﬁciently relearn their param-
+eters to adequately incorporate the new informa-
+tion without catastrophic interference. Architec-
+tures with augmented memory capacities, such as
+Neural Turing Machines (NTMs), offer the abil-
+ity to quickly encode and retrieve new informa-
+tion, and hence can potentially obviate the down-
+sides of conventional models. Here, we demon-
+strate the ability of a memory-augmented neu-
+ral network to rapidly assimilate new data, and
+leverage this data to make accurate predictions
+after only a few samples. We also introduce a
+new method for accessing an external memory
+that focuses on memory content, unlike previous
+methods that additionally use memory location-
+based focusing mechanisms.
+1. Introduction
+The current success of deep learning hinges on the abil-
+ity to apply gradient-based optimization to high-capacity
+models. This approach has achieved impressive results on
+many large-scale supervised tasks with raw sensory input,
+such as image classiﬁcation (He et al., 2015), speech recog-
+nition (Yu & Deng, 2012), and games (Mnih et al., 2015;
+Silver et al., 2016). Notably, performance in such tasks is
+typically evaluated after extensive, incremental training on
+large data sets. In contrast, many problems of interest re-
+quire rapid inference from small quantities of data. In the
+limit of “one-shot learning,” single observations should re-
+sult in abrupt shifts in behavior.
+This kind of ﬂexible adaptation is a celebrated aspect of hu-
+man learning (Jankowski et al., 2011), manifesting in set-
+tings ranging from motor control (Braun et al., 2009) to the
+acquisition of abstract concepts (Lake et al., 2015). Gener-
+ating novel behavior based on inference from a few scraps
+of information – e.g., inferring the full range of applicabil-
+ity for a new word, heard in only one or two contexts – is
+something that has remained stubbornly beyond the reach
+of contemporary machine intelligence. It appears to present
+a particularly daunting challenge for deep learning. In sit-
+uations when only a few training examples are presented
+one-by-one, a straightforward gradient-based solution is to
+completely re-learn the parameters from the data available
+at the moment. Such a strategy is prone to poor learning,
+and/or catastrophic interference. In view of these hazards,
+non-parametric methods are often considered to be better
+suited.
+However, previous work does suggest one potential strat-
+egy for attaining rapid learning from sparse data, and
+hinges on the notion of meta-learning (Thrun, 1998; Vi-
+lalta & Drissi, 2002). Although the term has been used
+in numerous senses (Schmidhuber et al., 1997; Caruana,
+1997; Schweighofer & Doya, 2003; Brazdil et al., 2003),
+meta-learning generally refers to a scenario in which an
+agent learns at two levels, each associated with different
+time scales. Rapid learning occurs within a task, for ex-
+ample, when learning to accurately classify within a par-
+ticular dataset. This learning is guided by knowledge
+accrued more gradually across tasks, which captures the
+way in which task structure varies across target domains
+(Giraud-Carrier et al., 2004; Rendell et al., 1987; Thrun,
+1998). Given its two-tiered organization, this form of meta-
+arXiv:1605.06065v1  [cs.LG]  19 May 2016

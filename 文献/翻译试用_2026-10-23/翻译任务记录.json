@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-23",
+  "scope": "两种方式各试译一篇，不检查翻译质量",
+  "jobs": [
+    {
+      "library_id": "M027",
+      "title": "MemGPT: Towards LLMs as Operating Systems",
+      "provider": "hjfy.top",
+      "input": "https://arxiv.org/abs/2310.08560",
+      "result_page": "https://hjfy.top/arxiv/2310.08560",
+      "output": "MemGPT_hjfy_中文.pdf",
+      "status": "已下载"
+    },
+    {
+      "library_id": "M003",
+      "title": "Extending Cognitive Architecture with Episodic Memory",
+      "provider": "doc2x桌面软件",
+      "input": "../01_历史基础与神经记忆/2007_Soar_Episodic_2007.pdf",
+      "mode": "保留排版",
+      "language": "简体中文",
+      "model": "免费模型",
+      "task_id": "ot_dbdcrhs91nqc73866m3g",
+      "status": "已翻译并导出",
+      "output": "Soar_Episodic_2007_doc2x_中文.pdf"
+    }
+  ]
+}

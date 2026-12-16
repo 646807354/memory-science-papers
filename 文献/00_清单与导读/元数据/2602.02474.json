@@ -1,0 +1,94 @@
+{
+  "category": "06_学习式记忆管理",
+  "arxiv": "2602.02474",
+  "short": "MemSkill",
+  "venue": "arXiv 2026（正式发表未核实）",
+  "note": "学习选择记忆技能并迭代改进技能本身",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2602.02474",
+  "attempts": [
+    {
+      "url": "https://arxiv.org/abs/2602.02474",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.02474",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "metadata": {
+    "citation_title": [
+      "MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents"
+    ],
+    "citation_author": [
+      "Zhang, Haozhen",
+      "Long, Quanyu",
+      "Bao, Jianzhu",
+      "Feng, Tao",
+      "Zhang, Weizhi",
+      "Yue, Haodong",
+      "Wang, Wenya"
+    ],
+    "citation_date": [
+      "2026/02/02"
+    ],
+    "citation_online_date": [
+      "2026/05/24"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2602.02474"
+    ],
+    "citation_arxiv_id": [
+      "2602.02474"
+    ],
+    "citation_abstract": [
+      "Most Large Language Model (LLM) agent memory systems rely on a small set of static, hand-designed operations for extracting memory. These fixed procedures hard-code human priors about what to store and how to revise memory, making them rigid under diverse interaction patterns and inefficient on long histories. To this end, we present \\textbf{MemSkill}, which reframes these operations as learnable and evolvable memory skills, structured and reusable routines for extracting, consolidating, and pruning information from interaction traces. Inspired by the design philosophy of agent skills, MemSkill employs a \\emph{controller} that learns to select a small set of relevant skills, paired with an LLM-based \\emph{executor} that produces skill-guided memories. Beyond learning skill selection, MemSkill introduces a \\emph{designer} that periodically reviews hard cases where selected skills yield incorrect or incomplete memories, and evolves the skill set by proposing refinements and new skills. Together, MemSkill forms a closed-loop procedure that improves both the skill-selection policy and the skill set itself. Experiments on LoCoMo, LongMemEval, HotpotQA, and ALFWorld demonstrate that MemSkill improves task performance over strong baselines and generalizes well across settings. Further analyses shed light on how skills evolve, offering insights toward more adaptive, self-evolving memory management for LLM agents."
+    ]
+  },
+  "title": "MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents",
+  "authors": [
+    "Zhang, Haozhen",
+    "Long, Quanyu",
+    "Bao, Jianzhu",
+    "Feng, Tao",
+    "Zhang, Weizhi",
+    "Yue, Haodong",
+    "Wang, Wenya"
+  ],
+  "date": "2026/02/02",
+  "updated": "2026/05/24",
+  "abstract": "Most Large Language Model (LLM) agent memory systems rely on a small set of static, hand-designed operations for extracting memory. These fixed procedures hard-code human priors about what to store and how to revise memory, making them rigid under diverse interaction patterns and inefficient on long histories. To this end, we present \\textbf{MemSkill}, which reframes these operations as learnable and evolvable memory skills, structured and reusable routines for extracting, consolidating, and pruning information from interaction traces. Inspired by the design philosophy of agent skills, MemSkill employs a \\emph{controller} that learns to select a small set of relevant skills, paired with an LLM-based \\emph{executor} that produces skill-guided memories. Beyond learning skill selection, MemSkill introduces a \\emph{designer} that periodically reviews hard cases where selected skills yield incorrect or incomplete memories, and evolves the skill set by proposing refinements and new skills. Together, MemSkill forms a closed-loop procedure that improves both the skill-selection policy and the skill set itself. Experiments on LoCoMo, LongMemEval, HotpotQA, and ALFWorld demonstrate that MemSkill improves task performance over strong baselines and generalizes well across settings. Further analyses shed light on how skills evolve, offering insights toward more adaptive, self-evolving memory management for LLM agents.",
+  "comments": [
+    "Code is available at <a href=\"https://github.com/ViktorAxelsen/MemSkill\" rel=\"external noopener nofollow\" class=\"link-external link-https\">this https URL</a>"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2602.02474",
+  "local_file": "06_学习式记忆管理/2026_MemSkill_2602.02474.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 1740880,
+  "sha256": "07041223cb8447b36132461fb78b08e2adfc5b87aa32f867d206baef92348434",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2602.02474",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 33,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2602.02474v2"
+  ],
+  "id": "M047",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M047_MemSkill_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M047_MemSkill_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

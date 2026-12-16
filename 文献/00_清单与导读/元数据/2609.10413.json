@@ -1,0 +1,72 @@
+{
+  "category": "09_2026近期前沿",
+  "arxiv": "2609.10413",
+  "short": "Fortunate_Recall",
+  "venue": "arXiv 2026（正式发表未核实）",
+  "note": "类型化生命周期、替代与时效管理",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2609.10413",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Fortunate Recall: Ontology-Driven Memory Lifecycle Management for Persistent Coherence in LLMs"
+    ],
+    "citation_author": [
+      "Mullick, Ansuman",
+      "Tüzün, Eray"
+    ],
+    "citation_date": [
+      "2026/09/09"
+    ],
+    "citation_online_date": [
+      "2026/09/09"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2609.10413"
+    ],
+    "citation_arxiv_id": [
+      "2609.10413"
+    ],
+    "citation_abstract": [
+      "Current LLM memory systems treat all personal facts identically, so stores grow without bound while retrieval precision degrades. The core challenge is lifecycle management: which memories should persist, which should be replaced, and at what rate, conditioned on the behavioral type of each fact. Fortunate Recall (FR) is a composable policy layer that classifies personal facts into a 10+1 behavioral ontology and applies category-specific lifecycle policies (differential temporal decay, slot-key supersession, event-time validity, and category-aware retrieval routing) as deterministic functions over LLM-extracted metadata. FR-Bank, our infrastructure-independent implementation, reaches a 76.9% pass rate on LifecycleBench, a new 516-question temporal-disambiguation benchmark, ahead of Mem0, A-MEM, Memory-R1, and MemoryOS (61% to 70.5%), and 75.2% on the full LongMemEval-S under the canonical Wu et al. judge protocol, so lifecycle policies impose no measurable cost on standard retrieval. A pre-registered ablation locates the gains: replacing the typed layer with three generic lifecycle primitives leaves correctness statistically unchanged (-1.7pp, 95% CI [-6.0, +2.7]), so the generic lifecycle metadata carries the correctness advantage, while the behavioral ontology carries calibration, halving downstream confabulation (12.0% vs 24.2%, p<0.001). End-to-end, FR-Bank cuts confabulation from Mem0's 45.1% to 22.4% over answered queries and from 32.2% to 13.0% over all queries while answering more of them correctly (31.2% vs 18.6%); the ranking replicates on the open-weight Kimi K2.5. The decomposition transfers to BEAM, an independently built benchmark: 46.8% correct vs Mem0's 32.9% over 280 questions, with the ontology's benefit concentrated in contradiction resolution and saturating near seven policy clusters. The ontology, benchmark, and code are released."
+    ]
+  },
+  "title": "Fortunate Recall: Ontology-Driven Memory Lifecycle Management for Persistent Coherence in LLMs",
+  "authors": [
+    "Mullick, Ansuman",
+    "Tüzün, Eray"
+  ],
+  "date": "2026/09/09",
+  "updated": "2026/09/09",
+  "abstract": "Current LLM memory systems treat all personal facts identically, so stores grow without bound while retrieval precision degrades. The core challenge is lifecycle management: which memories should persist, which should be replaced, and at what rate, conditioned on the behavioral type of each fact. Fortunate Recall (FR) is a composable policy layer that classifies personal facts into a 10+1 behavioral ontology and applies category-specific lifecycle policies (differential temporal decay, slot-key supersession, event-time validity, and category-aware retrieval routing) as deterministic functions over LLM-extracted metadata. FR-Bank, our infrastructure-independent implementation, reaches a 76.9% pass rate on LifecycleBench, a new 516-question temporal-disambiguation benchmark, ahead of Mem0, A-MEM, Memory-R1, and MemoryOS (61% to 70.5%), and 75.2% on the full LongMemEval-S under the canonical Wu et al. judge protocol, so lifecycle policies impose no measurable cost on standard retrieval. A pre-registered ablation locates the gains: replacing the typed layer with three generic lifecycle primitives leaves correctness statistically unchanged (-1.7pp, 95% CI [-6.0, +2.7]), so the generic lifecycle metadata carries the correctness advantage, while the behavioral ontology carries calibration, halving downstream confabulation (12.0% vs 24.2%, p<0.001). End-to-end, FR-Bank cuts confabulation from Mem0's 45.1% to 22.4% over answered queries and from 32.2% to 13.0% over all queries while answering more of them correctly (31.2% vs 18.6%); the ranking replicates on the open-weight Kimi K2.5. The decomposition transfers to BEAM, an independently built benchmark: 46.8% correct vs Mem0's 32.9% over 280 questions, with the ontology's benefit concentrated in contradiction resolution and saturating near seven policy clusters. The ontology, benchmark, and code are released.",
+  "comments": [
+    "Preprint, under review. 2 figures. Code, benchmark and run logs: <a href=\"https://doi.org/10.5281/zenodo.20067778\" rel=\"external noopener nofollow\" class=\"link-external link-https\">this https URL</a>"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2609.10413",
+  "local_file": "09_2026近期前沿/2026_Fortunate_Recall_2609.10413.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 3299217,
+  "sha256": "fc1489111224ae84f771ac1a70146b8d1687bbdc35ba43e67ca823cd9cb47dbe",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2609.10413",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 68,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2609.10413v1"
+  ],
+  "id": "M061",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M061_Fortunate_Recall_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M061_Fortunate_Recall_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

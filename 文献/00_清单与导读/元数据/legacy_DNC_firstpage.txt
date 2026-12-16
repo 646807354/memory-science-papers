@@ -1,0 +1,24 @@
+Symbolic Reasoning with Differentiable Neural Comput- 1
+ers 2
+Alex Graves*, Greg Wayne*, Malcolm Reynolds, Tim Harley, Ivo Danihelka, Agnieszka 3
+Grabska-Barwi´nska, Sergio Gomez, Edward Grefenstette, Tiago Ramalho, John Agapiou, Adri`a 4
+Puigdom`enech Badia, Karl Moritz Hermann, Yori Zwols, Georg Ostrovski, Adam Cain, Helen 5
+King, Christopher Summerﬁeld, Phil Blunsom, Koray Kavukcuoglu, Demis Hassabis. 6
+*Joint ﬁrst authors 7
+Recent breakthroughs demonstrate that neural networks are remarkably adept at sensory 8
+processing1 and sequence2, 3 and reinforcement learning4. However, cognitive scientists and 9
+neuroscientists have argued that neural networks are limited in their ability to deﬁne vari- 10
+ables and data structures 5–9, store data over long time scales without interference 10, 11, and 11
+manipulate it to solve tasks. Conventional computers, on the other hand, can easily be pro- 12
+grammed to store and process large data structures in memory, but cannot learn to recognise 13
+complex patterns. This work aims to combine the advantages of neural and computational 14
+processing by providing a neural network with read-write access to an external memory. We 15
+refer to the resulting architecture as aDifferentiable Neural Computer (DNC). Memory access 16
+is sparse, minimising interference among memoranda and enabling long-term storage 12, 13, 17
+and the entire system can be trained with gradient descent, allowing the network to learn how 18
+to operate and organise the memory in a goal-directed manner. We demonstrate DNC’s abil- 19
+ity to manipulate large data structures by applying it to a set of synthetic question-answering 20
+tasks involving graphs, such as ﬁnding shortest paths and inferring missing links. We then 21
+show that DNC can learn, based solely on behavioral reinforcement 14, 15, to carry out com- 22
+plex symbolic instructions in a game environment 16. Taken together, these results suggest 23
+1

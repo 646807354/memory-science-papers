@@ -1,0 +1,86 @@
+{
+  "category": "07_评测与基准",
+  "arxiv": "2402.17753",
+  "short": "LoCoMo",
+  "venue": "ACL 2024",
+  "note": "跨会话问答、时间关联和多模态长期对话",
+  "priority": "P0",
+  "source": "https://arxiv.org/abs/2402.17753",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Evaluating Very Long-Term Conversational Memory of LLM Agents"
+    ],
+    "citation_author": [
+      "Maharana, Adyasha",
+      "Lee, Dong-Ho",
+      "Tulyakov, Sergey",
+      "Bansal, Mohit",
+      "Barbieri, Francesco",
+      "Fang, Yuwei"
+    ],
+    "citation_date": [
+      "2024/02/27"
+    ],
+    "citation_online_date": [
+      "2024/02/27"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2402.17753"
+    ],
+    "citation_arxiv_id": [
+      "2402.17753"
+    ],
+    "citation_abstract": [
+      "Existing works on long-term open-domain dialogues focus on evaluating model responses within contexts spanning no more than five chat sessions. Despite advancements in long-context large language models (LLMs) and retrieval augmented generation (RAG) techniques, their efficacy in very long-term dialogues remains unexplored. To address this research gap, we introduce a machine-human pipeline to generate high-quality, very long-term dialogues by leveraging LLM-based agent architectures and grounding their dialogues on personas and temporal event graphs. Moreover, we equip each agent with the capability of sharing and reacting to images. The generated conversations are verified and edited by human annotators for long-range consistency and grounding to the event graphs. Using this pipeline, we collect LoCoMo, a dataset of very long-term conversations, each encompassing 300 turns and 9K tokens on avg., over up to 35 sessions. Based on LoCoMo, we present a comprehensive evaluation benchmark to measure long-term memory in models, encompassing question answering, event summarization, and multi-modal dialogue generation tasks. Our experimental results indicate that LLMs exhibit challenges in understanding lengthy conversations and comprehending long-range temporal and causal dynamics within dialogues. Employing strategies like long-context LLMs or RAG can offer improvements but these models still substantially lag behind human performance."
+    ]
+  },
+  "title": "Evaluating Very Long-Term Conversational Memory of LLM Agents",
+  "authors": [
+    "Maharana, Adyasha",
+    "Lee, Dong-Ho",
+    "Tulyakov, Sergey",
+    "Bansal, Mohit",
+    "Barbieri, Francesco",
+    "Fang, Yuwei"
+  ],
+  "date": "2024/02/27",
+  "updated": "2024/02/27",
+  "abstract": "Existing works on long-term open-domain dialogues focus on evaluating model responses within contexts spanning no more than five chat sessions. Despite advancements in long-context large language models (LLMs) and retrieval augmented generation (RAG) techniques, their efficacy in very long-term dialogues remains unexplored. To address this research gap, we introduce a machine-human pipeline to generate high-quality, very long-term dialogues by leveraging LLM-based agent architectures and grounding their dialogues on personas and temporal event graphs. Moreover, we equip each agent with the capability of sharing and reacting to images. The generated conversations are verified and edited by human annotators for long-range consistency and grounding to the event graphs. Using this pipeline, we collect LoCoMo, a dataset of very long-term conversations, each encompassing 300 turns and 9K tokens on avg., over up to 35 sessions. Based on LoCoMo, we present a comprehensive evaluation benchmark to measure long-term memory in models, encompassing question answering, event summarization, and multi-modal dialogue generation tasks. Our experimental results indicate that LLMs exhibit challenges in understanding lengthy conversations and comprehending long-range temporal and causal dynamics within dialogues. Employing strategies like long-context LLMs or RAG can offer improvements but these models still substantially lag behind human performance.",
+  "comments": [
+    "19 pages; Project page: <a href=\"https://snap-research.github.io/locomo/\" rel=\"external noopener nofollow\" class=\"link-external link-https\">this https URL</a>"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2402.17753",
+  "local_file": "07_评测与基准/2024_LoCoMo_2402.17753.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 1608560,
+  "sha256": "218188e1d66a553afe324491e3e5e5d0af107196c9ff32c65bb3640ebf638539",
+  "pdf_eof": true,
+  "venue_source": "https://aclanthology.org/2024.acl-long.747/",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": {
+    "title": "Evaluating Very Long-Term Conversational Memory of LLM Agents",
+    "count": null,
+    "source": "https://api.crossref.org/works?query.title=Evaluating+Very+Long-Term+Conversational+Memory+of+LLM+Agents&rows=3",
+    "date": "2026-10-20",
+    "reason": "curl: (56) The requested URL returned error: 429\n"
+  },
+  "pages": 19,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2402.17753v1"
+  ],
+  "id": "M048",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M048_LoCoMo_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M048_LoCoMo_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

@@ -1,0 +1,96 @@
+Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (V olume 1: Long Papers), pages 32309–32328
+July 2-7, 2026 ©2026 Association for Computational Linguistics
+StratMem-Bench: Evaluating Strategic Memory Use in Virtual
+Character Conversation Beyond Factual Recall
+Yerong Wu1,2, Tianxing Wu1,2*, Minghao Zhu3, Hangyu Sha1,2, Haofen Wang4*
+1School of Computer Science and Engineering, Southeast University, China
+2Key Laboratory of New Generation Artificial Intelligence Technology and
+its Interdisciplinary Applications (Southeast University), Ministry of Education, China
+3Independent Researcher
+4College of Design and Innovation, Tongji University, China
+{yerong.wu,tianxingwu}@seu.edu.cn, carter.whfcarter@gmail.com
+Abstract
+Achieving realistic human-like conversation
+for virtual characters requires not only a sim-
+ple memorization and recall of past events,
+but also the strategic utilization of memory to
+meet factual needs and social engagement. Cur-
+rent memory utilization relevant (e.g., memory-
+augmented generation, long-term dialogue, and
+etc.) benchmarks overlook this nuance, treat-
+ing memory primarily as a static repository
+of facts rather than a dynamic resource to be
+strategically deployed in dialogues. To ad-
+dress this gap, we design STRATMEM-B ENCH ,
+a new benchmark to evaluate strategic mem-
+ory use in character-centric dialogues. This
+dataset comprises 657 instances where vir-
+tual characters must navigate heterogeneous
+memory pools containing required, support-
+ive, and irrelevant memories. We also pro-
+pose a framework with different evaluation
+metrics including Strict Memory Compliance,
+Memory Integration Quality, Proactive Enrich-
+ment Score and Conditional Irrelevance Rate,
+and to evaluate strategic memory use capa-
+bilities of virtual characters. Experiments on
+STRATMEM-B ENCH which leverage the state-
+of-the-art large language models as virtual char-
+acters show that all models perform well at
+distinguishing between required and irrelevant
+memories, but struggle once supportive memo-
+ries are introduced into the decision process.
+1 Introduction
+Memory use in human conversation involves more
+than the retrieval of stored information, and speak-
+ers must strategically decide which information
+to deploy in response to the demands of an inter-
+action. Information aligned with a speaker’s cur-
+rent dialogue objective is selectively activated via
+spreading activation mechanisms (Collins and Lof-
+tus, 1975; Anderson, 1983), whereas information
+that does not serve the ongoing communicative con-
+text is actively suppressed (Anderson and Green,
+*Corresponding authors.
+2001; Nelson and Narens, 1990). Thus, conversa-
+tional utterances emerge from a continual process
+of selection, in which speakers determine what to
+express based on its relevance to their current so-
+cial goals (Pasupathi, 2001; Alea and Bluck, 2003).
+This notion is consistent with pragmatic theories
+of communication, such as the Gricean Maxims
+(Grice, 1975), which require speakers to provide in-
+formation that is both relevant to the conversational
+context (Maxim of Relation) and appropriately in-
+formative (Maxim of Quantity). To enable virtual
+characters to speak in a human-like manner, they
+must exhibit strategic memory control analogous
+to that observed in human conversation. In recent
+years, large language models (LLMs) have become
+the dominant backbone for building virtual charac-
+ters (Maharana et al., 2024), owing to their strong
+capabilities of text generation and context under-
+standing. However, despite having access to the
+given memories, modern LLM-based virtual char-
+acters lack the ability of strategically using this
+information for generating responses (Wu et al.,
+2024; Maharana et al., 2024).
+To solve this problem, it is necessary to make
+strategic memory use measurable. We first partition
+memories into three categories, i.e., required, sup-
+portive, and irrelevant memories denoted as must,
+nice, and irr, respectively. must memories are
+required to ensure response correctness; nice mem-
+ories provide supportive information which can
+enrich responses through personalization, empathy,
+or social coherence; irr memories correspond to
+information that is irrelevant to the current interac-
+tion and should be actively suppressed. Based on
+this, strategic memory use refers to using all must
+memories, incorporating some nice memories in
+appropriate ways, and avoiding the use of irr mem-
+ories. Figure 1 illustrates an example of strategic
+memory use, comparing it with minimal memory
+use (with only must memories) and over-inclusive
+memory use (introducing irr memories).
+32309

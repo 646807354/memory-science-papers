@@ -1,0 +1,89 @@
+PlugMem: A Task-Agnostic Plugin Memory Module for LLM Agents
+Ke Yang* 1 Zixi Chen * 2 Xuan He * 1 Jize Jiang * 1
+Michel Galley 3 Chenglong Wang 3 Jianfeng Gao 3 Jiawei Han 1 ChengXiang Zhai 1
+Abstract
+Long-term memory is essential for large lan-
+guage model (LLM) agents operating in com-
+plex environments, yet existing memory de-
+signs are either task-specific and non-transferable,
+or task-agnostic but less effective due to low
+task-relevance and context explosion from raw
+memory retrieval. We propose PLUGMEM, a
+task-agnostic plugin memory module that can
+be attached to arbitrary LLM agents without
+task-specific redesign. Motivated by the fact
+that decision-relevant information is concentrated
+as abstract knowledge rather than raw experi-
+ence, we draw on cognitive science to struc-
+ture episodic memories into a compact, exten-
+sible knowledge-centric memory graph that ex-
+plicitly represents propositional and prescriptive
+knowledge. This representation enables efficient
+memory retrieval and reasoning over task-relevant
+knowledge, rather than verbose raw trajectories,
+and departs from other graph-based methods like
+GraphRAG by treatingknowledgeas the unit of
+memory access and organization instead of enti-
+ties or text chunks. We evaluate PLUGMEMun-
+changed across three heterogeneous benchmarks
+(long-horizon conversational question answering,
+multi-hop knowledge retrieval, and web agent
+tasks). The results show that PLUGMEMcon-
+sistently outperforms task-agnostic baselines and
+exceeds task-specific memory designs, while also
+achieving the highest information density under a
+unified information-theoretic analysis. Code and
+data are available at https://github.com/TIMAN-
+group/PlugMem.
+1University of Illinois Urbana-Champaign 2Tsinghua Uni-
+versity 3Microsoft Research. Correspondence to: Ke Yang
+<key4@illinois.edu>, ChengXiang Zhai<czhai@illinois.edu>.
+Proceedings of the 43 rd International Conference on Machine
+Learning, Seoul, South Korea. PMLR 306, 2026. Copyright 2026
+by the author(s).
+1Each point corresponds to a memory method evaluated on
+Num of Mem T oken (Normalized)
+PMI (Normalized)
+  PlugMem (LME)
+  PlugMem (HPQA)
+PlugMem (WA)
+Vanilla Retrieval
+A-Mem
+LiCoMemory
+RAPTOR
+HippoRAG2
+AWM
+ Higher utility
+ Lower cost
+Figure 1.A utility–cost visualization of agentic memory ap-
+proaches.1PLUGMEM , evaluated unchanged across heteroge-
+neous benchmarks requiring processing multiple memory
+types, achieves the highest decision-making utility of mem-
+ory at the lowest agent-side memory cost.
+1. Introduction
+Large language model (LLM) agents increasingly operate
+in settings that require long-term memory, where relevant
+information is distributed across long interaction histories
+and must be reused to support future decisions (Wang et al.,
+2024a; Yang & Zhai, 2025). However, naively accumulating
+past interactions as raw context quickly leads to unbounded
+memory growth, high computational cost, and degraded per-
+formance (Packer et al., 2024; Liu et al., 2023). To address
+this, many agent architectures rely on external memory mod-
+ules to store and retrieve past experience. Yet most existing
+memory designs tightly couple memory representation and
+retrieval to specific tasks or benchmarks, relying on hand-
+crafted heuristics for what to store and how to use it (Wang
+et al., 2024b; Guti ´errez et al., 2025). While effective in
+at least one of three benchmarks, i.e., LongMemEval (Wu et al.,
+2024), HotpotQA (Yang et al., 2018) and WebArena (Zhou et al.,
+2024), plotted in a normalized utility–cost space to enable cross-
+task visualization and to accommodate baselines that are not ap-
+plicable to all benchmarks. Both axes are min–max normalized,
+which linearly rescales values to a fixed range (e.g., [0,1] ) while
+preserving relative ordering across methods. Curves are obtained
+by sweeping the memory token budget. The normalization is ap-
+plied solely for visualization; detailed benchmark-specific analyses
+using raw PMI values and token numbers are reported in Section 4
+and Figure 5.
+1

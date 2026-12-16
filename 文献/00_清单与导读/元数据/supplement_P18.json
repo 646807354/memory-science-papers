@@ -1,0 +1,159 @@
+{
+  "arxiv": "",
+  "short": "A_MemGuard",
+  "category": "10_可靠性与安全",
+  "title": "A-MemGuard: A Proactive Defense Framework For LLM-Based Agent Memory",
+  "authors": [
+    "Qianshan Wei",
+    "Tengchao Yang",
+    "Yaochen Wang",
+    "Xinfeng Li",
+    "Lijun Li",
+    "Zhenfei Yin",
+    "Yi Zhan",
+    "Thorsten Holz",
+    "Zhiqiang Lin",
+    "Xiaofeng Wang"
+  ],
+  "date": "2026",
+  "updated": "",
+  "venue": "ICML 2026",
+  "venue_source": "https://proceedings.mlr.press/v306/wei26ac.html",
+  "source": "https://proceedings.mlr.press/v306/wei26ac.html",
+  "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wei26ac/wei26ac.pdf",
+  "local_file": "10_可靠性与安全/2026_A_MemGuard_P18.pdf",
+  "priority": "P1",
+  "note": "一致性检查与教训记忆结合，防御污染及自强化错误",
+  "abstract": "Large Language Model (LLM) agents use memory to learn from past interactions. However, this reliance on memory introduces a critical security risk: an adversary can inject seemingly harmless records into an agent’s memory to manipulate its future behavior. This vulnerability is characterized by two core aspects: First, the malicious effect of injected records is only activated within a specific context, making them hard to detect when individual memory entries are audited in isolation. Second, once triggered, the manipulation can initiate a self-reinforcing error cycle: the corrupted outcome is stored as precedent, which not only amplifies the initial error but also progressively lowers the threshold for similar attacks in the future. To address these challenges, we introduce A-MemGuard (Agent-Memory Guard), the first defense framework for LLM agent memory. The core idea of our work is the insight that memory itself must become both self-checking and self-correcting . Without modifying the agent’s core architecture, A-MemGuard combines two mechanisms: (1) consensus-based validation , which detects anomalies by comparing reasoning paths derived from multiple related memories and (2) a dual-memory structure , where detected failures are distilled into “lessons” stored separately and consulted before future actions, breaking error cycles and enabling adaptation. Comprehensive evaluations on multiple benchmarks show that A-MemGuard effectively cuts attack success rates by over 95% while incurring a minimal utility cost. This work shifts LLM memory security from static filtering to a proactive, experience-driven model where defenses strengthen over time.",
+  "metadata": {
+    "": [
+      "",
+      "IE=edge"
+    ],
+    "viewport": [
+      "width=device-width, initial-scale=1"
+    ],
+    "description": [
+      "A-MemGuard: A Proactive Defense Framework For LLM-Based Agent MemoryQianshan Wei, Tengchao Yang, Yaochen Wang, Xinfeng Li, Lijun Li, ..."
+    ],
+    "citation_publisher": [
+      "PMLR"
+    ],
+    "citation_title": [
+      "A-MemGuard: A Proactive Defense Framework For LLM-Based Agent Memory"
+    ],
+    "citation_language": [
+      "en"
+    ],
+    "citation_abstract_html_url": [
+      "https://proceedings.mlr.press/v306/wei26ac.html"
+    ],
+    "citation_pdf_url": [
+      "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wei26ac/wei26ac.pdf"
+    ],
+    "citation_firstpage": [
+      "134176"
+    ],
+    "citation_lastpage": [
+      "134202"
+    ],
+    "citation_author": [
+      "Qianshan Wei",
+      "Tengchao Yang",
+      "Yaochen Wang",
+      "Xinfeng Li",
+      "Lijun Li",
+      "Zhenfei Yin",
+      "Yi Zhan",
+      "Thorsten Holz",
+      "Zhiqiang Lin",
+      "Xiaofeng Wang"
+    ],
+    "citation_publication_date": [
+      "2026/09/29"
+    ],
+    "citation_inbook_title": [
+      "International Conference on Machine Learning"
+    ],
+    "citation_conference_title": [
+      "International Conference on Machine Learning"
+    ],
+    "citation_issn": [
+      "2640-3498"
+    ],
+    "twitter:card": [
+      "summary"
+    ],
+    "twitter:title": [
+      "A-MemGuard: A Proactive Defense Framework For LLM-Based Agent Memory"
+    ],
+    "twitter:site": [
+      "@MLResearchPress"
+    ],
+    "twitter:description": [
+      "Large Language Model (LLM) agents use memory to learn from past interactions. However, this reliance on memory introduces a critical security risk: an advers..."
+    ],
+    "twitter:image": [
+      "https://proceedings.mlr.press/v306/assets/images/logo-pmlr.png"
+    ],
+    "twitter:image:alt": [
+      "PMLR Logo"
+    ],
+    "og:title": [
+      "A-MemGuard: A Proactive Defense Framework For LLM-Based Agent Memory"
+    ],
+    "og:description": [
+      "Large Language Model (LLM) agents use memory to learn from past interactions. However, this reliance on memory introduces a critical security risk: an adversary can inject seemingly harmless record..."
+    ],
+    "og:type": [
+      "article"
+    ],
+    "article:published_time": [
+      "2026-09-29T00:00:00+00:00"
+    ],
+    "og:url": [
+      "https://proceedings.mlr.press/v306/wei26ac.html"
+    ],
+    "og:image": [
+      "https://proceedings.mlr.press/v306/assets/images/logo-pmlr.png"
+    ],
+    "og:site_name": [
+      "PMLR"
+    ]
+  },
+  "attempts": [
+    {
+      "url": "https://proceedings.mlr.press/v306/wei26ac.html",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wei26ac/wei26ac.pdf",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "original_report_key": "P18",
+  "source_type": "conference",
+  "date_kind": "正式会议年份；原页面更细日期保留于metadata_date，不据此推断首发日期",
+  "version_note": "会议官方页面链接的公开全文；作者信息取自该页面",
+  "citation_metrics": null,
+  "status": "已下载并通过PDF解析",
+  "bytes": 1192680,
+  "sha256": "8af8847de1b88f69b3a740c3c696567c42af902a11f4b58b4e1e298465557120",
+  "comments": [],
+  "metadata_date": "2026/09/29",
+  "pages": 27,
+  "pdf_parse": "通过",
+  "pdf_eof": true,
+  "pdf_version_detected": [],
+  "id": "M080",
+  "translations": [
+    {
+      "provider": "doc2x",
+      "path": "翻译/02_doc2x/2026_A_MemGuard_P18.pdf_ot_dbdhkak91nqc73869b90/2026_A_MemGuard_P18_translated.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/02_doc2x/2026_A_MemGuard_P18.pdf_ot_dbdhkak91nqc73869b90/2026_A_MemGuard_P18_translated.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

@@ -1,0 +1,47 @@
+Fortunate Recall: Ontology-Driven Memory Lifecycle
+Management
+for Persistent Coherence in LLMs
+Ansuman Mullick
+Bilkent University
+Eray Tüzün
+Bilkent University
+Abstract
+Current LLM memory systems treat all personal facts identically, storing them
+in flat vector stores or knowledge graphs with uniform retention, so stores grow
+unboundedly while retrieval precision degrades. The core challenge is lifecycle
+management: whichmemoriesshouldpersist,whichshouldbereplaced,andatwhat
+rate, conditioned on the behavioral type of each fact.Fortunate Recall(FR) is a
+composablepolicylayerthatclassifiespersonalfactsintoa10+1behavioralontology
+andappliescategory-specificlifecyclepolicies(differentialtemporaldecay,slot-key
+supersession, event-time validity, and category-aware retrieval routing) as deter-
+ministic functions over LLM-extracted metadata. The lifecycle policy layer is pure
+math; the LLM is used at ingestion and for a single lightweight candidate-selection
+stepatretrieval. FR-Bank,ourinfrastructure-independentimplementation,achieves
+76.9% pass rate onLifecycleBench, a new 516-question temporal-disambiguation
+benchmark, outperforming Mem0 (61%), A-MEM (65.3%), Memory-R1 (66.9%),
+and MemoryOS (70.5%) across seven system configurations, and reaches 75.2%
+on the full 500-question LongMemEval-S benchmark under the canonical Wu et
+al. (ICLR 2025) judge protocol, demonstrating that lifecycle policies impose no
+measurable aggregate cost on standard retrieval tasks. A pre-registered ablation
+locates where the gains originate. Replacing the typed layer with three generic
+lifecycle primitives over a semantic-only ranker leaves correctness statistically
+unchanged (Δ =−1.7 pp, 95% CI [−6.0,+2.7] , n.s.), so thegeneric lifecycle
+metadatacarries the correctness advantage; what the behavioral ontology carries is
+calibration, halving downstream confabulation (12.0% vs. 24.2% over all queries,
+𝑝 <0.001 ) by making per-category parameterization feasible where no single
+global weight is. End-to-end, FR-Bank reduces confabulation from Mem0’s 45.1%
+to 22.4% over answered queries and from 32.2% to 13.0% over all 516 queries,
+whileansweringmoreofthemcorrectly(31.2%vs.18.6%);thehierarchyreplicates
+on the open-weight Kimi K2.5 generator, and upgrading Mem0’s extractor to
+gpt-4.1-mini narrows the retrieval gap without touching its structural deficits on
+supersession and retraction. The decomposition transfers toBEAM(ICLR 2026),
+a benchmark constructed independently of this work: 46.8% correct vs. Mem0’s
+32.9% over 280 questions, splitting into+23 to +26 from the generic metadata
+and +10 to +13 from the ontology, concentrated in contradiction resolution. A
+six-point granularity sweep places the ontology’s benefit on a plateau from roughly
+seven effective policy clusters, so 10+1 is an interpretable point on that plateau
+rather than a uniquely necessary granularity. The ontology, benchmark, and code
+are released as supplementary material and will be made publicly available upon
+publication.
+Preprint. Under review.
+arXiv:2609.10413v1  [cs.AI]  9 Sep 2026

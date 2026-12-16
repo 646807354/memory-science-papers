@@ -1,0 +1,52 @@
+Published as a conference paper at ICLR 2026
+MEMENTO: TOWARD ANALL-DAYPROACTIVEASSIS-
+TANT FORULTRA-LONGSTREAMINGVIDEO
+Hongxiang Jiang1 Zengrui Ge2 Guo Chen3 Qixiong Wang4
+Jile Jiao1 Xuetao Feng1 Yuan Wang5 Yan Wang*1
+1Deepeleph Intelligent Technology 2Henan Univeristy
+3Beijing University of Aeronautics and Astronautics 4Xiaohongshu 5Tsinghua University
+wy84378@intime.com.cn
+ABSTRACT
+Multimodal large language models have demonstrated impressive capabilities in
+visual-language understanding, particularly in offline video tasks. More recently,
+the emergence of online video modeling has introduced early forms of active
+interaction. However, existing models, typically limited to tens of minutes, are
+not yet capable of all-day proactive understanding over ultra-long video streams.
+They struggle to maintain long-term context online, as they suffer from token
+accumulation and lack scalable memory mechanisms. These limitations hinder
+critical tasks such as reminding users that medication was taken hours earlier—an
+ability that exemplifies the shift from reactive to memory-oriented assistants with
+long-term reasoning. To bridge this gap, we present Memento, the first proactive
+vision-language framework for ultra-long streaming video. To avoid token growth
+and support scalable long-duration understanding, we introduce Dynamic Memory
+and Query-related Memory Selection, enabling sparse memory retention and effi-
+cient retrieval. To address the training challenges of memory-based modeling, we
+propose Step-Aware Memory Attention, which aligns memory access with tempo-
+ral steps for stable supervision. To support both training and evaluation of active,
+long-term behavior, we construct Memento-54K and MementoBench, a dataset-
+benchmark suite covering diverse tasks on text, object, and action across video
+streams up to 7 hours. Experiments demonstrate that Memento achieves superior
+performance, paving the way toward reliable all-day proactive video assistants.
+1 INTRODUCTION
+Recent advancements in large language models (LLMs) (Ouyang et al., 2022; Touvron et al., 2023;
+Yang et al., 2024b;a; Xin et al., 2025; Guo et al., 2025) and vision-language models (VLMs) (Liu
+et al., 2023; 2024a; Achiam et al., 2023; Bai et al., 2025) have shown remarkable progress in video
+understanding, particularly with the emergence of long-form (Ren et al., 2024; Song et al., 2024a;
+Zeng et al., 2025) and online video LLMs (Chen et al., 2024a; Wu et al., 2024b; Li et al., 2025a;
+Qian et al., 2025). Such progress has further raised expectations for an all-day, proactive assistant.
+This assistant would continuously perceive the environment through ultra-long video streams and
+proactively interact with humans, rather than merely responding passively to explicit user queries.
+Achieving this capability would not only fundamentally transform the role of AI assistants in daily
+human activities, but also represent a critical step toward genuine autonomous agents (Fan et al.,
+2024; Wang et al., 2024b; Putta et al., 2024; Hong et al., 2024).
+Despite this promising progress, existing models still fall short of realizing such a proactive assistant
+in practice. Their limitations become especially evident in scenarios requiring extremely long-term
+behavioral monitoring and temporal reasoning. For instance, an all-day assistant should be able to
+recall whether the user has already taken a specific medication hours ago, detect that the same object
+has been accessed multiple times throughout the day, or notice a warning text previously ignored.
+Fig. 1 illustrates a detailed case, inspired by a scene from the filmMemento: the wife asks for an
+insulin shot three times within a few hours, but the husband, due to short-term memory loss, fails to
+recognize the repeated requests, potentially leading to serious consequences. In this scenario, existing
+long-form video models fail to assist during critical moments. They cannot issue timely warnings
+during the shots and fail to respond accurately. On the other hand, even the most advanced online
+1

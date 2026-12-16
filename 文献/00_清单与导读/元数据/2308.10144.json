@@ -1,0 +1,89 @@
+{
+  "category": "04_经验反思与程序性记忆",
+  "arxiv": "2308.10144",
+  "short": "ExpeL",
+  "venue": "AAAI 2024",
+  "note": "从成功失败轨迹提炼可复用经验",
+  "priority": "P0",
+  "source": "https://arxiv.org/abs/2308.10144",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "ExpeL: LLM Agents Are Experiential Learners"
+    ],
+    "citation_author": [
+      "Zhao, Andrew",
+      "Huang, Daniel",
+      "Xu, Quentin",
+      "Lin, Matthieu",
+      "Liu, Yong-Jin",
+      "Huang, Gao"
+    ],
+    "citation_date": [
+      "2023/08/20"
+    ],
+    "citation_online_date": [
+      "2024/12/20"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2308.10144"
+    ],
+    "citation_arxiv_id": [
+      "2308.10144"
+    ],
+    "citation_abstract": [
+      "The recent surge in research interest in applying large language models (LLMs) to decision-making tasks has flourished by leveraging the extensive world knowledge embedded in LLMs. While there is a growing demand to tailor LLMs for custom decision-making tasks, finetuning them for specific tasks is resource-intensive and may diminish the model's generalization capabilities. Moreover, state-of-the-art language models like GPT-4 and Claude are primarily accessible through API calls, with their parametric weights remaining proprietary and unavailable to the public. This scenario emphasizes the growing need for new methodologies that allow learning from agent experiences without requiring parametric updates. To address these problems, we introduce the Experiential Learning (ExpeL) agent. Our agent autonomously gathers experiences and extracts knowledge using natural language from a collection of training tasks. At inference, the agent recalls its extracted insights and past experiences to make informed decisions. Our empirical results highlight the robust learning efficacy of the ExpeL agent, indicating a consistent enhancement in its performance as it accumulates experiences. We further explore the emerging capabilities and transfer learning potential of the ExpeL agent through qualitative observations and additional experiments."
+    ]
+  },
+  "title": "ExpeL: LLM Agents Are Experiential Learners",
+  "authors": [
+    "Zhao, Andrew",
+    "Huang, Daniel",
+    "Xu, Quentin",
+    "Lin, Matthieu",
+    "Liu, Yong-Jin",
+    "Huang, Gao"
+  ],
+  "date": "2023/08/20",
+  "updated": "2024/12/20",
+  "abstract": "The recent surge in research interest in applying large language models (LLMs) to decision-making tasks has flourished by leveraging the extensive world knowledge embedded in LLMs. While there is a growing demand to tailor LLMs for custom decision-making tasks, finetuning them for specific tasks is resource-intensive and may diminish the model's generalization capabilities. Moreover, state-of-the-art language models like GPT-4 and Claude are primarily accessible through API calls, with their parametric weights remaining proprietary and unavailable to the public. This scenario emphasizes the growing need for new methodologies that allow learning from agent experiences without requiring parametric updates. To address these problems, we introduce the Experiential Learning (ExpeL) agent. Our agent autonomously gathers experiences and extracts knowledge using natural language from a collection of training tasks. At inference, the agent recalls its extracted insights and past experiences to make informed decisions. Our empirical results highlight the robust learning efficacy of the ExpeL agent, indicating a consistent enhancement in its performance as it accumulates experiences. We further explore the emerging capabilities and transfer learning potential of the ExpeL agent through qualitative observations and additional experiments.",
+  "comments": [
+    "Accepted by the 38th Annual AAAI Conference on Artificial Intelligence (AAAI-24)"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2",
+    "3"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2308.10144",
+  "local_file": "04_经验反思与程序性记忆/2023_ExpeL_2308.10144.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 9870272,
+  "sha256": "01e533d81fb4a5f91797c073a9b1929acbaa64da45a592b26563ca7d135024f3",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2308.10144",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": {
+    "title": "ExpeL: LLM Agents Are Experiential Learners",
+    "count": 151,
+    "doi": "10.1609/aaai.v38i17.29936",
+    "source": "https://api.crossref.org/works?query.title=ExpeL%3A+LLM+Agents+Are+Experiential+Learners&rows=3",
+    "date": "2026-10-20",
+    "scope": "Crossref单一DOI记录；不合并预印本和其他版本，不能直接跨数据库比较"
+  },
+  "pages": 38,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2308.10144v3"
+  ],
+  "id": "M029",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M029_ExpeL_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M029_ExpeL_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

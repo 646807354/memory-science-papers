@@ -1,0 +1,78 @@
+{
+  "category": "05_长期结构化记忆系统",
+  "arxiv": "2501.13956",
+  "short": "Zep",
+  "venue": "arXiv 2025（正式发表未核实）",
+  "note": "时间知识图谱支持长期记忆",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2501.13956",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Zep: A Temporal Knowledge Graph Architecture for Agent Memory"
+    ],
+    "citation_author": [
+      "Rasmussen, Preston",
+      "Paliychuk, Pavlo",
+      "Beauvais, Travis",
+      "Ryan, Jack",
+      "Chalef, Daniel"
+    ],
+    "citation_date": [
+      "2025/01/20"
+    ],
+    "citation_online_date": [
+      "2025/01/20"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2501.13956"
+    ],
+    "citation_arxiv_id": [
+      "2501.13956"
+    ],
+    "citation_abstract": [
+      "We introduce Zep, a novel memory layer service for AI agents that outperforms the current state-of-the-art system, MemGPT, in the Deep Memory Retrieval (DMR) benchmark. Additionally, Zep excels in more comprehensive and challenging evaluations than DMR that better reflect real-world enterprise use cases. While existing retrieval-augmented generation (RAG) frameworks for large language model (LLM)-based agents are limited to static document retrieval, enterprise applications demand dynamic knowledge integration from diverse sources including ongoing conversations and business data. Zep addresses this fundamental limitation through its core component Graphiti -- a temporally-aware knowledge graph engine that dynamically synthesizes both unstructured conversational data and structured business data while maintaining historical relationships. In the DMR benchmark, which the MemGPT team established as their primary evaluation metric, Zep demonstrates superior performance (94.8% vs 93.4%). Beyond DMR, Zep's capabilities are further validated through the more challenging LongMemEval benchmark, which better reflects enterprise use cases through complex temporal reasoning tasks. In this evaluation, Zep achieves substantial results with accuracy improvements of up to 18.5% while simultaneously reducing response latency by 90% compared to baseline implementations. These results are particularly pronounced in enterprise-critical tasks such as cross-session information synthesis and long-term context maintenance, demonstrating Zep's effectiveness for deployment in real-world applications."
+    ]
+  },
+  "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+  "authors": [
+    "Rasmussen, Preston",
+    "Paliychuk, Pavlo",
+    "Beauvais, Travis",
+    "Ryan, Jack",
+    "Chalef, Daniel"
+  ],
+  "date": "2025/01/20",
+  "updated": "2025/01/20",
+  "abstract": "We introduce Zep, a novel memory layer service for AI agents that outperforms the current state-of-the-art system, MemGPT, in the Deep Memory Retrieval (DMR) benchmark. Additionally, Zep excels in more comprehensive and challenging evaluations than DMR that better reflect real-world enterprise use cases. While existing retrieval-augmented generation (RAG) frameworks for large language model (LLM)-based agents are limited to static document retrieval, enterprise applications demand dynamic knowledge integration from diverse sources including ongoing conversations and business data. Zep addresses this fundamental limitation through its core component Graphiti -- a temporally-aware knowledge graph engine that dynamically synthesizes both unstructured conversational data and structured business data while maintaining historical relationships. In the DMR benchmark, which the MemGPT team established as their primary evaluation metric, Zep demonstrates superior performance (94.8% vs 93.4%). Beyond DMR, Zep's capabilities are further validated through the more challenging LongMemEval benchmark, which better reflects enterprise use cases through complex temporal reasoning tasks. In this evaluation, Zep achieves substantial results with accuracy improvements of up to 18.5% while simultaneously reducing response latency by 90% compared to baseline implementations. These results are particularly pronounced in enterprise-critical tasks such as cross-session information synthesis and long-term context maintenance, demonstrating Zep's effectiveness for deployment in real-world applications.",
+  "comments": [
+    "12 pages, 3 tables"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2501.13956",
+  "local_file": "05_长期结构化记忆系统/2025_Zep_2501.13956.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 148771,
+  "sha256": "d26f7eb599540e8b14d75e7efda58a07661abbb1b864e58323b5768475a15d42",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2501.13956",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 12,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2501.13956v1"
+  ],
+  "id": "M036",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M036_Zep_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M036_Zep_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

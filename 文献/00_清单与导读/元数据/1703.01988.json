@@ -1,0 +1,82 @@
+{
+  "category": "01_历史基础与神经记忆",
+  "arxiv": "1703.01988",
+  "short": "Neural_Episodic_Control",
+  "venue": "ICML 2017",
+  "note": "可微分字典用于情景控制",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/1703.01988",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Neural Episodic Control"
+    ],
+    "citation_author": [
+      "Pritzel, Alexander",
+      "Uria, Benigno",
+      "Srinivasan, Sriram",
+      "Puigdomènech, Adrià",
+      "Vinyals, Oriol",
+      "Hassabis, Demis",
+      "Wierstra, Daan",
+      "Blundell, Charles"
+    ],
+    "citation_date": [
+      "2017/03/06"
+    ],
+    "citation_online_date": [
+      "2017/03/06"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/1703.01988"
+    ],
+    "citation_arxiv_id": [
+      "1703.01988"
+    ],
+    "citation_abstract": [
+      "Deep reinforcement learning methods attain super-human performance in a wide range of environments. Such methods are grossly inefficient, often taking orders of magnitudes more data than humans to achieve reasonable performance. We propose Neural Episodic Control: a deep reinforcement learning agent that is able to rapidly assimilate new experiences and act upon them. Our agent uses a semi-tabular representation of the value function: a buffer of past experience containing slowly changing state representations and rapidly updated estimates of the value function. We show across a wide range of environments that our agent learns significantly faster than other state-of-the-art, general purpose deep reinforcement learning agents."
+    ]
+  },
+  "title": "Neural Episodic Control",
+  "authors": [
+    "Pritzel, Alexander",
+    "Uria, Benigno",
+    "Srinivasan, Sriram",
+    "Puigdomènech, Adrià",
+    "Vinyals, Oriol",
+    "Hassabis, Demis",
+    "Wierstra, Daan",
+    "Blundell, Charles"
+  ],
+  "date": "2017/03/06",
+  "updated": "2017/03/06",
+  "abstract": "Deep reinforcement learning methods attain super-human performance in a wide range of environments. Such methods are grossly inefficient, often taking orders of magnitudes more data than humans to achieve reasonable performance. We propose Neural Episodic Control: a deep reinforcement learning agent that is able to rapidly assimilate new experiences and act upon them. Our agent uses a semi-tabular representation of the value function: a buffer of past experience containing slowly changing state representations and rapidly updated estimates of the value function. We show across a wide range of environments that our agent learns significantly faster than other state-of-the-art, general purpose deep reinforcement learning agents.",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/1703.01988",
+  "local_file": "01_历史基础与神经记忆/2017_Neural_Episodic_Control_1703.01988.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 2536595,
+  "sha256": "c361bf9b2da337893a5072143127b74904178e79d14a430471fb26ca2a1e09e5",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/1703.01988",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 12,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "1703.01988v1"
+  ],
+  "id": "M010",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M010_Neural_Episodic_Control_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M010_Neural_Episodic_Control_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

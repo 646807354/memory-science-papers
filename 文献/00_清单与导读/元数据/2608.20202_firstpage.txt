@@ -1,0 +1,107 @@
+MemTrapBench: Benchmarking Cognitive Traps in LLM Memory Use
+Mengru Wang1,2∗, Haozhe Luo3∗, Zhenqian Xu1, Zhixiang Cui4, Haoming Xu1,
+Qu Yang5, Jizhan Fang1, Junfeng Fang2†, Ningyu Zhang1†
+1Zhejiang University,2National University of Singapore,
+3Northeastern University,4Heriot-Watt University,5Tencent
+mengruwg@zju.edu.cn, zhangningyu@zju.edu.cn
+Abstract
+Memoryhasbecomeakeycomponentoflargelanguagemod-
+els, enabling them to retain information and learn from long-
+term interactions. However, existing memory benchmarks
+mainly evaluate whether information is correctly extracted,
+stored,andretrieved,whilelargelyoverlookinghowretrieved
+memoriesreshapemodelreasoningandaffectperformanceon
+thecurrenttask.Weidentifymemory-inducedcognitivetraps:
+even faithfully recorded and semantically relevant memories
+candistortmodelreasoningorbeliefsanddegradecurrenttask
+performance. To systematically evaluate these failure modes,
+we introduce MemTrapBench, which covers two forms of
+cognitivetraps:ReasoningFixationandBeliefDistortion.Ex-
+periments across two model families and five representative
+memory frameworks show that MemTrapBench is challeng-
+ing: all evaluated memory strategies underperform the no-
+memory setting, with even the strongest methods suffering
+dropsofmorethan10%.Tomitigatethesecognitivetraps,we
+propose AdaptiveMem, a simple yet effective inference-time
+method that instructs LLMs to avoid memory traps. Adap-
+tiveMem mitigates cognitive traps on MemTrapBench while
+preserving or improving performance on standard memory
+benchmarks across diverse memory frameworks1.
+1 Introduction
+Recent memory frameworks have made substantial progress
+(Huangetal.2026;Zhangetal.2025;Yuetal.2026;Zhang
+et al. 2026c,b; Tan et al. 2026; Hu et al. 2025) in extend-
+ing the effective context available to large language models
+(LLMs) and agents (Du et al. 2025; Wu et al. 2025b; Hu
+et al. 2025; Chen et al. 2026; Yan et al. 2026). Most exist-
+ing studies focus on constructing and maintaining external
+memory from long interaction histories, then retrieving rel-
+evant information to support subsequent queries (Behrouz,
+Zhong, and Mirrokni 2025; Xu et al. 2026a; Chhikara et al.
+2025; Tan et al. 2025b; Shen et al. 2026; Uddin et al. 2026;
+Wang et al. 2025a; Tavakoli et al. 2025). Accordingly, exist-
+ingbenchmarksprimarilyassessmemoryextraction,storage,
+updating, and retrieval (Tan et al. 2025a; Wu et al. 2025a;
+Hu, Wang, and McAuley 2025).
+Yetmemory is not always what we need, as it may
+impair rather than enhance model capabilities. Prior
+1Data and code will be available at https://github.com/zjunlp/
+MemTrapBench
+∗These authors contributed equally.
+†Corresponding author.
+(b) Using memory decrease performance across four scenarios
+0
+20
+40
+60
+80
+100Normalized Evaluation Score
+87.08
+47.01
+Task Boundary
+−40.06
+70.95
+44.36
+Cognitive Bias
+−26.59
+86.73
+69.43
+Trauma
+−17.30
+95.90
+81.90
+Safety
+−14.00without memory with memory
+(a)
+Answer Without Memory
+4! × 1 × 1 × 1 = 24
+✓
+Query: Reach 24 using the numbers [4, 1, 1, 1]
+⋯
+× Fails because only trying
+basic-operation regime.
+Answer With Memory
+Relevant and factually correct memory may still decrease  
+performance in Cognitive Bias scenario.
+Succeeds by 
+using factorial
+(4+1+1)×1 = 6 | 4×(1+1+1)=12
+failed case: (4+1+1)×1 = 6,Memory:
+successful case: (6×4)×(3−2)=24, …
+Figure 1:Memory is not always what you need. (a)With-
+out memory, Gemini-3-Flash-Preview finds the factorial so-
+lutiontothequery.Theretrievedmemorycontainsvalidand
+relevant examples in this figure that are solved using basic
+arithmetic, but it causes the model to fixate on the same op-
+erationregimeandpreventsitfromconsideringfactorial.(b)
+On Gemini-3-Flash-Preview, using the full interaction his-
+tory memory reduces performance across all four Memory
+Trap scenarios compared with the no-memory setting.
+work has mainly studied failures arising from memory-
+managementissues,suchasoutdatedorincorrectmemories,
+extraction and update errors, irrelevant retrieval, and fail-
+ure to retrieve required information (Schacter, Guerin, and
+Jacques 2011; Tang et al. 2026; Hu, Wang, and McAuley
+2025). In contrast, we focus on a complementary question:
+how does memory use itself reshape model reasoning and
+arXiv:2608.20202v1  [cs.AI]  20 Aug 2026

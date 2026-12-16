@@ -1,0 +1,82 @@
+{
+  "category": "07_评测与基准",
+  "arxiv": "2605.12493",
+  "short": "LongMemEval_V2",
+  "venue": "arXiv 2026（正式发表未核实）",
+  "note": "面向工作环境中的经验积累与同事式智能体",
+  "priority": "P0",
+  "source": "https://arxiv.org/abs/2605.12493",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues"
+    ],
+    "citation_author": [
+      "Wu, Di",
+      "Ji, Zixiang",
+      "Kawatkar, Asmi",
+      "Kwan, Bryan",
+      "Gu, Jia-Chen",
+      "Peng, Nanyun",
+      "Chang, Kai-Wei"
+    ],
+    "citation_date": [
+      "2026/05/12"
+    ],
+    "citation_online_date": [
+      "2026/05/12"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2605.12493"
+    ],
+    "citation_arxiv_id": [
+      "2605.12493"
+    ],
+    "citation_abstract": [
+      "Long-term memory is crucial for agents in specialized web environments, where success depends on recalling interface affordances, state dynamics, workflows, and recurring failure modes. However, existing memory benchmarks for agents mostly focus on user histories, short traces, or downstream task success, leaving open how to directly evaluate whether memory systems effectively internalize environment-specific experience. To address this gap, we introduce LongMemEval-V2 (LME-V2), a benchmark for evaluating whether memory systems can help agents acquire the experience needed to become knowledgeable colleagues in customized environments. LME-V2 contains 451 manually curated questions covering five core memory abilities for web agents: static state recall, dynamic state tracking, workflow knowledge, environment gotchas, and premise awareness. Questions are paired with history trajectories containing up to 500 trajectories and 115M tokens. We use a context gathering formulation: memory systems consume history trajectories and return compact evidence for downstream question answering. We propose a suite of two memory methods: AgentRunbook-R, an efficient RAG-based memory with knowledge pools for raw state observations, events, and strategy notes, and AgentRunbook-C, which stores trajectories as files and invokes a coding agent to gather evidence in an augmented sandbox. Experiments show that AgentRunbook-C achieves the best performance with 72.5% average accuracy, outperforming the strongest RAG baseline (48.5%) and the off-the-shelf coding agent baseline (69.3%). Despite the strong performance gains, coding agent based methods have high latency costs. While AgentRunbook-C advances the accuracy-latency Pareto frontier, substantial room for improvement remains. Together, these results establish LME-V2 as a challenging testbed for developing long-term memory systems for environment experience."
+    ]
+  },
+  "title": "LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues",
+  "authors": [
+    "Wu, Di",
+    "Ji, Zixiang",
+    "Kawatkar, Asmi",
+    "Kwan, Bryan",
+    "Gu, Jia-Chen",
+    "Peng, Nanyun",
+    "Chang, Kai-Wei"
+  ],
+  "date": "2026/05/12",
+  "updated": "2026/05/12",
+  "abstract": "Long-term memory is crucial for agents in specialized web environments, where success depends on recalling interface affordances, state dynamics, workflows, and recurring failure modes. However, existing memory benchmarks for agents mostly focus on user histories, short traces, or downstream task success, leaving open how to directly evaluate whether memory systems effectively internalize environment-specific experience. To address this gap, we introduce LongMemEval-V2 (LME-V2), a benchmark for evaluating whether memory systems can help agents acquire the experience needed to become knowledgeable colleagues in customized environments. LME-V2 contains 451 manually curated questions covering five core memory abilities for web agents: static state recall, dynamic state tracking, workflow knowledge, environment gotchas, and premise awareness. Questions are paired with history trajectories containing up to 500 trajectories and 115M tokens. We use a context gathering formulation: memory systems consume history trajectories and return compact evidence for downstream question answering. We propose a suite of two memory methods: AgentRunbook-R, an efficient RAG-based memory with knowledge pools for raw state observations, events, and strategy notes, and AgentRunbook-C, which stores trajectories as files and invokes a coding agent to gather evidence in an augmented sandbox. Experiments show that AgentRunbook-C achieves the best performance with 72.5% average accuracy, outperforming the strongest RAG baseline (48.5%) and the off-the-shelf coding agent baseline (69.3%). Despite the strong performance gains, coding agent based methods have high latency costs. While AgentRunbook-C advances the accuracy-latency Pareto frontier, substantial room for improvement remains. Together, these results establish LME-V2 as a challenging testbed for developing long-term memory systems for environment experience.",
+  "comments": [
+    "Work in Progress"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2605.12493",
+  "local_file": "07_评测与基准/2026_LongMemEval_V2_2605.12493.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 2372946,
+  "sha256": "5734ebfe844c4b8a846e2766fb7150aa8cbca62429c137935f3fbfc0ff2cd5c3",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2605.12493",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 32,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2605.12493v1"
+  ],
+  "id": "M051",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M051_LongMemEval_V2_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M051_LongMemEval_V2_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

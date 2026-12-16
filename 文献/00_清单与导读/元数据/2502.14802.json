@@ -1,0 +1,79 @@
+{
+  "category": "05_长期结构化记忆系统",
+  "arxiv": "2502.14802",
+  "short": "HippoRAG2",
+  "venue": "ICML 2025",
+  "note": "非参数持续学习与事实、关联记忆",
+  "priority": "P0",
+  "source": "https://arxiv.org/abs/2502.14802",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "From RAG to Memory: Non-Parametric Continual Learning for Large Language Models"
+    ],
+    "citation_author": [
+      "Gutiérrez, Bernal Jiménez",
+      "Shu, Yiheng",
+      "Qi, Weijian",
+      "Zhou, Sizhe",
+      "Su, Yu"
+    ],
+    "citation_date": [
+      "2025/02/20"
+    ],
+    "citation_online_date": [
+      "2025/06/19"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2502.14802"
+    ],
+    "citation_arxiv_id": [
+      "2502.14802"
+    ],
+    "citation_abstract": [
+      "Our ability to continuously acquire, organize, and leverage knowledge is a key feature of human intelligence that AI systems must approximate to unlock their full potential. Given the challenges in continual learning with large language models (LLMs), retrieval-augmented generation (RAG) has become the dominant way to introduce new information. However, its reliance on vector retrieval hinders its ability to mimic the dynamic and interconnected nature of human long-term memory. Recent RAG approaches augment vector embeddings with various structures like knowledge graphs to address some of these gaps, namely sense-making and associativity. However, their performance on more basic factual memory tasks drops considerably below standard RAG. We address this unintended deterioration and propose HippoRAG 2, a framework that outperforms standard RAG comprehensively on factual, sense-making, and associative memory tasks. HippoRAG 2 builds upon the Personalized PageRank algorithm used in HippoRAG and enhances it with deeper passage integration and more effective online use of an LLM. This combination pushes this RAG system closer to the effectiveness of human long-term memory, achieving a 7% improvement in associative memory tasks over the state-of-the-art embedding model while also exhibiting superior factual knowledge and sense-making memory capabilities. This work paves the way for non-parametric continual learning for LLMs. Code and data are available at https://github.com/OSU-NLP-Group/HippoRAG."
+    ]
+  },
+  "title": "From RAG to Memory: Non-Parametric Continual Learning for Large Language Models",
+  "authors": [
+    "Gutiérrez, Bernal Jiménez",
+    "Shu, Yiheng",
+    "Qi, Weijian",
+    "Zhou, Sizhe",
+    "Su, Yu"
+  ],
+  "date": "2025/02/20",
+  "updated": "2025/06/19",
+  "abstract": "Our ability to continuously acquire, organize, and leverage knowledge is a key feature of human intelligence that AI systems must approximate to unlock their full potential. Given the challenges in continual learning with large language models (LLMs), retrieval-augmented generation (RAG) has become the dominant way to introduce new information. However, its reliance on vector retrieval hinders its ability to mimic the dynamic and interconnected nature of human long-term memory. Recent RAG approaches augment vector embeddings with various structures like knowledge graphs to address some of these gaps, namely sense-making and associativity. However, their performance on more basic factual memory tasks drops considerably below standard RAG. We address this unintended deterioration and propose HippoRAG 2, a framework that outperforms standard RAG comprehensively on factual, sense-making, and associative memory tasks. HippoRAG 2 builds upon the Personalized PageRank algorithm used in HippoRAG and enhances it with deeper passage integration and more effective online use of an LLM. This combination pushes this RAG system closer to the effectiveness of human long-term memory, achieving a 7% improvement in associative memory tasks over the state-of-the-art embedding model while also exhibiting superior factual knowledge and sense-making memory capabilities. This work paves the way for non-parametric continual learning for LLMs. Code and data are available at https://github.com/OSU-NLP-Group/HippoRAG.",
+  "comments": [
+    "ICML 2025. Code and data are available at: <a href=\"https://github.com/OSU-NLP-Group/HippoRAG\" rel=\"external noopener nofollow\" class=\"link-external link-https\">this https URL</a>"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2502.14802",
+  "local_file": "05_长期结构化记忆系统/2025_HippoRAG2_2502.14802.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 2498688,
+  "sha256": "90fa6af3ee8298a6c3abef6df0a9b0f092496cb7d6b1c3e8b55c5c8f5b552eb3",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2502.14802",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 19,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2502.14802v2"
+  ],
+  "id": "M038",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M038_HippoRAG2_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M038_HippoRAG2_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

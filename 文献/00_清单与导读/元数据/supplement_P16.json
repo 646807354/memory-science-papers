@@ -1,0 +1,163 @@
+{
+  "arxiv": "",
+  "short": "AMA_Bench",
+  "category": "07_评测与基准",
+  "title": "AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications",
+  "authors": [
+    "Yujie Zhao",
+    "Boqin Yuan",
+    "Junbo Huang",
+    "Haocheng Yuan",
+    "Zhongming Yu",
+    "Haozhou Xu",
+    "Lanxiang Hu",
+    "Abhilash Shankarampeta",
+    "Zimeng Huang",
+    "Wentao Ni",
+    "Yuandong Tian",
+    "Jishen Zhao"
+  ],
+  "date": "2026",
+  "updated": "",
+  "venue": "ICML 2026",
+  "venue_source": "https://proceedings.mlr.press/v306/zhao26bs.html",
+  "source": "https://proceedings.mlr.press/v306/zhao26bs.html",
+  "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bs/zhao26bs.pdf",
+  "local_file": "07_评测与基准/2026_AMA_Bench_P16.pdf",
+  "priority": "P0",
+  "note": "评估包含状态、动作、观察与工具输出的长轨迹记忆",
+  "abstract": "Large Language Models (LLMs) are increasingly used as autonomous agents in complex, long-horizon applications, where effective memory is critical for sustained performance. Yet existing memory benchmarks are largely dialogue-centric, while real agent memory consists of continuous agent-environment interaction trajectories composed of states, actions, observations, and tool outputs. To address this gap, we introduce AMA-Bench ( A gent M emory with A ny length), a benchmark for evaluating long-horizon memory in realistic agentic settings. AMA-Bench combines real-world agent trajectories from representative applications with expert-curated QA, as well as synthetic trajectories that scale to arbitrary horizons with rule-based QA. Our study shows that existing memory systems underperform because they fail to capture causal and objective information and rely heavily on lossy similarity-based retrieval. We further propose AMA-Agent , a memory system based on causality-graph construction and tool-augmented retrieval. AMA-Agent achieves 57.22% accuracy on AMA-Bench, outperforming the strongest baseline by 11.16% . Resources are available at: https://ama-bench.github.io/.",
+  "metadata": {
+    "": [
+      "",
+      "IE=edge"
+    ],
+    "viewport": [
+      "width=device-width, initial-scale=1"
+    ],
+    "description": [
+      "AMA-Bench: Evaluating Long-Horizon Memory for Agentic ApplicationsYujie Zhao, Boqin Yuan, Junbo Huang, Haocheng Yuan, Zhongming Yu, ..."
+    ],
+    "citation_publisher": [
+      "PMLR"
+    ],
+    "citation_title": [
+      "AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications"
+    ],
+    "citation_language": [
+      "en"
+    ],
+    "citation_abstract_html_url": [
+      "https://proceedings.mlr.press/v306/zhao26bs.html"
+    ],
+    "citation_pdf_url": [
+      "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bs/zhao26bs.pdf"
+    ],
+    "citation_firstpage": [
+      "162781"
+    ],
+    "citation_lastpage": [
+      "162809"
+    ],
+    "citation_author": [
+      "Yujie Zhao",
+      "Boqin Yuan",
+      "Junbo Huang",
+      "Haocheng Yuan",
+      "Zhongming Yu",
+      "Haozhou Xu",
+      "Lanxiang Hu",
+      "Abhilash Shankarampeta",
+      "Zimeng Huang",
+      "Wentao Ni",
+      "Yuandong Tian",
+      "Jishen Zhao"
+    ],
+    "citation_publication_date": [
+      "2026/09/29"
+    ],
+    "citation_inbook_title": [
+      "International Conference on Machine Learning"
+    ],
+    "citation_conference_title": [
+      "International Conference on Machine Learning"
+    ],
+    "citation_issn": [
+      "2640-3498"
+    ],
+    "twitter:card": [
+      "summary"
+    ],
+    "twitter:title": [
+      "AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications"
+    ],
+    "twitter:site": [
+      "@MLResearchPress"
+    ],
+    "twitter:description": [
+      "Large Language Models (LLMs) are increasingly used as autonomous agents in complex, long-horizon applications, where effective memory is critical for sustain..."
+    ],
+    "twitter:image": [
+      "https://proceedings.mlr.press/v306/assets/images/logo-pmlr.png"
+    ],
+    "twitter:image:alt": [
+      "PMLR Logo"
+    ],
+    "og:title": [
+      "AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications"
+    ],
+    "og:description": [
+      "Large Language Models (LLMs) are increasingly used as autonomous agents in complex, long-horizon applications, where effective memory is critical for sustained performance. Yet existing memory benc..."
+    ],
+    "og:type": [
+      "article"
+    ],
+    "article:published_time": [
+      "2026-09-29T00:00:00+00:00"
+    ],
+    "og:url": [
+      "https://proceedings.mlr.press/v306/zhao26bs.html"
+    ],
+    "og:image": [
+      "https://proceedings.mlr.press/v306/assets/images/logo-pmlr.png"
+    ],
+    "og:site_name": [
+      "PMLR"
+    ]
+  },
+  "attempts": [
+    {
+      "url": "https://proceedings.mlr.press/v306/zhao26bs.html",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bs/zhao26bs.pdf",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "original_report_key": "P16",
+  "source_type": "conference",
+  "date_kind": "正式会议年份；原页面更细日期保留于metadata_date，不据此推断首发日期",
+  "version_note": "会议官方页面链接的公开全文；作者信息取自该页面",
+  "citation_metrics": null,
+  "status": "已下载并通过PDF解析",
+  "bytes": 6166469,
+  "sha256": "92793536aa40adbf8aab2dcacfc5ea4cf7e80722f3f51a891071edd1b1beec01",
+  "comments": [],
+  "metadata_date": "2026/09/29",
+  "pages": 29,
+  "pdf_parse": "通过",
+  "pdf_eof": true,
+  "pdf_version_detected": [],
+  "id": "M075",
+  "translations": [
+    {
+      "provider": "doc2x",
+      "path": "翻译/02_doc2x/2026_AMA_Bench_P16.pdf_ot_dbdh34alb0pc73aja3jg/2026_AMA_Bench_P16_translated.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/02_doc2x/2026_AMA_Bench_P16.pdf_ot_dbdh34alb0pc73aja3jg/2026_AMA_Bench_P16_translated.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

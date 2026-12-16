@@ -1,0 +1,1423 @@
+TY  - RPRT
+ID  - M001
+TI  - SOAR: An architecture for general intelligence
+AU  - Laird, John E.
+AU  - Newell, Allen
+AU  - Rosenbloom, Paul S.
+PY  - 1987
+UR  - https://doi.org/10.1016/0004-3702(87)90050-6
+N1  - Artificial Intelligence 1987; CMU存档的1987年作者技术报告AIP-9，与期刊论文对应；扫描件含前置页; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/02_doc2x/1987_Soar.pdf_ot_dbdh4milb0pc73fr6bm0/1987_Soar_translated.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M002
+TI  - A Cognitive Model of Episodic Memory Integrated With a General Cognitive Architecture
+AU  - Nuxoll, Andrew
+AU  - Laird, John E.
+PY  - 2004
+UR  - https://web.eecs.umich.edu/~soar/sitemaker/docs/pubs/nuxoll-2004-ICCM-epmem.pdf
+N1  - ICCM 2004; 作者大学主页公开稿; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/02_doc2x/2004_Soar_Episodic_2004.pdf_ot_dbdhi5491nqc73869a10/2004_Soar_Episodic_2004_translated.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M003
+TI  - Extending Cognitive Architecture with Episodic Memory
+AU  - Nuxoll, Andrew M.
+AU  - Laird, John E.
+PY  - 2007
+UR  - https://web.eecs.umich.edu/~soar/sitemaker/docs/pubs/AAAI2007_NuxollLaird_ver14%28final%29.pdf
+N1  - AAAI 2007; 作者大学主页公开稿; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译试用_2026-10-23/Soar_Episodic_2007_doc2x_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M004
+TI  - Memory Networks
+AU  - Weston, Jason
+AU  - Chopra, Sumit
+AU  - Bordes, Antoine
+PY  - 2014
+UR  - https://arxiv.org/abs/1410.3916
+N1  - ICLR 2015; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M004_Memory_Networks_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M005
+TI  - Neural Turing Machines
+AU  - Graves, Alex
+AU  - Wayne, Greg
+AU  - Danihelka, Ivo
+PY  - 2014
+UR  - https://arxiv.org/abs/1410.5401
+N1  - arXiv 2014（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M005_Neural_Turing_Machines_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M006
+TI  - End-To-End Memory Networks
+AU  - Sukhbaatar, Sainbayar
+AU  - Szlam, Arthur
+AU  - Weston, Jason
+AU  - Fergus, Rob
+PY  - 2015
+UR  - https://arxiv.org/abs/1503.08895
+N1  - NeurIPS 2015; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M006_End_to_End_Memory_Networks_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M007
+TI  - Hybrid computing using a neural network with dynamic external memory
+AU  - Graves, Alex
+AU  - Wayne, Greg
+AU  - Reynolds, Malcolm
+AU  - Harley, Tim
+AU  - Danihelka, Ivo
+AU  - Grabska-Barwińska, Agnieszka
+AU  - Gómez Colmenarejo, Sergio
+AU  - Grefenstette, Edward
+AU  - Ramalho, Tiago
+AU  - Agapiou, John
+AU  - Puigdomènech Badia, Adrià
+AU  - Hermann, Karl Moritz
+AU  - Zwols, Yori
+AU  - Ostrovski, Georg
+AU  - Cain, Adam
+AU  - King, Helen
+AU  - Summerfield, Christopher
+AU  - Blunsom, Phil
+AU  - Kavukcuoglu, Koray
+AU  - Hassabis, Demis
+PY  - 2016
+UR  - https://doi.org/10.1038/nature20101
+N1  - Nature 2016; 牛津大学标注的accepted manuscript；稿内题名为Symbolic Reasoning with Differentiable Neural Computers，正式发表题名见清单；含补充内容; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/02_doc2x/2016_DNC.pdf_ot_dbdhjbc91nqc73869aj0/2016_DNC_translated.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M008
+TI  - One-shot Learning with Memory-Augmented Neural Networks
+AU  - Santoro, Adam
+AU  - Bartunov, Sergey
+AU  - Botvinick, Matthew
+AU  - Wierstra, Daan
+AU  - Lillicrap, Timothy
+PY  - 2016
+UR  - https://arxiv.org/abs/1605.06065
+N1  - ICML 2016; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M008_Memory_Augmented_Meta_Learning_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M009
+TI  - Model-Free Episodic Control
+AU  - Blundell, Charles
+AU  - Uria, Benigno
+AU  - Pritzel, Alexander
+AU  - Li, Yazhe
+AU  - Ruderman, Avraham
+AU  - Leibo, Joel Z
+AU  - Rae, Jack
+AU  - Wierstra, Daan
+AU  - Hassabis, Demis
+PY  - 2016
+UR  - https://arxiv.org/abs/1606.04460
+N1  - arXiv 2016（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M009_Model_Free_Episodic_Control_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M010
+TI  - Neural Episodic Control
+AU  - Pritzel, Alexander
+AU  - Uria, Benigno
+AU  - Srinivasan, Sriram
+AU  - Puigdomènech, Adrià
+AU  - Vinyals, Oriol
+AU  - Hassabis, Demis
+AU  - Wierstra, Daan
+AU  - Blundell, Charles
+PY  - 2017
+UR  - https://arxiv.org/abs/1703.01988
+N1  - ICML 2017; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M010_Neural_Episodic_Control_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M011
+TI  - Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context
+AU  - Dai, Zihang
+AU  - Yang, Zhilin
+AU  - Yang, Yiming
+AU  - Carbonell, Jaime
+AU  - Le, Quoc V.
+AU  - Salakhutdinov, Ruslan
+PY  - 2019
+UR  - https://arxiv.org/abs/1901.02860
+N1  - ACL 2019; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M011_Transformer_XL_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M012
+TI  - Compressive Transformers for Long-Range Sequence Modelling
+AU  - Rae, Jack W.
+AU  - Potapenko, Anna
+AU  - Jayakumar, Siddhant M.
+AU  - Lillicrap, Timothy P.
+PY  - 2019
+UR  - https://arxiv.org/abs/1911.05507
+N1  - ICLR 2020; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M012_Compressive_Transformer_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M013
+TI  - Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
+AU  - Lewis, Patrick
+AU  - Perez, Ethan
+AU  - Piktus, Aleksandra
+AU  - Petroni, Fabio
+AU  - Karpukhin, Vladimir
+AU  - Goyal, Naman
+AU  - Küttler, Heinrich
+AU  - Lewis, Mike
+AU  - Yih, Wen-tau
+AU  - Rocktäschel, Tim
+AU  - Riedel, Sebastian
+AU  - Kiela, Douwe
+PY  - 2020
+UR  - https://arxiv.org/abs/2005.11401
+N1  - NeurIPS 2020; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M013_RAG_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M014
+TI  - Memorizing Transformers
+AU  - Wu, Yuhuai
+AU  - Rabe, Markus N.
+AU  - Hutchins, DeLesley
+AU  - Szegedy, Christian
+PY  - 2022
+UR  - https://arxiv.org/abs/2203.08913
+N1  - ICLR 2022; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M014_Memorizing_Transformers_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M015
+TI  - Augmenting Language Models with Long-Term Memory
+AU  - Wang, Weizhi
+AU  - Dong, Li
+AU  - Cheng, Hao
+AU  - Liu, Xiaodong
+AU  - Yan, Xifeng
+AU  - Gao, Jianfeng
+AU  - Wei, Furu
+PY  - 2023
+UR  - https://arxiv.org/abs/2306.07174
+N1  - NeurIPS 2023; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M015_LongMem_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M016
+TI  - Lost in the Middle: How Language Models Use Long Contexts
+AU  - Liu, Nelson F.
+AU  - Lin, Kevin
+AU  - Hewitt, John
+AU  - Paranjape, Ashwin
+AU  - Bevilacqua, Michele
+AU  - Petroni, Fabio
+AU  - Liang, Percy
+PY  - 2023
+UR  - https://arxiv.org/abs/2307.03172
+N1  - TACL 2024; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M016_Lost_in_the_Middle_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M017
+TI  - RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval
+AU  - Sarthi, Parth
+AU  - Abdullah, Salman
+AU  - Tuli, Aditi
+AU  - Khanna, Shubh
+AU  - Goldie, Anna
+AU  - Manning, Christopher D.
+PY  - 2024
+UR  - https://arxiv.org/abs/2401.18059
+N1  - ICLR 2024; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M017_RAPTOR_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M018
+TI  - MEMORYLLM: Towards Self-Updatable Large Language Models
+AU  - Wang, Yu
+AU  - Gao, Yifan
+AU  - Chen, Xiusi
+AU  - Jiang, Haoming
+AU  - Li, Shiyang
+AU  - Yang, Jingfeng
+AU  - Yin, Qingyu
+AU  - Li, Zheng
+AU  - Li, Xian
+AU  - Yin, Bing
+AU  - Shang, Jingbo
+AU  - McAuley, Julian
+PY  - 2024
+UR  - https://arxiv.org/abs/2402.04624
+N1  - ICML 2024; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M018_MemoryLLM_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M019
+TI  - From Local to Global: A Graph RAG Approach to Query-Focused Summarization
+AU  - Edge, Darren
+AU  - Trinh, Ha
+AU  - Cheng, Newman
+AU  - Bradley, Joshua
+AU  - Chao, Alex
+AU  - Mody, Apurva
+AU  - Truitt, Steven
+AU  - Metropolitansky, Dasha
+AU  - Ness, Robert Osazuwa
+AU  - Larson, Jonathan
+PY  - 2024
+UR  - https://arxiv.org/abs/2404.16130
+N1  - arXiv 2024（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M019_GraphRAG_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M020
+TI  - Titans: Learning to Memorize at Test Time
+AU  - Behrouz, Ali
+AU  - Zhong, Peilin
+AU  - Mirrokni, Vahab
+PY  - 2024
+UR  - https://arxiv.org/abs/2501.00663
+N1  - NeurIPS 2025; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M020_Titans_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M021
+TI  - ReAct: Synergizing Reasoning and Acting in Language Models
+AU  - Yao, Shunyu
+AU  - Zhao, Jeffrey
+AU  - Yu, Dian
+AU  - Du, Nan
+AU  - Shafran, Izhak
+AU  - Narasimhan, Karthik
+AU  - Cao, Yuan
+PY  - 2022
+UR  - https://arxiv.org/abs/2210.03629
+N1  - ICLR 2023; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M021_ReAct_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M022
+TI  - Reflexion: Language Agents with Verbal Reinforcement Learning
+AU  - Shinn, Noah
+AU  - Cassano, Federico
+AU  - Berman, Edward
+AU  - Gopinath, Ashwin
+AU  - Narasimhan, Karthik
+AU  - Yao, Shunyu
+PY  - 2023
+UR  - https://arxiv.org/abs/2303.11366
+N1  - NeurIPS 2023; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M022_Reflexion_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M023
+TI  - Generative Agents: Interactive Simulacra of Human Behavior
+AU  - Park, Joon Sung
+AU  - O'Brien, Joseph C.
+AU  - Cai, Carrie J.
+AU  - Morris, Meredith Ringel
+AU  - Liang, Percy
+AU  - Bernstein, Michael S.
+PY  - 2023
+UR  - https://arxiv.org/abs/2304.03442
+N1  - UIST 2023; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M023_Generative_Agents_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M024
+TI  - SCM: Enhancing Large Language Model with Self-Controlled Memory Framework
+AU  - Wang, Bing
+AU  - Liang, Xinnian
+AU  - Yang, Jian
+AU  - Huang, Hui
+AU  - Wu, Shuangzhi
+AU  - Wu, Peihao
+AU  - Lu, Lu
+AU  - Ma, Zejun
+AU  - Li, Zhoujun
+PY  - 2023
+UR  - https://arxiv.org/abs/2304.13343
+N1  - arXiv 2023（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M024_Self_Controlled_Memory_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M025
+TI  - MemoryBank: Enhancing Large Language Models with Long-Term Memory
+AU  - Zhong, Wanjun
+AU  - Guo, Lianghong
+AU  - Gao, Qiqi
+AU  - Ye, He
+AU  - Wang, Yanlin
+PY  - 2023
+UR  - https://arxiv.org/abs/2305.10250
+N1  - AAAI 2024; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M025_MemoryBank_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M026
+TI  - MemoChat: Tuning LLMs to Use Memos for Consistent Long-Range Open-Domain Conversation
+AU  - Lu, Junru
+AU  - An, Siyu
+AU  - Lin, Mingbao
+AU  - Pergola, Gabriele
+AU  - He, Yulan
+AU  - Yin, Di
+AU  - Sun, Xing
+AU  - Wu, Yunsheng
+PY  - 2023
+UR  - https://arxiv.org/abs/2308.08239
+N1  - arXiv 2023（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M026_MemoChat_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M027
+TI  - MemGPT: Towards LLMs as Operating Systems
+AU  - Packer, Charles
+AU  - Wooders, Sarah
+AU  - Lin, Kevin
+AU  - Fang, Vivian
+AU  - Patil, Shishir G.
+AU  - Stoica, Ion
+AU  - Gonzalez, Joseph E.
+PY  - 2023
+UR  - https://arxiv.org/abs/2310.08560
+N1  - arXiv 2023（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译试用_2026-10-23/MemGPT_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M028
+TI  - Voyager: An Open-Ended Embodied Agent with Large Language Models
+AU  - Wang, Guanzhi
+AU  - Xie, Yuqi
+AU  - Jiang, Yunfan
+AU  - Mandlekar, Ajay
+AU  - Xiao, Chaowei
+AU  - Zhu, Yuke
+AU  - Fan, Linxi
+AU  - Anandkumar, Anima
+PY  - 2023
+UR  - https://arxiv.org/abs/2305.16291
+N1  - TMLR 2024；另有NeurIPS 2023 Workshop报告; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M028_Voyager_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M029
+TI  - ExpeL: LLM Agents Are Experiential Learners
+AU  - Zhao, Andrew
+AU  - Huang, Daniel
+AU  - Xu, Quentin
+AU  - Lin, Matthieu
+AU  - Liu, Yong-Jin
+AU  - Huang, Gao
+PY  - 2023
+UR  - https://arxiv.org/abs/2308.10144
+N1  - AAAI 2024; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M029_ExpeL_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M030
+TI  - CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization
+AU  - Majumder, Bodhisattwa Prasad
+AU  - Mishra, Bhavana Dalvi
+AU  - Jansen, Peter
+AU  - Tafjord, Oyvind
+AU  - Tandon, Niket
+AU  - Zhang, Li
+AU  - Callison-Burch, Chris
+AU  - Clark, Peter
+PY  - 2023
+UR  - https://arxiv.org/abs/2310.10134
+N1  - COLM 2024; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M030_CLIN_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M031
+TI  - A Human-Inspired Reading Agent with Gist Memory of Very Long Contexts
+AU  - Lee, Kuang-Huei
+AU  - Chen, Xinyun
+AU  - Furuta, Hiroki
+AU  - Canny, John
+AU  - Fischer, Ian
+PY  - 2024
+UR  - https://arxiv.org/abs/2402.09727
+N1  - ICML 2024; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M031_ReadAgent_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M032
+TI  - Agent Workflow Memory
+AU  - Wang, Zora Zhiruo
+AU  - Mao, Jiayuan
+AU  - Fried, Daniel
+AU  - Neubig, Graham
+PY  - 2024
+UR  - https://arxiv.org/abs/2409.07429
+N1  - ICML 2025; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M032_Agent_Workflow_Memory_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M033
+TI  - ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory
+AU  - Ouyang, Siru
+AU  - Yan, Jun
+AU  - Hsu, I-Hung
+AU  - Chen, Yanfei
+AU  - Jiang, Ke
+AU  - Wang, Zifeng
+AU  - Han, Rujun
+AU  - Le, Long T.
+AU  - Daruki, Samira
+AU  - Tang, Xiangru
+AU  - Tirumalashetty, Vishy
+AU  - Lee, George
+AU  - Rofouei, Mahsan
+AU  - Lin, Hangfei
+AU  - Han, Jiawei
+AU  - Lee, Chen-Yu
+AU  - Pfister, Tomas
+PY  - 2025
+UR  - https://arxiv.org/abs/2509.25140
+N1  - ICLR 2026; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M033_ReasoningBank_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M034
+TI  - MemEvolve: Meta-Evolution of Agent Memory Systems
+AU  - Zhang, Guibin
+AU  - Ren, Haotian
+AU  - Zhan, Chong
+AU  - Zhou, Zhenhong
+AU  - Wang, Junhao
+AU  - Zhu, He
+AU  - Zhou, Wangchunshu
+AU  - Yan, Shuicheng
+PY  - 2025
+UR  - https://arxiv.org/abs/2512.18746
+N1  - ICML 2026; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M034_MemEvolve_hjfy_中文.pdf
+ER  - 
+
+TY  - CONF
+ID  - M069
+TI  - Structurally Aligned Subtask-Level Memory for Software Engineering Agents
+AU  - Kangning Shen
+AU  - Jingyuan Zhang
+AU  - Chenxi Sun
+AU  - Wencong Zeng
+AU  - Yang Yue
+PY  - 2026
+UR  - https://proceedings.mlr.press/v306/shen26ad.html
+N1  - ICML 2026; 会议官方页面链接的公开全文；作者信息取自该页面; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/02_doc2x/2026_Subtask_Level_Memory_P17.pdf_ot_dbdhpr491nqc73869e6g/2026_Subtask_Level_Memory_P17_translated.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M035
+TI  - HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models
+AU  - Gutiérrez, Bernal Jiménez
+AU  - Shu, Yiheng
+AU  - Gu, Yu
+AU  - Yasunaga, Michihiro
+AU  - Su, Yu
+PY  - 2024
+UR  - https://arxiv.org/abs/2405.14831
+N1  - NeurIPS 2024; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M035_HippoRAG_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M036
+TI  - Zep: A Temporal Knowledge Graph Architecture for Agent Memory
+AU  - Rasmussen, Preston
+AU  - Paliychuk, Pavlo
+AU  - Beauvais, Travis
+AU  - Ryan, Jack
+AU  - Chalef, Daniel
+PY  - 2025
+UR  - https://arxiv.org/abs/2501.13956
+N1  - arXiv 2025（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M036_Zep_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M037
+TI  - A-MEM: Agentic Memory for LLM Agents
+AU  - Xu, Wujiang
+AU  - Liang, Zujie
+AU  - Mei, Kai
+AU  - Gao, Hang
+AU  - Tan, Juntao
+AU  - Zhang, Yongfeng
+PY  - 2025
+UR  - https://arxiv.org/abs/2502.12110
+N1  - NeurIPS 2025; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M037_A_Mem_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M038
+TI  - From RAG to Memory: Non-Parametric Continual Learning for Large Language Models
+AU  - Gutiérrez, Bernal Jiménez
+AU  - Shu, Yiheng
+AU  - Qi, Weijian
+AU  - Zhou, Sizhe
+AU  - Su, Yu
+PY  - 2025
+UR  - https://arxiv.org/abs/2502.14802
+N1  - ICML 2025; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M038_HippoRAG2_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M039
+TI  - Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory
+AU  - Chhikara, Prateek
+AU  - Khant, Dev
+AU  - Aryan, Saket
+AU  - Singh, Taranjeet
+AU  - Yadav, Deshraj
+PY  - 2025
+UR  - https://arxiv.org/abs/2504.19413
+N1  - arXiv 2025（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M039_Mem0_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M040
+TI  - Memory OS of AI Agent
+AU  - Kang, Jiazheng
+AU  - Ji, Mingming
+AU  - Zhao, Zhe
+AU  - Bai, Ting
+PY  - 2025
+UR  - https://arxiv.org/abs/2506.06326
+N1  - EMNLP 2025; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/02_doc2x/2025_MemoryOS_2506.06326.pdf_ot_dbdh6k2lb0pc73aja55g/2025_MemoryOS_2506.06326_translated.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M041
+TI  - G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems
+AU  - Zhang, Guibin
+AU  - Fu, Muxin
+AU  - Wan, Guancheng
+AU  - Yu, Miao
+AU  - Wang, Kun
+AU  - Yan, Shuicheng
+PY  - 2025
+UR  - https://arxiv.org/abs/2506.07398
+N1  - NeurIPS 2025; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M041_G_Memory_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M042
+TI  - MemOS: A Memory OS for AI System
+AU  - Li, Zhiyu
+AU  - Xi, Chenyang
+AU  - Li, Chunyu
+AU  - Chen, Ding
+AU  - Chen, Boyu
+AU  - Song, Shichao
+AU  - Niu, Simin
+AU  - Wang, Hanyu
+AU  - Yang, Jiawei
+AU  - Tang, Chen
+AU  - Yu, Qingchen
+AU  - Zhao, Jihao
+AU  - Wang, Yezhaohui
+AU  - Liu, Peng
+AU  - Lin, Zehao
+AU  - Wang, Pengyuan
+AU  - Huo, Jiahao
+AU  - Chen, Tianyi
+AU  - Chen, Kai
+AU  - Li, Kehang
+AU  - Tao, Zhen
+AU  - Lai, Huayi
+AU  - Wu, Hao
+AU  - Tang, Bo
+AU  - Wang, Zhengren
+AU  - Fan, Zhaoxin
+AU  - Zhang, Ningyu
+AU  - Zhang, Linfeng
+AU  - Yan, Junchi
+AU  - Yang, Mingchuan
+AU  - Xu, Tong
+AU  - Xu, Wei
+AU  - Chen, Huajun
+AU  - Wang, Haofen
+AU  - Yang, Hongkang
+AU  - Zhang, Wentao
+AU  - Xu, Zhi-Qin John
+AU  - Chen, Siheng
+AU  - Xiong, Feiyu
+PY  - 2025
+UR  - https://arxiv.org/abs/2507.03724
+N1  - arXiv 2025（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M042_MemOS_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M043
+TI  - Hindsight is 20/20: Building Agent Memory that Retains, Recalls, and Reflects
+AU  - Latimer, Chris
+AU  - Boschi, Nicoló
+AU  - Neeser, Andrew
+AU  - Bartholomew, Chris
+AU  - Srivastava, Gaurav
+AU  - Wang, Xuan
+AU  - Ramakrishnan, Naren
+PY  - 2025
+UR  - https://arxiv.org/abs/2512.12818
+N1  - arXiv 2025（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M043_Hindsight_hjfy_中文.pdf
+ER  - 
+
+TY  - CONF
+ID  - M070
+TI  - Lightweight LLM Agent Memory with Small Language Models
+AU  - Jiaquan Zhang
+AU  - Chaoning Zhang
+AU  - Shuxu Chen
+AU  - Zhenzhen Huang
+AU  - Pengcheng Zheng
+AU  - Zhicheng Wang
+AU  - Ping Guo
+AU  - Fan Mo
+AU  - Sung-Ho Bae
+AU  - Jie Zou
+AU  - Jiwei Wei
+AU  - Yang Yang
+PY  - 2026
+UR  - https://aclanthology.org/2026.acl-long.588/
+N1  - ACL 2026; 会议官方页面链接的公开全文；作者信息取自该页面; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/02_doc2x/2026_LightMem_P21.pdf_ot_dbdhiis91nqc73869aag/2026_LightMem_P21_translated.pdf
+ER  - 
+
+TY  - CONF
+ID  - M071
+TI  - PlugMem: A Task-Agnostic Plugin Memory Module for LLM Agents
+AU  - Ke Yang
+AU  - Zixi Chen
+AU  - Xuan He
+AU  - Jize Jiang
+AU  - Michel Galley
+AU  - Chenglong Wang
+AU  - Jianfeng Gao
+AU  - Jiawei Han
+AU  - Chengxiang Zhai
+PY  - 2026
+UR  - https://proceedings.mlr.press/v306/yang26g.html
+N1  - ICML 2026; 会议官方页面链接的公开全文；作者信息取自该页面; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/02_doc2x/2026_PlugMem_P19.pdf_ot_dbdhetilb0pc73aja8q0/2026_PlugMem_P19_translated.pdf
+ER  - 
+
+TY  - CONF
+ID  - M072
+TI  - In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents
+AU  - Zhen Tan
+AU  - Jun Yan
+AU  - I-Hung Hsu
+AU  - Rujun Han
+AU  - Zifeng Wang
+AU  - Long Le
+AU  - Yiwen Song
+AU  - Yanfei Chen
+AU  - Hamid Palangi
+AU  - George Lee
+AU  - Anand Rajan Iyer
+AU  - Tianlong Chen
+AU  - Huan Liu
+AU  - Chen-Yu Lee
+AU  - Tomas Pfister
+PY  - 2025
+UR  - https://aclanthology.org/2025.acl-long.413/
+N1  - ACL 2025; 会议官方页面链接的公开全文；作者信息取自该页面; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M072_RMM_2503.08026_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M044
+TI  - MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon Agents
+AU  - Zhou, Zijian
+AU  - Qu, Ao
+AU  - Wu, Zhaoxuan
+AU  - Kim, Sunghwan
+AU  - Prakash, Alok
+AU  - Rus, Daniela
+AU  - Zhao, Jinhua
+AU  - Low, Bryan Kian Hsiang
+AU  - Liang, Paul Pu
+PY  - 2025
+UR  - https://arxiv.org/abs/2506.15841
+N1  - ICLR 2026; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M044_MEM1_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M045
+TI  - MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent
+AU  - Yu, Hongli
+AU  - Chen, Tinghong
+AU  - Feng, Jiangtao
+AU  - Chen, Jiangjie
+AU  - Dai, Weinan
+AU  - Yu, Qiying
+AU  - Zhang, Ya-Qin
+AU  - Ma, Wei-Ying
+AU  - Liu, Jingjing
+AU  - Wang, Mingxuan
+AU  - Zhou, Hao
+PY  - 2025
+UR  - https://arxiv.org/abs/2507.02259
+N1  - ICLR 2026 Oral; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M045_MemAgent_2025_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M046
+TI  - Memory-R1: Enhancing Large Language Model Agents to Manage and Utilize Memories via Reinforcement Learning
+AU  - Yan, Sikuan
+AU  - Yang, Xiufeng
+AU  - Huang, Zuchao
+AU  - Nie, Ercong
+AU  - Ding, Zifeng
+AU  - Li, Zonggen
+AU  - Ma, Xiaowen
+AU  - Bi, Jinhe
+AU  - Kersting, Kristian
+AU  - Pan, Jeff Z.
+AU  - Schütze, Hinrich
+AU  - Tresp, Volker
+AU  - Ma, Yunpu
+PY  - 2025
+UR  - https://arxiv.org/abs/2508.19828
+N1  - ACL 2026; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M046_Memory_R1_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M073
+TI  - MemGen: Weaving Generative Latent Memory for Self-Evolving Agents
+AU  - Zhang, Guibin
+AU  - Fu, Muxin
+AU  - Yan, Shuicheng
+PY  - 2025
+UR  - https://arxiv.org/abs/2509.24704
+N1  - ICLR 2026; arXiv作者公开版本；ICLR 2026发表另有OpenReview正式PDF确认
+ER  - 
+
+TY  - RPRT
+ID  - M074
+TI  - Memory-T1: Reinforcement Learning for Temporal Reasoning in Multi-session Agents
+AU  - Du, Yiming
+AU  - Wang, Baojun
+AU  - Xiang, Yifan
+AU  - Wang, Zhaowei
+AU  - Huang, Wenyu
+AU  - Xue, Boyang
+AU  - Liang, Bin
+AU  - Zeng, Xingshan
+AU  - Mi, Fei
+AU  - Bai, Haoli
+AU  - Shang, Lifeng
+AU  - Pan, Jeff Z.
+AU  - Jiang, Yuxin
+AU  - Wong, Kam-Fai
+PY  - 2025
+UR  - https://arxiv.org/abs/2512.20092
+N1  - ICLR 2026; arXiv作者公开版本；ICLR 2026发表另有OpenReview正式PDF及作者出版记录确认
+ER  - 
+
+TY  - RPRT
+ID  - M047
+TI  - MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents
+AU  - Zhang, Haozhen
+AU  - Long, Quanyu
+AU  - Bao, Jianzhu
+AU  - Feng, Tao
+AU  - Zhang, Weizhi
+AU  - Yue, Haodong
+AU  - Wang, Wenya
+PY  - 2026
+UR  - https://arxiv.org/abs/2602.02474
+N1  - arXiv 2026（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M047_MemSkill_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M048
+TI  - Evaluating Very Long-Term Conversational Memory of LLM Agents
+AU  - Maharana, Adyasha
+AU  - Lee, Dong-Ho
+AU  - Tulyakov, Sergey
+AU  - Bansal, Mohit
+AU  - Barbieri, Francesco
+AU  - Fang, Yuwei
+PY  - 2024
+UR  - https://arxiv.org/abs/2402.17753
+N1  - ACL 2024; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M048_LoCoMo_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M049
+TI  - LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory
+AU  - Wu, Di
+AU  - Wang, Hongwei
+AU  - Yu, Wenhao
+AU  - Zhang, Yuwei
+AU  - Chang, Kai-Wei
+AU  - Yu, Dong
+PY  - 2024
+UR  - https://arxiv.org/abs/2410.10813
+N1  - ICLR 2025; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M049_LongMemEval_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M050
+TI  - MemBench: Towards More Comprehensive Evaluation on the Memory of LLM-based Agents
+AU  - Tan, Haoran
+AU  - Zhang, Zeyu
+AU  - Ma, Chen
+AU  - Chen, Xu
+AU  - Dai, Quanyu
+AU  - Dong, Zhenhua
+PY  - 2025
+UR  - https://arxiv.org/abs/2506.21605
+N1  - Findings of ACL 2025; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M050_MemBench_hjfy_中文.pdf
+ER  - 
+
+TY  - CONF
+ID  - M075
+TI  - AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications
+AU  - Yujie Zhao
+AU  - Boqin Yuan
+AU  - Junbo Huang
+AU  - Haocheng Yuan
+AU  - Zhongming Yu
+AU  - Haozhou Xu
+AU  - Lanxiang Hu
+AU  - Abhilash Shankarampeta
+AU  - Zimeng Huang
+AU  - Wentao Ni
+AU  - Yuandong Tian
+AU  - Jishen Zhao
+PY  - 2026
+UR  - https://proceedings.mlr.press/v306/zhao26bs.html
+N1  - ICML 2026; 会议官方页面链接的公开全文；作者信息取自该页面; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/02_doc2x/2026_AMA_Bench_P16.pdf_ot_dbdh34alb0pc73aja3jg/2026_AMA_Bench_P16_translated.pdf
+ER  - 
+
+TY  - CONF
+ID  - M076
+TI  - Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions
+AU  - Hu, Yuanzhe
+AU  - Wang, Yu
+AU  - McAuley, Julian 
+PY  - 2026
+UR  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/fd1eff9dd295df50a41f2521942fa31d-Abstract-Conference.html
+N1  - ICLR 2026; 会议官方页面链接的公开全文；作者信息取自该页面; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/02_doc2x/2026_MemoryAgentBench_P10.pdf_ot_dbdhmac91nqc73869c3g/2026_MemoryAgentBench_P10_translated.pdf
+ER  - 
+
+TY  - CONF
+ID  - M077
+TI  - Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks
+AU  - Zexue He
+AU  - Yu Wang
+AU  - Churan Zhi
+AU  - Yuanzhe Hu
+AU  - Tzu-Ping Chen
+AU  - Lang Yin
+AU  - Ze Chen
+AU  - Tong Arthur Wu
+AU  - Siru Ouyang
+AU  - Zihan Wang
+AU  - Jiaxin Pei
+AU  - Julian Mcauley
+AU  - Yejin Choi
+AU  - Alex Pentland
+PY  - 2026
+UR  - https://proceedings.mlr.press/v306/he26am.html
+N1  - ICML 2026; 会议官方页面链接的公开全文；作者信息取自该页面; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/02_doc2x/2026_MemoryArena_P15.pdf_ot_dbdh8halb0pc739jbv90/2026_MemoryArena_P15_translated.pdf
+ER  - 
+
+TY  - CONF
+ID  - M078
+TI  - StratMem-Bench: Evaluating Strategic Memory Use in Virtual Character Conversation Beyond Factual Recall
+AU  - Yerong Wu
+AU  - Tianxing Wu
+AU  - Minghao Zhu
+AU  - Hangyu Sha
+AU  - Haofen Wang
+PY  - 2026
+UR  - https://aclanthology.org/2026.acl-long.1491/
+N1  - ACL 2026; 会议官方页面链接的公开全文；作者信息取自该页面; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/02_doc2x/2026_StratMem_Bench_P14.pdf_ot_dbdhh6s91nqc738699dg/2026_StratMem_Bench_P14_translated.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M051
+TI  - LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues
+AU  - Wu, Di
+AU  - Ji, Zixiang
+AU  - Kawatkar, Asmi
+AU  - Kwan, Bryan
+AU  - Gu, Jia-Chen
+AU  - Peng, Nanyun
+AU  - Chang, Kai-Wei
+PY  - 2026
+UR  - https://arxiv.org/abs/2605.12493
+N1  - arXiv 2026（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M051_LongMemEval_V2_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M052
+TI  - Cognitive Architectures for Language Agents
+AU  - Sumers, Theodore R.
+AU  - Yao, Shunyu
+AU  - Narasimhan, Karthik
+AU  - Griffiths, Thomas L.
+PY  - 2023
+UR  - https://arxiv.org/abs/2309.02427
+N1  - TMLR 2024; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M052_CoALA_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M053
+TI  - A Survey on the Memory Mechanism of Large Language Model based Agents
+AU  - Zhang, Zeyu
+AU  - Bo, Xiaohe
+AU  - Ma, Chen
+AU  - Li, Rui
+AU  - Chen, Xu
+AU  - Dai, Quanyu
+AU  - Zhu, Jieming
+AU  - Dong, Zhenhua
+AU  - Wen, Ji-Rong
+PY  - 2024
+UR  - https://arxiv.org/abs/2404.13501
+N1  - ACM TOIS 2025; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M053_Memory_Mechanism_Survey_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M054
+TI  - Memory in the Age of AI Agents
+AU  - Hu, Yuyang
+AU  - Liu, Shichun
+AU  - Yue, Yanwei
+AU  - Zhang, Guibin
+AU  - Liu, Boyang
+AU  - Zhu, Fangyi
+AU  - Lin, Jiahang
+AU  - Guo, Honglin
+AU  - Dou, Shihan
+AU  - Xi, Zhiheng
+AU  - Jin, Senjie
+AU  - Tan, Jiejun
+AU  - Yin, Yanbin
+AU  - Liu, Jiongnan
+AU  - Zhang, Zeyu
+AU  - Sun, Zhongxiang
+AU  - Zhu, Yutao
+AU  - Sun, Hao
+AU  - Peng, Boci
+AU  - Cheng, Zhenrong
+AU  - Fan, Xuanbo
+AU  - Guo, Jiaxin
+AU  - Yu, Xinlei
+AU  - Zhou, Zhenhong
+AU  - Hu, Zewen
+AU  - Huo, Jiahao
+AU  - Wang, Junhao
+AU  - Niu, Yuwei
+AU  - Wang, Yu
+AU  - Yin, Zhenfei
+AU  - Hu, Xiaobin
+AU  - Liao, Yue
+AU  - Li, Qiankun
+AU  - Wang, Kun
+AU  - Zhou, Wangchunshu
+AU  - Liu, Yixin
+AU  - Cheng, Dawei
+AU  - Zhang, Qi
+AU  - Gui, Tao
+AU  - Pan, Shirui
+AU  - Zhang, Yan
+AU  - Torr, Philip
+AU  - Dou, Zhicheng
+AU  - Wen, Ji-Rong
+AU  - Huang, Xuanjing
+AU  - Jiang, Yu-Gang
+AU  - Yan, Shuicheng
+PY  - 2025
+UR  - https://arxiv.org/abs/2512.13564
+N1  - arXiv 2025（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M054_Memory_in_Age_of_Agents_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M055
+TI  - A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents
+AU  - Huang, Wei-Chieh
+AU  - Zhang, Weizhi
+AU  - Liang, Yueqing
+AU  - Bei, Yuanchen
+AU  - Chen, Yankai
+AU  - Feng, Tao
+AU  - Pan, Xinyu
+AU  - Tan, Zhen
+AU  - Wang, Yu
+AU  - Wei, Tianxin
+AU  - Wu, Shanglin
+AU  - Xu, Ruiyao
+AU  - Yang, Liangwei
+AU  - Yang, Rui
+AU  - Yang, Wooseong
+AU  - Yeh, Chin-Yuan
+AU  - Zhang, Hanrong
+AU  - Zhang, Haozhen
+AU  - Zhu, Siqi
+AU  - Zou, Henry Peng
+AU  - Zhao, Wanjia
+AU  - Wang, Song
+AU  - Xu, Wujiang
+AU  - Ke, Zixuan
+AU  - Hui, Zheng
+AU  - Li, Dawei
+AU  - Wu, Yaozu
+AU  - He, Langzhou
+AU  - Wang, Chen
+AU  - Xu, Xiongxiao
+AU  - Huang, Baixiang
+AU  - Tan, Juntao
+AU  - Heinecke, Shelby
+AU  - Wang, Huan
+AU  - Xiong, Caiming
+AU  - Metwally, Ahmed A.
+AU  - Yan, Jun
+AU  - Lee, Chen-Yu
+AU  - Zeng, Hanqing
+AU  - Xia, Yinglong
+AU  - Wei, Xiaokai
+AU  - Payani, Ali
+AU  - Wang, Yu
+AU  - Ma, Haitong
+AU  - Wang, Wenya
+AU  - Wang, Chenguang
+AU  - Zhang, Yu
+AU  - Wang, Xin Eric
+AU  - Zhang, Yongfeng
+AU  - You, Jiaxuan
+AU  - Tong, Hanghang
+AU  - Luo, Xiao
+AU  - Liu, Xue
+AU  - Sun, Yizhou
+AU  - Wang, Wei
+AU  - McAuley, Julian
+AU  - Zou, James
+AU  - Han, Jiawei
+AU  - Yu, Philip S.
+AU  - Shu, Kai
+PY  - 2026
+UR  - https://arxiv.org/abs/2602.06052
+N1  - TMLR 2026-07; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M055_Rethinking_Memory_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M056
+TI  - Memory for Autonomous LLM Agents:Mechanisms, Evaluation, and Emerging Frontiers
+AU  - Du, Pengfei
+PY  - 2026
+UR  - https://arxiv.org/abs/2603.07670
+N1  - arXiv 2026（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M056_Autonomous_Agent_Memory_Survey_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M057
+TI  - From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms
+AU  - Luo, Jinghao
+AU  - Tian, Yuchen
+AU  - Cao, Chuxue
+AU  - Luo, Ziyang
+AU  - Lin, Hongzhan
+AU  - Li, Kaixin
+AU  - Kong, Chuyi
+AU  - Yang, Ruichao
+AU  - Ma, Jing
+PY  - 2026
+UR  - https://arxiv.org/abs/2605.06716
+N1  - Findings of ACL 2026; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M057_Storage_to_Experience_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M058
+TI  - MemFactory: Unified Inference & Training Framework for Agent Memory
+AU  - Guo, Ziliang
+AU  - Li, Ziheng
+AU  - Tang, Bo
+AU  - Xiong, Feiyu
+AU  - Li, Zhiyu
+PY  - 2026
+UR  - https://arxiv.org/abs/2603.29493
+N1  - arXiv 2026（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M058_MemFactory_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M059
+TI  - Are Online Skill and Memory Modules Always Worth Their Tokens? A Budget-Constrained Study of Web Agents
+AU  - Hajimiri, Sina
+AU  - Aminbeidokhti, Masih
+AU  - Dolz, Jose
+AU  - Ayed, Ismail Ben
+AU  - Laradji, Issam H.
+AU  - Gella, Spandana
+AU  - Gontier, Nicolas
+PY  - 2026
+UR  - https://arxiv.org/abs/2606.15017
+N1  - arXiv 2026（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M059_Token_Budget_Memory_Study_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M060
+TI  - Hindsight Memory-PRM: Supervising Memory Management with Auditable Hindsight Credit
+AU  - Jia, Haoxuan
+AU  - Liu, Yang
+AU  - Yang, Yingguang
+AU  - Chen, Yancheng
+AU  - Zhang, Chongyang
+AU  - Zheng, Hao
+AU  - Li, Qian
+AU  - Huang, Yulin
+AU  - Zhang, Jianshen
+AU  - Qi, Yongzhi
+AU  - Luo, Shang
+AU  - Xu, Kefu
+AU  - Peng, Hao
+AU  - Lu, Junyu
+AU  - Cheng, Du
+AU  - Yu, Philip S.
+AU  - Chong, Bin
+PY  - 2026
+UR  - https://arxiv.org/abs/2608.29605
+N1  - arXiv 2026（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M060_Hindsight_Memory_PRM_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M061
+TI  - Fortunate Recall: Ontology-Driven Memory Lifecycle Management for Persistent Coherence in LLMs
+AU  - Mullick, Ansuman
+AU  - Tüzün, Eray
+PY  - 2026
+UR  - https://arxiv.org/abs/2609.10413
+N1  - arXiv 2026（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M061_Fortunate_Recall_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M062
+TI  - MemAgent: Learning to Manage Heterogeneous Memory Providers for LLM Agents
+AU  - Wei, Yongxian
+AU  - Zhao, Yilin
+AU  - Cheng, Runxi
+AU  - Chen, Xinrui
+AU  - Yuan, Chun
+AU  - Wang, Yaoru
+AU  - Yan, Jiahong
+AU  - Li, Dian
+PY  - 2026
+UR  - https://arxiv.org/abs/2609.32521
+N1  - arXiv 2026（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M062_MemAgent_2026_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M063
+TI  - Just-In-Time Agent Memory with Runtime Agentic Research
+AU  - Yan, Bingyu
+AU  - Li, Chaofan
+AU  - Qian, Hongjin
+AU  - Lu, Shuqi
+AU  - Li, Chaozhuo
+AU  - Liu, Zheng
+PY  - 2026
+UR  - https://arxiv.org/abs/2609.34385
+N1  - arXiv 2026（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/02_doc2x/2026_JAM_2609.34385.pdf_ot_dbdhovqlb0pc73ajac7g/2026_JAM_2609.34385_translated.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M064
+TI  - RefCon: Iterative Refinement and Contrastive Memory Extraction for Context-Evolving Agent
+AU  - Prathama, Ubaidillah Ariq
+AU  - Liu, Bo
+AU  - Hong, Yeo Boon
+AU  - Huang, Yu-Xuan
+AU  - Ding, Yangkai
+AU  - Yu, Tao
+PY  - 2026
+UR  - https://arxiv.org/abs/2609.39143
+N1  - arXiv 2026（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M064_RefCon_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M065
+TI  - Seeing, Maintaining, and Learning: The Evolution of Multimodal Agent Memory
+AU  - Guo, Minghao
+AU  - Jiao, Qingyue
+AU  - Liu, Xiujin
+AU  - Pang, Jianhong
+AU  - Yang, Ruimeng
+AU  - Xu, Naihao
+AU  - Che, Liwei
+AU  - Xue, Haochen
+AU  - Wang, Ziqi
+AU  - Cai, Xinying
+AU  - Luo, Jiaxuan
+AU  - Deng, Jiaxin
+AU  - Ye, Xuesong
+AU  - Qu, Jintao
+AU  - Gao, Wenyao
+AU  - Gu, Jingwen
+AU  - Zhao, Chenyang
+AU  - Liu, Shichun
+AU  - Zhang, Guibin
+AU  - Liu, Zefang
+AU  - Wang, Siyin
+AU  - Xu, Wujiang
+AU  - Li, Danrui
+AU  - Shi, Zeru
+AU  - Yeo, Woongyeong
+AU  - Liu, Shuang
+AU  - Huang, Wei-Chieh
+AU  - Zhang, Weizhi
+AU  - Yang, Tianyu
+AU  - Kim, Kangsan
+AU  - Hu, Yebowen
+AU  - Wen, Bowen
+AU  - Jiang, Bowen
+AU  - Su, Haohao
+AU  - Yin, Ming
+AU  - Yu, Sheldon
+AU  - Zhang, Mian
+AU  - Chen, Yuyan
+AU  - Zhang, Hanrong
+AU  - Mei, Kai
+AU  - Zhang, Zihao
+AU  - Jin, Mingyu
+AU  - Zhu, Xi
+AU  - Wang, Hengyi
+AU  - Wei, Tianxin
+AU  - Nan, Linyong
+AU  - Liang, Zhenwen
+AU  - Chu, Zhendong
+AU  - Huang, Ziqi
+AU  - Su, Yongye
+AU  - Dong, Sixun
+AU  - Liu, Shujian
+AU  - Liang, Kaiqu
+AU  - Han, Jiaojiao
+AU  - Fei, Zhaoye
+AU  - Wang, Kun
+AU  - Dou, Shihan
+AU  - Guo, Zhichun
+AU  - Diao, Xingjian
+AU  - Gu, Zeqi
+AU  - Wang, Heng
+AU  - Feng, Tao
+AU  - Qian, Cheng
+AU  - Palangi, Hamid
+AU  - Xu, Silei
+AU  - Yun, Xi
+AU  - Zhu, Yi
+AU  - Liu, Shilong
+AU  - Wen, Qingsong
+AU  - Hwang, Sung Ju
+AU  - Wu, Zuxuan
+AU  - Jiang, Yu-Gang
+AU  - Shi, Yiyu
+AU  - Metaxas, Dimitris N.
+AU  - You, Jiaxuan
+AU  - McAuley, Julian
+AU  - Wang, Mengdi
+AU  - Han, Jiawei
+AU  - Yu, Philip S.
+AU  - Ye, Ziyi
+PY  - 2026
+UR  - https://arxiv.org/abs/2610.19366
+N1  - arXiv 2026（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M065_Multimodal_Memory_Survey_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M066
+TI  - AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases
+AU  - Chen, Zhaorun
+AU  - Xiang, Zhen
+AU  - Xiao, Chaowei
+AU  - Song, Dawn
+AU  - Li, Bo
+PY  - 2024
+UR  - https://arxiv.org/abs/2407.12784
+N1  - NeurIPS 2024; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M066_AgentPoison_hjfy_中文.pdf
+ER  - 
+
+TY  - CONF
+ID  - M079
+TI  - Memory Injection Attacks on LLM Agents via Query-Only Interaction
+AU  - Dong, Shen
+AU  - Xu, Shaochen
+AU  - He, Pengfei
+AU  - Li, Yige
+AU  - Tang, Jiliang
+AU  - Liu, Tianming
+AU  - Liu, Hui
+AU  - Xiang, Zhen
+PY  - 2025
+UR  - https://proceedings.neurips.cc/paper_files/paper/2025/hash/42a97bbd9844d2bf68596730af80bcdf-Abstract-Conference.html
+N1  - NeurIPS 2025; 会议官方页面链接的公开全文；作者信息取自该页面; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/02_doc2x/2025_MINJA_P09.pdf_ot_dbdhco2lb0pc73aja7vg/2025_MINJA_P09_translated.pdf
+ER  - 
+
+TY  - CONF
+ID  - M080
+TI  - A-MemGuard: A Proactive Defense Framework For LLM-Based Agent Memory
+AU  - Qianshan Wei
+AU  - Tengchao Yang
+AU  - Yaochen Wang
+AU  - Xinfeng Li
+AU  - Lijun Li
+AU  - Zhenfei Yin
+AU  - Yi Zhan
+AU  - Thorsten Holz
+AU  - Zhiqiang Lin
+AU  - Xiaofeng Wang
+PY  - 2026
+UR  - https://proceedings.mlr.press/v306/wei26ac.html
+N1  - ICML 2026; 会议官方页面链接的公开全文；作者信息取自该页面; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/02_doc2x/2026_A_MemGuard_P18.pdf_ot_dbdhkak91nqc73869b90/2026_A_MemGuard_P18_translated.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M067
+TI  - Auditing Self-Evolution in Financial Agents: Capability Gains, Security Drift, and Execution-Interface Mismatch
+AU  - Li, Jialong
+AU  - Zhu, Jialing
+PY  - 2026
+UR  - https://arxiv.org/abs/2608.17684
+N1  - arXiv 2026（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M067_Auditing_Self_Evolution_hjfy_中文.pdf
+ER  - 
+
+TY  - RPRT
+ID  - M068
+TI  - MemTrapBench: Benchmarking Cognitive Traps in LLM Memory Use
+AU  - Wang, Mengru
+AU  - Luo, Haozhe
+AU  - Xu, Zhenqian
+AU  - Cui, Zhixiang
+AU  - Xu, Haoming
+AU  - Yang, Qu
+AU  - Fang, Jizhan
+AU  - Fang, Junfeng
+AU  - Zhang, Ningyu
+PY  - 2026
+UR  - https://arxiv.org/abs/2608.20202
+N1  - arXiv 2026（正式发表未核实）; arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/01_hjfy/M068_MemTrapBench_hjfy_中文.pdf
+ER  - 
+
+TY  - CONF
+ID  - M081
+TI  - Memento: Toward an All-Day Proactive Assistant for Ultra-Long Streaming Video
+AU  - Jiang, Hongxiang
+AU  - Ge, Zengrui
+AU  - Chen, Guo
+AU  - Wang, Qixiong
+AU  - Jiao, Jile
+AU  - Feng, Xuetao
+AU  - Wang, Yuan
+AU  - Wang, Yan
+PY  - 2026
+UR  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/3b5f4587a0bdb81ecc6ce9d82320a5c2-Abstract-Conference.html
+N1  - ICLR 2026; 会议官方页面链接的公开全文；作者信息取自该页面; 译文PDF: /Users/gali/Documents/记忆科学论文撰写/文献/翻译/02_doc2x/2026_Memento_P13.pdf_ot_dbdhb5qlb0pc73aja780/2026_Memento_P13_translated.pdf
+ER  - 

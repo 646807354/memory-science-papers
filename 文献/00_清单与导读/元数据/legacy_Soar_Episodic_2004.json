@@ -1,0 +1,48 @@
+{
+  "short": "Soar_Episodic_2004",
+  "title": "A Cognitive Model of Episodic Memory Integrated With a General Cognitive Architecture",
+  "date": "2004",
+  "authors": [
+    "Nuxoll, Andrew",
+    "Laird, John E."
+  ],
+  "venue": "ICCM 2004",
+  "priority": "P1",
+  "note": "将编码、存储、检索和使用四阶段接入Soar；直接的情景记忆历史前驱",
+  "source": "https://web.eecs.umich.edu/~soar/sitemaker/docs/pubs/nuxoll-2004-ICCM-epmem.pdf",
+  "pdf_url": "https://web.eecs.umich.edu/~soar/sitemaker/docs/pubs/nuxoll-2004-ICCM-epmem.pdf",
+  "category": "01_历史基础与神经记忆",
+  "arxiv": "",
+  "updated": "",
+  "abstract": "",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [],
+  "attempts": [
+    {
+      "url": "https://web.eecs.umich.edu/~soar/sitemaker/docs/pubs/nuxoll-2004-ICCM-epmem.pdf",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "local_file": "01_历史基础与神经记忆/2004_Soar_Episodic_2004.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 87877,
+  "sha256": "7ff3bf422f1c59d424065e0c37387a8958d078cb0ba8fbaefd9ccaedbd48e718",
+  "pdf_eof": true,
+  "pages": 6,
+  "pdf_parse": "通过",
+  "venue_source": "https://web.eecs.umich.edu/~soar/sitemaker/docs/pubs/nuxoll-2004-ICCM-epmem.pdf",
+  "citation_metrics": null,
+  "version_note": "作者大学主页公开稿",
+  "pdf_version_detected": [],
+  "id": "M002",
+  "translations": [
+    {
+      "provider": "doc2x",
+      "path": "翻译/02_doc2x/2004_Soar_Episodic_2004.pdf_ot_dbdhi5491nqc73869a10/2004_Soar_Episodic_2004_translated.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/02_doc2x/2004_Soar_Episodic_2004.pdf_ot_dbdhi5491nqc73869a10/2004_Soar_Episodic_2004_translated.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

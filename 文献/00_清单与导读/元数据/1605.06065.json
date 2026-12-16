@@ -1,0 +1,78 @@
+{
+  "category": "01_历史基础与神经记忆",
+  "arxiv": "1605.06065",
+  "short": "Memory_Augmented_Meta_Learning",
+  "venue": "ICML 2016",
+  "note": "外部记忆支持快速少样本适应",
+  "priority": "P2",
+  "source": "https://arxiv.org/abs/1605.06065",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "One-shot Learning with Memory-Augmented Neural Networks"
+    ],
+    "citation_author": [
+      "Santoro, Adam",
+      "Bartunov, Sergey",
+      "Botvinick, Matthew",
+      "Wierstra, Daan",
+      "Lillicrap, Timothy"
+    ],
+    "citation_date": [
+      "2016/05/19"
+    ],
+    "citation_online_date": [
+      "2016/05/19"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/1605.06065"
+    ],
+    "citation_arxiv_id": [
+      "1605.06065"
+    ],
+    "citation_abstract": [
+      "Despite recent breakthroughs in the applications of deep neural networks, one setting that presents a persistent challenge is that of \"one-shot learning.\" Traditional gradient-based networks require a lot of data to learn, often through extensive iterative training. When new data is encountered, the models must inefficiently relearn their parameters to adequately incorporate the new information without catastrophic interference. Architectures with augmented memory capacities, such as Neural Turing Machines (NTMs), offer the ability to quickly encode and retrieve new information, and hence can potentially obviate the downsides of conventional models. Here, we demonstrate the ability of a memory-augmented neural network to rapidly assimilate new data, and leverage this data to make accurate predictions after only a few samples. We also introduce a new method for accessing an external memory that focuses on memory content, unlike previous methods that additionally use memory location-based focusing mechanisms."
+    ]
+  },
+  "title": "One-shot Learning with Memory-Augmented Neural Networks",
+  "authors": [
+    "Santoro, Adam",
+    "Bartunov, Sergey",
+    "Botvinick, Matthew",
+    "Wierstra, Daan",
+    "Lillicrap, Timothy"
+  ],
+  "date": "2016/05/19",
+  "updated": "2016/05/19",
+  "abstract": "Despite recent breakthroughs in the applications of deep neural networks, one setting that presents a persistent challenge is that of \"one-shot learning.\" Traditional gradient-based networks require a lot of data to learn, often through extensive iterative training. When new data is encountered, the models must inefficiently relearn their parameters to adequately incorporate the new information without catastrophic interference. Architectures with augmented memory capacities, such as Neural Turing Machines (NTMs), offer the ability to quickly encode and retrieve new information, and hence can potentially obviate the downsides of conventional models. Here, we demonstrate the ability of a memory-augmented neural network to rapidly assimilate new data, and leverage this data to make accurate predictions after only a few samples. We also introduce a new method for accessing an external memory that focuses on memory content, unlike previous methods that additionally use memory location-based focusing mechanisms.",
+  "comments": [
+    "13 pages, 8 figures"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/1605.06065",
+  "local_file": "01_历史基础与神经记忆/2016_Memory_Augmented_Meta_Learning_1605.06065.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 2250804,
+  "sha256": "a2f46f4cc6fc130ceb68d488c9059c83dd1596a83f05be221394be89013e271a",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/1605.06065",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 13,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "1605.06065v1"
+  ],
+  "id": "M008",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M008_Memory_Augmented_Meta_Learning_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M008_Memory_Augmented_Meta_Learning_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

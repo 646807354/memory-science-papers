@@ -1,0 +1,82 @@
+{
+  "category": "02_检索与长上下文技术基础",
+  "arxiv": "1901.02860",
+  "short": "Transformer_XL",
+  "venue": "ACL 2019",
+  "note": "跨片段循环状态；区别模型上下文记忆与智能体长期记忆",
+  "priority": "P2",
+  "source": "https://arxiv.org/abs/1901.02860",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context"
+    ],
+    "citation_author": [
+      "Dai, Zihang",
+      "Yang, Zhilin",
+      "Yang, Yiming",
+      "Carbonell, Jaime",
+      "Le, Quoc V.",
+      "Salakhutdinov, Ruslan"
+    ],
+    "citation_date": [
+      "2019/01/09"
+    ],
+    "citation_online_date": [
+      "2019/06/02"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/1901.02860"
+    ],
+    "citation_arxiv_id": [
+      "1901.02860"
+    ],
+    "citation_abstract": [
+      "Transformers have a potential of learning longer-term dependency, but are limited by a fixed-length context in the setting of language modeling. We propose a novel neural architecture Transformer-XL that enables learning dependency beyond a fixed length without disrupting temporal coherence. It consists of a segment-level recurrence mechanism and a novel positional encoding scheme. Our method not only enables capturing longer-term dependency, but also resolves the context fragmentation problem. As a result, Transformer-XL learns dependency that is 80% longer than RNNs and 450% longer than vanilla Transformers, achieves better performance on both short and long sequences, and is up to 1,800+ times faster than vanilla Transformers during evaluation. Notably, we improve the state-of-the-art results of bpc/perplexity to 0.99 on enwiki8, 1.08 on text8, 18.3 on WikiText-103, 21.8 on One Billion Word, and 54.5 on Penn Treebank (without finetuning). When trained only on WikiText-103, Transformer-XL manages to generate reasonably coherent, novel text articles with thousands of tokens. Our code, pretrained models, and hyperparameters are available in both Tensorflow and PyTorch."
+    ]
+  },
+  "title": "Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context",
+  "authors": [
+    "Dai, Zihang",
+    "Yang, Zhilin",
+    "Yang, Yiming",
+    "Carbonell, Jaime",
+    "Le, Quoc V.",
+    "Salakhutdinov, Ruslan"
+  ],
+  "date": "2019/01/09",
+  "updated": "2019/06/02",
+  "abstract": "Transformers have a potential of learning longer-term dependency, but are limited by a fixed-length context in the setting of language modeling. We propose a novel neural architecture Transformer-XL that enables learning dependency beyond a fixed length without disrupting temporal coherence. It consists of a segment-level recurrence mechanism and a novel positional encoding scheme. Our method not only enables capturing longer-term dependency, but also resolves the context fragmentation problem. As a result, Transformer-XL learns dependency that is 80% longer than RNNs and 450% longer than vanilla Transformers, achieves better performance on both short and long sequences, and is up to 1,800+ times faster than vanilla Transformers during evaluation. Notably, we improve the state-of-the-art results of bpc/perplexity to 0.99 on enwiki8, 1.08 on text8, 18.3 on WikiText-103, 21.8 on One Billion Word, and 54.5 on Penn Treebank (without finetuning). When trained only on WikiText-103, Transformer-XL manages to generate reasonably coherent, novel text articles with thousands of tokens. Our code, pretrained models, and hyperparameters are available in both Tensorflow and PyTorch.",
+  "comments": [
+    "ACL 2019 long paper. Code and pretrained models are available at <a href=\"https://github.com/kimiyoung/transformer-xl\" rel=\"external noopener nofollow\" class=\"link-external link-https\">this https URL</a>"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2",
+    "3"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/1901.02860",
+  "local_file": "02_检索与长上下文技术基础/2019_Transformer_XL_1901.02860.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 4570910,
+  "sha256": "6aa192b22820267309e8e7c501c514a3a3055256d9c8691b106c7f53f9098671",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/1901.02860",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 20,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "1901.02860v3"
+  ],
+  "id": "M011",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M011_Transformer_XL_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M011_Transformer_XL_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

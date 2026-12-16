@@ -1,0 +1,78 @@
+{
+  "category": "09_2026近期前沿",
+  "arxiv": "2609.39143",
+  "short": "RefCon",
+  "venue": "arXiv 2026（正式发表未核实）",
+  "note": "迭代改进与对比式经验提炼",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2609.39143",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "RefCon: Iterative Refinement and Contrastive Memory Extraction for Context-Evolving Agent"
+    ],
+    "citation_author": [
+      "Prathama, Ubaidillah Ariq",
+      "Liu, Bo",
+      "Hong, Yeo Boon",
+      "Huang, Yu-Xuan",
+      "Ding, Yangkai",
+      "Yu, Tao"
+    ],
+    "citation_date": [
+      "2026/09/30"
+    ],
+    "citation_online_date": [
+      "2026/09/30"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2609.39143"
+    ],
+    "citation_arxiv_id": [
+      "2609.39143"
+    ],
+    "citation_abstract": [
+      "Long-horizon agent interactions generate useful but noisy experience, and retraining models to absorb it is expensive. Context-evolving agents therefore need memory extraction methods that improve with more test-time compute without relying on gold labels. We propose RefCon, which combines sequential self-refinement with parallel self-contrast to extract higher-quality memories without gold labels. Evaluated on AppWorld and BFCL-V3 across multiple context-evolving agent frameworks, RefCon delivers strong and consistent gains, including relative improvements of 21.6% on ACE and 16.6% on ReMe over no-scaling baselines, while a diversity-focused variant (DivCon) achieves a 35.5% gain on ReasoningBank. RefCon consistently outperforms existing baselines without ground-truth labels, and generalizes across model scales and to software engineering tasks, where it surpasses even ground-truth baselines. We further analyze the accuracy-token trade-off and scaling behavior, showing RefCon maintains favorable efficiency and continues to improve as more trajectories are used, unlike diversity-only scaling which saturates earlier."
+    ]
+  },
+  "title": "RefCon: Iterative Refinement and Contrastive Memory Extraction for Context-Evolving Agent",
+  "authors": [
+    "Prathama, Ubaidillah Ariq",
+    "Liu, Bo",
+    "Hong, Yeo Boon",
+    "Huang, Yu-Xuan",
+    "Ding, Yangkai",
+    "Yu, Tao"
+  ],
+  "date": "2026/09/30",
+  "updated": "2026/09/30",
+  "abstract": "Long-horizon agent interactions generate useful but noisy experience, and retraining models to absorb it is expensive. Context-evolving agents therefore need memory extraction methods that improve with more test-time compute without relying on gold labels. We propose RefCon, which combines sequential self-refinement with parallel self-contrast to extract higher-quality memories without gold labels. Evaluated on AppWorld and BFCL-V3 across multiple context-evolving agent frameworks, RefCon delivers strong and consistent gains, including relative improvements of 21.6% on ACE and 16.6% on ReMe over no-scaling baselines, while a diversity-focused variant (DivCon) achieves a 35.5% gain on ReasoningBank. RefCon consistently outperforms existing baselines without ground-truth labels, and generalizes across model scales and to software engineering tasks, where it surpasses even ground-truth baselines. We further analyze the accuracy-token trade-off and scaling behavior, showing RefCon maintains favorable efficiency and continues to improve as more trajectories are used, unlike diversity-only scaling which saturates earlier.",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2609.39143",
+  "local_file": "09_2026近期前沿/2026_RefCon_2609.39143.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 506181,
+  "sha256": "18eba253e549a12501826601dac0c6b06c7f7938efc1102865c2802c74fa6435",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2609.39143",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 21,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2609.39143v1"
+  ],
+  "id": "M064",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M064_RefCon_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M064_RefCon_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

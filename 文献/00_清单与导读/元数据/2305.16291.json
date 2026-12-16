@@ -1,0 +1,91 @@
+{
+  "category": "04_经验反思与程序性记忆",
+  "arxiv": "2305.16291",
+  "short": "Voyager",
+  "venue": "TMLR 2024；另有NeurIPS 2023 Workshop报告",
+  "note": "可执行技能库积累与终身探索",
+  "priority": "P0",
+  "source": "https://arxiv.org/abs/2305.16291",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Voyager: An Open-Ended Embodied Agent with Large Language Models"
+    ],
+    "citation_author": [
+      "Wang, Guanzhi",
+      "Xie, Yuqi",
+      "Jiang, Yunfan",
+      "Mandlekar, Ajay",
+      "Xiao, Chaowei",
+      "Zhu, Yuke",
+      "Fan, Linxi",
+      "Anandkumar, Anima"
+    ],
+    "citation_date": [
+      "2023/05/25"
+    ],
+    "citation_online_date": [
+      "2023/10/19"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2305.16291"
+    ],
+    "citation_arxiv_id": [
+      "2305.16291"
+    ],
+    "citation_abstract": [
+      "We introduce Voyager, the first LLM-powered embodied lifelong learning agent in Minecraft that continuously explores the world, acquires diverse skills, and makes novel discoveries without human intervention. Voyager consists of three key components: 1) an automatic curriculum that maximizes exploration, 2) an ever-growing skill library of executable code for storing and retrieving complex behaviors, and 3) a new iterative prompting mechanism that incorporates environment feedback, execution errors, and self-verification for program improvement. Voyager interacts with GPT-4 via blackbox queries, which bypasses the need for model parameter fine-tuning. The skills developed by Voyager are temporally extended, interpretable, and compositional, which compounds the agent's abilities rapidly and alleviates catastrophic forgetting. Empirically, Voyager shows strong in-context lifelong learning capability and exhibits exceptional proficiency in playing Minecraft. It obtains 3.3x more unique items, travels 2.3x longer distances, and unlocks key tech tree milestones up to 15.3x faster than prior SOTA. Voyager is able to utilize the learned skill library in a new Minecraft world to solve novel tasks from scratch, while other techniques struggle to generalize. We open-source our full codebase and prompts at https://voyager.minedojo.org/."
+    ]
+  },
+  "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+  "authors": [
+    "Wang, Guanzhi",
+    "Xie, Yuqi",
+    "Jiang, Yunfan",
+    "Mandlekar, Ajay",
+    "Xiao, Chaowei",
+    "Zhu, Yuke",
+    "Fan, Linxi",
+    "Anandkumar, Anima"
+  ],
+  "date": "2023/05/25",
+  "updated": "2023/10/19",
+  "abstract": "We introduce Voyager, the first LLM-powered embodied lifelong learning agent in Minecraft that continuously explores the world, acquires diverse skills, and makes novel discoveries without human intervention. Voyager consists of three key components: 1) an automatic curriculum that maximizes exploration, 2) an ever-growing skill library of executable code for storing and retrieving complex behaviors, and 3) a new iterative prompting mechanism that incorporates environment feedback, execution errors, and self-verification for program improvement. Voyager interacts with GPT-4 via blackbox queries, which bypasses the need for model parameter fine-tuning. The skills developed by Voyager are temporally extended, interpretable, and compositional, which compounds the agent's abilities rapidly and alleviates catastrophic forgetting. Empirically, Voyager shows strong in-context lifelong learning capability and exhibits exceptional proficiency in playing Minecraft. It obtains 3.3x more unique items, travels 2.3x longer distances, and unlocks key tech tree milestones up to 15.3x faster than prior SOTA. Voyager is able to utilize the learned skill library in a new Minecraft world to solve novel tasks from scratch, while other techniques struggle to generalize. We open-source our full codebase and prompts at https://voyager.minedojo.org/.",
+  "comments": [
+    "Project website and open-source codebase: <a href=\"https://voyager.minedojo.org/\" rel=\"external noopener nofollow\" class=\"link-external link-https\">this https URL</a>"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2305.16291",
+  "local_file": "04_经验反思与程序性记忆/2023_Voyager_2305.16291.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 18830859,
+  "sha256": "769a4e33ddeeb73870849232eece49afe882c2d146362e33917ccb432ba0efb8",
+  "pdf_eof": true,
+  "venue_source": "https://yunfanj.com/",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": {
+    "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+    "count": null,
+    "source": "https://api.crossref.org/works?query.title=Voyager%3A+An+Open-Ended+Embodied+Agent+with+Large+Language+Models&rows=3",
+    "date": "2026-10-20",
+    "reason": "curl: (56) The requested URL returned error: 429\n"
+  },
+  "pages": 42,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2305.16291v2"
+  ],
+  "id": "M028",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M028_Voyager_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M028_Voyager_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

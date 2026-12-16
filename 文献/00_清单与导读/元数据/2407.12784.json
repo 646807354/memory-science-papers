@@ -1,0 +1,89 @@
+{
+  "category": "10_可靠性与安全",
+  "arxiv": "2407.12784",
+  "short": "AgentPoison",
+  "venue": "NeurIPS 2024",
+  "note": "记忆或知识库污染揭示智能体记忆的安全边界",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2407.12784",
+  "attempts": [
+    {
+      "url": "https://arxiv.org/abs/2407.12784",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "url": "https://arxiv.org/pdf/2407.12784",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "metadata": {
+    "citation_title": [
+      "AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases"
+    ],
+    "citation_author": [
+      "Chen, Zhaorun",
+      "Xiang, Zhen",
+      "Xiao, Chaowei",
+      "Song, Dawn",
+      "Li, Bo"
+    ],
+    "citation_date": [
+      "2024/07/17"
+    ],
+    "citation_online_date": [
+      "2024/07/17"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2407.12784"
+    ],
+    "citation_arxiv_id": [
+      "2407.12784"
+    ],
+    "citation_abstract": [
+      "LLM agents have demonstrated remarkable performance across various applications, primarily due to their advanced capabilities in reasoning, utilizing external knowledge and tools, calling APIs, and executing actions to interact with environments. Current agents typically utilize a memory module or a retrieval-augmented generation (RAG) mechanism, retrieving past knowledge and instances with similar embeddings from knowledge bases to inform task planning and execution. However, the reliance on unverified knowledge bases raises significant concerns about their safety and trustworthiness. To uncover such vulnerabilities, we propose a novel red teaming approach AgentPoison, the first backdoor attack targeting generic and RAG-based LLM agents by poisoning their long-term memory or RAG knowledge base. In particular, we form the trigger generation process as a constrained optimization to optimize backdoor triggers by mapping the triggered instances to a unique embedding space, so as to ensure that whenever a user instruction contains the optimized backdoor trigger, the malicious demonstrations are retrieved from the poisoned memory or knowledge base with high probability. In the meantime, benign instructions without the trigger will still maintain normal performance. Unlike conventional backdoor attacks, AgentPoison requires no additional model training or fine-tuning, and the optimized backdoor trigger exhibits superior transferability, in-context coherence, and stealthiness. Extensive experiments demonstrate AgentPoison's effectiveness in attacking three types of real-world LLM agents: RAG-based autonomous driving agent, knowledge-intensive QA agent, and healthcare EHRAgent. On each agent, AgentPoison achieves an average attack success rate higher than 80% with minimal impact on benign performance (less than 1%) with a poison rate less than 0.1%."
+    ]
+  },
+  "title": "AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases",
+  "authors": [
+    "Chen, Zhaorun",
+    "Xiang, Zhen",
+    "Xiao, Chaowei",
+    "Song, Dawn",
+    "Li, Bo"
+  ],
+  "date": "2024/07/17",
+  "updated": "2024/07/17",
+  "abstract": "LLM agents have demonstrated remarkable performance across various applications, primarily due to their advanced capabilities in reasoning, utilizing external knowledge and tools, calling APIs, and executing actions to interact with environments. Current agents typically utilize a memory module or a retrieval-augmented generation (RAG) mechanism, retrieving past knowledge and instances with similar embeddings from knowledge bases to inform task planning and execution. However, the reliance on unverified knowledge bases raises significant concerns about their safety and trustworthiness. To uncover such vulnerabilities, we propose a novel red teaming approach AgentPoison, the first backdoor attack targeting generic and RAG-based LLM agents by poisoning their long-term memory or RAG knowledge base. In particular, we form the trigger generation process as a constrained optimization to optimize backdoor triggers by mapping the triggered instances to a unique embedding space, so as to ensure that whenever a user instruction contains the optimized backdoor trigger, the malicious demonstrations are retrieved from the poisoned memory or knowledge base with high probability. In the meantime, benign instructions without the trigger will still maintain normal performance. Unlike conventional backdoor attacks, AgentPoison requires no additional model training or fine-tuning, and the optimized backdoor trigger exhibits superior transferability, in-context coherence, and stealthiness. Extensive experiments demonstrate AgentPoison's effectiveness in attacking three types of real-world LLM agents: RAG-based autonomous driving agent, knowledge-intensive QA agent, and healthcare EHRAgent. On each agent, AgentPoison achieves an average attack success rate higher than 80% with minimal impact on benign performance (less than 1%) with a poison rate less than 0.1%.",
+  "comments": [
+    "22 pages, 13 figures, 7 tables"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2407.12784",
+  "local_file": "10_可靠性与安全/2024_AgentPoison_2407.12784.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 5284297,
+  "sha256": "008c4b0f70150ae2e26cead8ca6bad773cb4e2cd370154a10db320a456ea5ee1",
+  "pdf_eof": true,
+  "venue_source": "https://github.com/AI-secure/AgentPoison",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 22,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2407.12784v1"
+  ],
+  "id": "M066",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M066_AgentPoison_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M066_AgentPoison_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

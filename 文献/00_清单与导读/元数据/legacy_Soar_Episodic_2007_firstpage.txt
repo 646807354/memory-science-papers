@@ -1,0 +1,98 @@
+Extending Cognitive Architecture with Episodic Memory 
+Andrew M. Nuxoll and John E. Laird  
+ 
+University of Michigan 
+2260 Hayward St. 
+Ann Arbor, MI 48109-2121  
+{anuxoll, laird}@umich.edu  
+ 
+Abstract 
+In this paper, we explore the hypothesis that episo dic 
+memory is a critical component for cognitive archit ectures 
+that support general intelligence. Episodic memory overlaps 
+with case-based reasoning (CBR) and can be seen as a task-
+independent, architectural approach to CBR. We defi ne the 
+design space for episodic memory systems and the cr iteria 
+any implementation must meet to be useful in a cogn itive 
+architecture. We present an implementation and 
+demonstrate how episodic memory, combined with othe r 
+components of a cognitive architecture, supports a wealth of 
+cognitive capabilities that are difficult to attain without it. 
+Introduction    
+Episodic memory was first described in detail by Tu lving 
+(1983). Episodic memory is what you “remember,” and  
+includes contextualized information about specific events, 
+such as a memory of a vacation or the last time you  had 
+dinner. In contrast, semantic memory is what you “k now,” 
+and consists of isolated facts that are decontextua lized – 
+they are not organized in a specific experience and  are 
+useful in reasoning about general properties of the  world, 
+such as knowing that George W. Bush is president in  2007. 
+Episodic memories allow you to extract information and 
+regularities that where not noticed during the orig inal 
+experience and combine them with current knowledge.  
+Episodic memories can sometimes be retrieved as a 
+sequence (like a movie) and commonly contain 
+approximate or relative temporal information. 
+Episodic memory is a capability that we take for gr anted 
+in humans, except when an accident or disease disab les it. 
+When that happens, the resulting amnesia is devasta ting. 
+Oddly enough, the vast majority of integrated intel ligent 
+systems ignore episodic memory, which often dooms t hem 
+to what can be achieved by people with amnesia, whi ch is 
+demonstrably limited. Our hypothesis, supported by human 
+amnesia data, is that episodic memory is critical f or 
+providing a memory of previous events, but also for  
+supporting a host of additional cognitive capabilit ies that 
+greatly enhance the reasoning and learning capabili ties of 
+an integrated intelligent agent. 
+                                                
+ 
+Compilation copyright © 2007, American Association for Artificial 
+Intelligence (www.aaai.org). All rights reserved.  
+ 
+There are only limited examples of computational 
+implementations of episodic memory for integrated a gents. 
+The “basic agent” created by Vere and Bickmore (199 0) 
+had a primitive episodic memory capability (a linke d list of 
+prior states), that was used only in a limited capa city (such 
+as to answer questions). Ho et al. (2003) describe an agent 
+that uses a task-specific implementation of episodi c 
+memory to locate previously encountered resources.  
+ Episodic memory is related to case-based reasoning  
+(CBR) (Kolodner 1993). In many CBR systems, a case 
+describes the solution to a previously encountered problem 
+that the system retrieves and adapts to new problem s. No 
+matter what the exact approach, the structure of ca ses (the 
+specific fields in the case) are designed by a huma n for a 
+specific task or set of tasks, limiting their gener ality. For 
+example, continuous case-based reasoning (Ram & 
+Santamaría 1997) relies upon cases that consist of the 
+agent’s sensory experiences, but none of its intern ally 
+generated abstractions. 
+ We extend the CBR paradigm by integrating episodic  
+memory with a general cognitive architecture and 
+developing task independent mechanisms for encoding , 
+storing, and retrieving episodes, none of which mak e 
+assumptions about the structure or contents of the episodes.  
+In this paper, we present the design space for epis odic 
+memory implementations, followed by a description o f our 
+implementation(s) of episodic memory as integrated with 
+the Soar cognitive architecture. Our hypothesis is that 
+episodic memory supports multiple cognitive capabil ities, 
+which we describe. We confirm our hypothesis with 
+implementations of three of those capabilities in a  
+moderately complex task. Previous work on integrati ng 
+episodic memory with Soar (Nuxoll & Laird, 2004) ha s 
+studied only a simple task and a single cognitive capability. 
+Episodic Memory Design Space 
+Learning mechanisms embedded in cognitive architect ures 
+have three stages: encoding  information from the current 
+situation, storing  it, and retrieving  it. There is also a final 
+stage of using  the information to influence behavior, but 
+this draws on the general capabilities of the archi tecture, 
+independent of the structure of episodic memory. Ea ch of 
+these stages has subparts, with design choices that  together 
+determine the space of possible episodic memory des igns. 
+Thus, one aspect of our research is to search throu gh this 
+space of possible designs considering the implicati ons of 

@@ -1,0 +1,50 @@
+Preprint
+CLIN: A C ONTINUALLY LEARNING LANGUAGE AGENT
+FOR RAPID TASK ADAPTATION AND GENERALIZATION
+Bodhisattwa Prasad Majumder1, Bhavana Dalvi Mishra1,
+Peter Jansen1, 2, Oyvind Tafjord1, Niket Tandon1, Li Zhang3,
+Chris-Callison Burch3, Peter Clark1
+1Allen Institute of AI
+2University of Arizona
+3University of Pennsylvania
+Contact: {bodhisattwam, bhavanad}@allenai.org
+Project page: https://allenai.github.io/clin/
+ABSTRACT
+Language agents have shown some ability to interact with an external environment,
+e.g., a virtual world such as ScienceWorld, to perform complex tasks, e.g., growing
+a plant, without the startup costs of reinforcement learning. However, despite
+their zero-shot capabilities, these agents to date do not continually improve over
+time, beyond performance refinement on a specific task. Here we present CLIN,
+the first language-based agent to achieve this, so that it continually improves
+over multiple trials, including when both the environment and task are varied,
+and without requiring parameter updates. Our approach is to use a persistent,
+dynamic, textual memory, centered on causal abstractions (rather than general
+“helpful hints”), that is regularly updated after each trial so that the agent gradually
+learns useful knowledge for new trials. In the ScienceWorld benchmark, CLIN is
+able to continually improve on repeated trials on the same task and environment,
+outperforming state-of-the-art reflective language agents like Reflexion by 23
+absolute points. CLIN can also transfer its learning to new environments (or new
+tasks), improving its zero-shot performance by 4 points (13 for new tasks) and can
+further improve performance there through continual memory updates, enhancing
+performance by an additional 17 points (7 for new tasks). This suggests a new
+architecture for agents built on frozen models that can still continually and rapidly
+improve over time.
+1 I NTRODUCTION
+Large language models (LLMs) have been increasingly used to interact with external environments
+(e.g., simulated worlds) as goal-driven agents (Reed et al., 2022). However, it has been challenging
+for these language agents to efficiently learn from trial-and-error as traditional reinforcement learning
+methods require extensive training samples and expensive model fine-tuning (Chen et al., 2021;
+Ammanabrolu et al., 2020). More recently, new techniques have appeared in which an agent reflects
+on its own past experience solving a task in a particular environment, and generates language-
+based insights to help it retry the task, e.g., Reflexion (Shinn et al., 2023). Such methods have the
+advantage of not requiring parameter updates (particularly useful given the growing popularity of
+frozen language models). However, the style of such insights plays a crucial role in performance, and
+not all insights improve generalization performance. For example, a specific insight such as "In the
+next trial, I will go to desk 1 and find the lamp" (Shinn et al., 2023) may have limited value (or even
+hurt) for a different environment or task.
+Our goal is a system that will continually improve over time, both while attempting the same task
+in the same environment, and across different tasks and environments. Our approach builds on
+prior work on reflection in two ways: First, we conjecture that a specific style of insight will be
+useful, namely one that captures causal abstractions about agent’s actions, e.g., “opening doors
+1
+arXiv:2310.10134v1  [cs.CL]  16 Oct 2023

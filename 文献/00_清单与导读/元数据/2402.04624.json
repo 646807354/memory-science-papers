@@ -1,0 +1,104 @@
+{
+  "category": "02_检索与长上下文技术基础",
+  "arxiv": "2402.04624",
+  "short": "MemoryLLM",
+  "venue": "ICML 2024",
+  "note": "可自更新的潜在记忆池；模型级记忆邻接路线",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2402.04624",
+  "attempts": [
+    {
+      "url": "https://arxiv.org/abs/2402.04624",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "url": "https://arxiv.org/pdf/2402.04624",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "metadata": {
+    "citation_title": [
+      "MEMORYLLM: Towards Self-Updatable Large Language Models"
+    ],
+    "citation_author": [
+      "Wang, Yu",
+      "Gao, Yifan",
+      "Chen, Xiusi",
+      "Jiang, Haoming",
+      "Li, Shiyang",
+      "Yang, Jingfeng",
+      "Yin, Qingyu",
+      "Li, Zheng",
+      "Li, Xian",
+      "Yin, Bing",
+      "Shang, Jingbo",
+      "McAuley, Julian"
+    ],
+    "citation_date": [
+      "2024/02/07"
+    ],
+    "citation_online_date": [
+      "2024/05/26"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2402.04624"
+    ],
+    "citation_arxiv_id": [
+      "2402.04624"
+    ],
+    "citation_abstract": [
+      "Existing Large Language Models (LLMs) usually remain static after deployment, which might make it hard to inject new knowledge into the model. We aim to build models containing a considerable portion of self-updatable parameters, enabling the model to integrate new knowledge effectively and efficiently. To this end, we introduce MEMORYLLM, a model that comprises a transformer and a fixed-size memory pool within the latent space of the transformer. MEMORYLLM can self-update with text knowledge and memorize the knowledge injected earlier. Our evaluations demonstrate the ability of MEMORYLLM to effectively incorporate new knowledge, as evidenced by its performance on model editing benchmarks. Meanwhile, the model exhibits long-term information retention capacity, which is validated through our custom-designed evaluations and long-context benchmarks. MEMORYLLM also shows operational integrity without any sign of performance degradation even after nearly a million memory updates. Our code and model are open-sourced at https://github.com/wangyu-ustc/MemoryLLM."
+    ]
+  },
+  "title": "MEMORYLLM: Towards Self-Updatable Large Language Models",
+  "authors": [
+    "Wang, Yu",
+    "Gao, Yifan",
+    "Chen, Xiusi",
+    "Jiang, Haoming",
+    "Li, Shiyang",
+    "Yang, Jingfeng",
+    "Yin, Qingyu",
+    "Li, Zheng",
+    "Li, Xian",
+    "Yin, Bing",
+    "Shang, Jingbo",
+    "McAuley, Julian"
+  ],
+  "date": "2024/02/07",
+  "updated": "2024/05/26",
+  "abstract": "Existing Large Language Models (LLMs) usually remain static after deployment, which might make it hard to inject new knowledge into the model. We aim to build models containing a considerable portion of self-updatable parameters, enabling the model to integrate new knowledge effectively and efficiently. To this end, we introduce MEMORYLLM, a model that comprises a transformer and a fixed-size memory pool within the latent space of the transformer. MEMORYLLM can self-update with text knowledge and memorize the knowledge injected earlier. Our evaluations demonstrate the ability of MEMORYLLM to effectively incorporate new knowledge, as evidenced by its performance on model editing benchmarks. Meanwhile, the model exhibits long-term information retention capacity, which is validated through our custom-designed evaluations and long-context benchmarks. MEMORYLLM also shows operational integrity without any sign of performance degradation even after nearly a million memory updates. Our code and model are open-sourced at https://github.com/wangyu-ustc/MemoryLLM.",
+  "comments": [
+    "13 pages, 9 figures"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2402.04624",
+  "local_file": "02_检索与长上下文技术基础/2024_MemoryLLM_2402.04624.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 1414691,
+  "sha256": "878c58c9bee0765251a05f58de489ad939c7d88d9962dd4818b12f124bf71e8c",
+  "pdf_eof": true,
+  "venue_source": "https://github.com/wangyu-ustc/MemoryLLM",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 14,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2402.04624v2"
+  ],
+  "id": "M018",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M018_MemoryLLM_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M018_MemoryLLM_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

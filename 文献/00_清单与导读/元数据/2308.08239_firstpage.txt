@@ -1,0 +1,77 @@
+MemoChat: Tuning LLMs to Use Memos for Consistent Long-Range
+Open-Domain Conversation
+Junru Lu1, Siyu An 2, Mingbao Lin 2, Gabriele Pergola 1, Yulan He3,
+Di Yin2, Xing Sun 2 and Yunsheng Wu2
+1University of Warwick, 2Tecent YouTu Lab,3King’s College London
+1{junru.lu, gabriele.pergola}@warwick.ac.uk , 3yulan.he@kcl.ac.uk
+2{siyuan, marlin, endymecyyin, winfredsun, simonwu}@tencent.com
+Abstract
+We propose MemoChat, a pipeline for refining
+instructions that enables large language models
+(LLMs) to effectively employ self-composed
+memos for maintaining consistent long-range
+open-domain conversations. We demonstrate a
+long-range open-domain conversation through
+iterative “memorization-retrieval-response” cy-
+cles. This requires us to carefully design tai-
+lored tuning instructions for each distinct stage.
+The instructions are reconstructed from a col-
+lection of public datasets to teach the LLMs
+to memorize and retrieve past dialogues with
+structured memos, leading to enhanced con-
+sistency when participating in future conver-
+sations. We invite experts to manually anno-
+tate a test set designed to evaluate the consis-
+tency of long-range conversations questions.
+Experiments on three testing scenarios involv-
+ing both open-source and API-accessible chat-
+bots at scale verify the efficacy of MemoChat,
+which outperforms strong baselines1.
+1 Introduction
+Large language models (LLMs) have brought about
+a substantial revolution, fundamentally changing
+our lifestyle. They have emerged as a new platform
+that connects the realms of academia and industry
+within the field of artificial intelligence (Zhao et al.,
+2023b; Yang et al., 2023). In particular, LLMs have
+demonstrated an enhanced ability to synchronize
+effectively with human cognitive processes (Du
+et al., 2022; Taori et al., 2023; Zheng et al., 2023;
+Liu et al., 2023c; Ouyang et al., 2022) and conse-
+quently have served as a foundation towards creat-
+ing human-like conversational dialogues.
+In contrast to the traditional dialogue systems,
+which mainly involve short conversations on simi-
+lar topics (Dinan et al., 2019b; Komeili et al., 2022;
+Dinan et al., 2019a), the emerging trend in human-
+chatbot interaction is characterized by longer con-
+versations encompassing diverse topics (Kim et al.,
+1Codes: https://github.com/LuJunru/MemoChat.
+Figure 1: An example of a long-range open-domain
+conversation. It contains multiple topics.
+2023). Figure 1 illustrates an example of such
+long-range conversations with more than 20 ex-
+changes between a human user and a chat bot. It
+involves several sequential topics such as “Quan-
+tum Physics” (1 to 8 turns), “ Business Etiquette
+in Japan” (11 to 14 turns) and “Polynomial Math
+Problem” (16 to 18 turns), while other topics are
+simply referred to as “MULTIPLE TURNS”. Also,
+two topics-related long-range questions are raised
+subsequently, including one for evoking memories
+associated with “Business Etiquette in Japan”, and
+the other for retrieving historical information per-
+taining to “Quantum Physics”. Such long-range
+open-domain conversations that involve diverse
+topics presents a challenge for conventional meth-
+ods, as they struggle to effectively address the is-
+sue of retaining contextual coherence over long
+stretches of discourse. One possible strategy is to
+expand the input text window (Tworkowski et al.,
+2023; Li et al., 2023; Ding et al., 2023). For ex-
+ample, positional interpolation (Chen et al., 2023)
+was presented to empower RoPE-based (Su et al.,
+2022) LLMs with a text window that is 600 times
+longer than its original pretraining version. Un-
+fortunately, the window length can not be arbitrar-
+arXiv:2308.08239v2  [cs.CL]  23 Aug 2023

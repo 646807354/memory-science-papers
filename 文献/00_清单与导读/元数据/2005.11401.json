@@ -1,0 +1,101 @@
+{
+  "category": "02_检索与长上下文技术基础",
+  "arxiv": "2005.11401",
+  "short": "RAG",
+  "venue": "NeurIPS 2020",
+  "note": "参数与非参数知识结合；智能体记忆常用检索基础",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2005.11401",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"
+    ],
+    "citation_author": [
+      "Lewis, Patrick",
+      "Perez, Ethan",
+      "Piktus, Aleksandra",
+      "Petroni, Fabio",
+      "Karpukhin, Vladimir",
+      "Goyal, Naman",
+      "Küttler, Heinrich",
+      "Lewis, Mike",
+      "Yih, Wen-tau",
+      "Rocktäschel, Tim",
+      "Riedel, Sebastian",
+      "Kiela, Douwe"
+    ],
+    "citation_date": [
+      "2020/05/22"
+    ],
+    "citation_online_date": [
+      "2021/04/12"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2005.11401"
+    ],
+    "citation_arxiv_id": [
+      "2005.11401"
+    ],
+    "citation_abstract": [
+      "Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when fine-tuned on downstream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-specific architectures. Additionally, providing provenance for their decisions and updating their world knowledge remain open research problems. Pre-trained models with a differentiable access mechanism to explicit non-parametric memory can overcome this issue, but have so far been only investigated for extractive downstream tasks. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) -- models which combine pre-trained parametric and non-parametric memory for language generation. We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We compare two RAG formulations, one which conditions on the same retrieved passages across the whole generated sequence, the other can use different passages per token. We fine-tune and evaluate our models on a wide range of knowledge-intensive NLP tasks and set the state-of-the-art on three open domain QA tasks, outperforming parametric seq2seq models and task-specific retrieve-and-extract architectures. For language generation tasks, we find that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline."
+    ]
+  },
+  "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+  "authors": [
+    "Lewis, Patrick",
+    "Perez, Ethan",
+    "Piktus, Aleksandra",
+    "Petroni, Fabio",
+    "Karpukhin, Vladimir",
+    "Goyal, Naman",
+    "Küttler, Heinrich",
+    "Lewis, Mike",
+    "Yih, Wen-tau",
+    "Rocktäschel, Tim",
+    "Riedel, Sebastian",
+    "Kiela, Douwe"
+  ],
+  "date": "2020/05/22",
+  "updated": "2021/04/12",
+  "abstract": "Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when fine-tuned on downstream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-specific architectures. Additionally, providing provenance for their decisions and updating their world knowledge remain open research problems. Pre-trained models with a differentiable access mechanism to explicit non-parametric memory can overcome this issue, but have so far been only investigated for extractive downstream tasks. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) -- models which combine pre-trained parametric and non-parametric memory for language generation. We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We compare two RAG formulations, one which conditions on the same retrieved passages across the whole generated sequence, the other can use different passages per token. We fine-tune and evaluate our models on a wide range of knowledge-intensive NLP tasks and set the state-of-the-art on three open domain QA tasks, outperforming parametric seq2seq models and task-specific retrieve-and-extract architectures. For language generation tasks, we find that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline.",
+  "comments": [
+    "Accepted at NeurIPS 2020"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2005.11401",
+  "local_file": "02_检索与长上下文技术基础/2020_RAG_2005.11401.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 885323,
+  "sha256": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2005.11401",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": {
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "count": null,
+    "source": "https://api.crossref.org/works?query.title=Retrieval-Augmented+Generation+for+Knowledge-Intensive+NLP+Tasks&rows=3",
+    "date": "2026-10-20",
+    "reason": "curl: (56) The requested URL returned error: 429\n"
+  },
+  "pages": 19,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2005.11401v4"
+  ],
+  "id": "M013",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M013_RAG_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M013_RAG_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

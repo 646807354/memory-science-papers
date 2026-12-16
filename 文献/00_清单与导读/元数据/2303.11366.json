@@ -1,0 +1,90 @@
+{
+  "category": "03_LLM智能体早期代表作",
+  "arxiv": "2303.11366",
+  "short": "Reflexion",
+  "venue": "NeurIPS 2023",
+  "note": "将语言反思保存在情景缓冲区以改善后续尝试",
+  "priority": "P0",
+  "source": "https://arxiv.org/abs/2303.11366",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Reflexion: Language Agents with Verbal Reinforcement Learning"
+    ],
+    "citation_author": [
+      "Shinn, Noah",
+      "Cassano, Federico",
+      "Berman, Edward",
+      "Gopinath, Ashwin",
+      "Narasimhan, Karthik",
+      "Yao, Shunyu"
+    ],
+    "citation_date": [
+      "2023/03/20"
+    ],
+    "citation_online_date": [
+      "2023/10/10"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2303.11366"
+    ],
+    "citation_arxiv_id": [
+      "2303.11366"
+    ],
+    "citation_abstract": [
+      "Large language models (LLMs) have been increasingly used to interact with external environments (e.g., games, compilers, APIs) as goal-driven agents. However, it remains challenging for these language agents to quickly and efficiently learn from trial-and-error as traditional reinforcement learning methods require extensive training samples and expensive model fine-tuning. We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback. Concretely, Reflexion agents verbally reflect on task feedback signals, then maintain their own reflective text in an episodic memory buffer to induce better decision-making in subsequent trials. Reflexion is flexible enough to incorporate various types (scalar values or free-form language) and sources (external or internally simulated) of feedback signals, and obtains significant improvements over a baseline agent across diverse tasks (sequential decision-making, coding, language reasoning). For example, Reflexion achieves a 91% pass@1 accuracy on the HumanEval coding benchmark, surpassing the previous state-of-the-art GPT-4 that achieves 80%. We also conduct ablation and analysis studies using different feedback signals, feedback incorporation methods, and agent types, and provide insights into how they affect performance."
+    ]
+  },
+  "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+  "authors": [
+    "Shinn, Noah",
+    "Cassano, Federico",
+    "Berman, Edward",
+    "Gopinath, Ashwin",
+    "Narasimhan, Karthik",
+    "Yao, Shunyu"
+  ],
+  "date": "2023/03/20",
+  "updated": "2023/10/10",
+  "abstract": "Large language models (LLMs) have been increasingly used to interact with external environments (e.g., games, compilers, APIs) as goal-driven agents. However, it remains challenging for these language agents to quickly and efficiently learn from trial-and-error as traditional reinforcement learning methods require extensive training samples and expensive model fine-tuning. We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback. Concretely, Reflexion agents verbally reflect on task feedback signals, then maintain their own reflective text in an episodic memory buffer to induce better decision-making in subsequent trials. Reflexion is flexible enough to incorporate various types (scalar values or free-form language) and sources (external or internally simulated) of feedback signals, and obtains significant improvements over a baseline agent across diverse tasks (sequential decision-making, coding, language reasoning). For example, Reflexion achieves a 91% pass@1 accuracy on the HumanEval coding benchmark, surpassing the previous state-of-the-art GPT-4 that achieves 80%. We also conduct ablation and analysis studies using different feedback signals, feedback incorporation methods, and agent types, and provide insights into how they affect performance.",
+  "comments": [
+    "v4 contains a few additional experiments"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2303.11366",
+  "local_file": "03_LLM智能体早期代表作/2023_Reflexion_2303.11366.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 591097,
+  "sha256": "6059b6f89fea9959bd3dab553fbb97756a3dfb1b15e3cbab2fbf3ab6664333bd",
+  "pdf_eof": true,
+  "venue_source": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": {
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "count": 868,
+    "doi": "10.52202/075280-0377",
+    "source": "https://api.crossref.org/works?query.title=Reflexion%3A+Language+Agents+with+Verbal+Reinforcement+Learning&rows=3",
+    "date": "2026-10-20",
+    "scope": "Crossref单一DOI记录；不合并预印本和其他版本，不能直接跨数据库比较"
+  },
+  "pages": 19,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2303.11366v4"
+  ],
+  "id": "M022",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M022_Reflexion_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M022_Reflexion_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

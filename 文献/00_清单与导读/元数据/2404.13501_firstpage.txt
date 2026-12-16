@@ -1,0 +1,159 @@
+A Survey on the Memory Mechanism of Large
+Language Model based Agents
+Zeyu Zhang1, Xiaohe Bo1, Chen Ma1, Rui Li1, Xu Chen1, Quanyu Dai2,
+Jieming Zhu2, Zhenhua Dong2, Ji-Rong Wen1
+1Gaoling School of Artificial Intelligence, Renmin University of China, Beijing, China
+2Huawei Noah’s Ark Lab, China
+zeyuzhang@ruc.edu.cn, xu.chen@ruc.edu.cn
+Abstract
+Large language model (LLM) based agents have recently attracted much attention
+from the research and industry communities. Compared with original LLMs, LLM-
+based agents are featured in their self-evolving capability, which is the basis for
+solving real-world problems that need long-term and complex agent-environment
+interactions. The key component to support agent-environment interactions is the
+memory of the agents. While previous studies have proposed many promising mem-
+ory mechanisms, they are scattered in different papers, and there lacks a systemati-
+cal review to summarize and compare these works from a holistic perspective, fail-
+ing to abstract common and effective designing patterns for inspiring future studies.
+To bridge this gap, in this paper, we propose a comprehensive survey on the memory
+mechanism of LLM-based agents. In specific, we first discuss “what is” and “why
+do we need” the memory in LLM-based agents. Then, we systematically review
+previous studies on how to design and evaluate the memory module. In addition, we
+also present many agent applications, where the memory module plays an important
+role. At last, we analyze the limitations of existing work and show important future
+directions. To keep up with the latest advances in this field, we create a repository
+at https://github.com/nuster1128/LLM_Agent_Memory_Survey.
+Personal Assistant
+Please help me to explain 
+“LLM-based agent”.
+A LLM-based agent is a 
+type of artificial ……
+In which scenarios does it 
+have applications?
+Personal assistant, game,
+code generation, ……
+(Knowledge) According to the previous works, large 
+language model based agents refer to artificial ……
+(Context) The current topic is LLM-based agent. “It” 
+refers to LLM-based agents in this conversation.
+Social Simulation
+ I'm a compassionate physician 
+specializing in cardiology, 
+committed to improving patients' 
+heart health and well-being.
+I'm a skilled nurse dedicated to 
+patient care, ensuring comfort and 
+supporting health with empathy 
+and expertise.
+Role-playing
+I' m a Smurf, and 
+Smurfs are us!
+Have you ever had 
+a dream?
+Magic is all 
+around the us!
+Jarvis, we must 
+first learn to run!
+Wubalubadu.
+Bdub Wuckoop.
+I' m Batman, the 
+lights of city.
+[Iron Man] My name is Iron Man, 
+also known as Tony Stark. I am 
+the founder of Stark Industries 
+and a member of the Avengers. 
+As one of the genius inventors 
+and billionaire, I have created 
+the most advanced armor in the 
+world, which not only protects 
+me but also gives me incredible 
+strength and the ability to fly.
+Open-world Game
+Skills & Knowledge
+HP
+MP
+SP
+Code Generation
+def bubble_sort(arr):
+    n = len(arr)
+    # Traverse through all array elements
+    for i in range(n):
+        # Last i elements are already in place
+        for j in range(0, n-i-1):
+            # Traverse the array from 0 to n-i-1
+            # Swap if the element found is greater 
+than the next element
+            if arr[j] > arr[j+1]:
+                arr[j], arr[j+1] = arr[j+1], arr[j]
+    return arr
+Sort the numbers in ascending order.
+Bubble sort repeatedly steps through the list, 
+compares adjacent elements and swaps them 
+if they are in wrong order. The pass through 
+the list is repeated until the list is sorted.
+Bubble sort can reorder a list of numbers.
+Development Group
+Recommendation
+I want to buy a dress for the 
+graduation party.
+(Context) She just bought a new 
+blue dress. So she may need a 
+white accessories to match it.
+(Personal Preference) She often buys blue 
+clothes. She values the cost-effectiveness of 
+items, especially on clothes. She likes small 
+things with light colors, such as ear pendants.
+You may like this blue dress. It is 
+of good quality and great price.
+Would you like to buy a 
+waistband for your dress?
+Great! I like this bule one. 
+I will buy it for the party.
+Medicine
+David, a 38-year-old male with a history of allergies and sinus 
+infections, has a family history of diabetes and hypertension. As 
+a smoker of about one pack a day and an occasional drinker, 
+his lifestyle choices may contribute to his health risks. After 
+traveling to a tropical country where mosquito-borne illnesses 
+are prevalent, he has experienced symptoms such as mild 
+fatigue, headache, and muscle aches for the past week. 
+For three days, I’ve had a 
+fever ranging from 
+100.5°F to 102°F, a rash 
+on my limbs, joint pain 
+and swelling, especially 
+in my hands, episodes of 
+diarrhea, abdominal pain, 
+and nausea, leading to a 
+loss of appetite.
+The patient‘s travel history and 
+symptoms suggest dengue fever, 
+a mosquito-transmitted illness.
+Finance
+Yesterday, the financial market underwent significant fluctuations. 
+Equity markets initially slumped as investors responded to weak 
+corporate earnings reports and concerns over global economic 
+growth prospects. Bond yields declined as investors sought safer 
+assets. However, sentiment improved in the afternoon following 
+better-than-expected economic data from a major economy, which 
+boosted investor confidence. As a result, stock prices recovered, 
+and the market closed with modest gains.
+The yield on the
+                    10-year Treasury
+                    note rose by 0.2
+percentage points, reaching 
+its highest level in two years. 
+Investors sought safer assets, 
+leading to increased demand 
+for government bonds.
+Corporate bonds experienced 
+a decline in interest, with their 
+yields rising by 0.15 
+percentage points.
+LLM
+ Memory
+Agent
+Environment
+Figure 1: The importance of the memory module in LLM-based agents.
+Preprint. Under review.
+arXiv:2404.13501v1  [cs.AI]  21 Apr 2024

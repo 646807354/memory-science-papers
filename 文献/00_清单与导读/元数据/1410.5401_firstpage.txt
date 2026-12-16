@@ -1,0 +1,28 @@
+Neural Turing Machines
+Alex Graves gravesa@google.com
+Greg Wayne gregwayne@google.com
+Ivo Danihelka danihelka@google.com
+Google DeepMind, London, UK
+Abstract
+We extend the capabilities of neural networks by coupling them to external memory re-
+sources, which they can interact with by attentional processes. The combined system is
+analogous to a Turing Machine or V on Neumann architecture but is differentiable end-to-
+end, allowing it to be efﬁciently trained with gradient descent. Preliminary results demon-
+strate that Neural Turing Machines can infer simple algorithms such as copying, sorting,
+and associative recall from input and output examples.
+1 Introduction
+Computer programs make use of three fundamental mechanisms: elementary operations
+(e.g., arithmetic operations), logical ﬂow control (branching), and external memory, which
+can be written to and read from in the course of computation (V on Neumann, 1945). De-
+spite its wide-ranging success in modelling complicated data, modern machine learning
+has largely neglected the use of logical ﬂow control and external memory.
+Recurrent neural networks (RNNs) stand out from other machine learning methods
+for their ability to learn and carry out complicated transformations of data over extended
+periods of time. Moreover, it is known that RNNs are Turing-Complete (Siegelmann and
+Sontag, 1995), and therefore have the capacity to simulate arbitrary procedures,if properly
+wired. Yet what is possible in principle is not always what is simple in practice. We
+therefore enrich the capabilities of standard recurrent networks to simplify the solution of
+algorithmic tasks. This enrichment is primarily via a large, addressable memory, so, by
+analogy to Turing’s enrichment of ﬁnite-state machines by an inﬁnite memory tape, we
+1
+arXiv:1410.5401v2  [cs.NE]  10 Dec 2014

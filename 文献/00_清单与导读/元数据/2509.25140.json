@@ -1,0 +1,103 @@
+{
+  "category": "04_经验反思与程序性记忆",
+  "arxiv": "2509.25140",
+  "short": "ReasoningBank",
+  "venue": "ICLR 2026",
+  "note": "成功失败经验提炼为推理策略，结合测试时扩展",
+  "priority": "P0",
+  "source": "https://arxiv.org/abs/2509.25140",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory"
+    ],
+    "citation_author": [
+      "Ouyang, Siru",
+      "Yan, Jun",
+      "Hsu, I-Hung",
+      "Chen, Yanfei",
+      "Jiang, Ke",
+      "Wang, Zifeng",
+      "Han, Rujun",
+      "Le, Long T.",
+      "Daruki, Samira",
+      "Tang, Xiangru",
+      "Tirumalashetty, Vishy",
+      "Lee, George",
+      "Rofouei, Mahsan",
+      "Lin, Hangfei",
+      "Han, Jiawei",
+      "Lee, Chen-Yu",
+      "Pfister, Tomas"
+    ],
+    "citation_date": [
+      "2025/09/29"
+    ],
+    "citation_online_date": [
+      "2026/03/16"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2509.25140"
+    ],
+    "citation_arxiv_id": [
+      "2509.25140"
+    ],
+    "citation_abstract": [
+      "With the growing adoption of large language model agents in persistent real-world roles, they naturally encounter continuous streams of tasks. A key limitation, however, is their failure to learn from the accumulated interaction history, forcing them to discard valuable insights and repeat past errors. We propose ReasoningBank, a novel memory framework that distills generalizable reasoning strategies from an agent's self-judged successful and failed experiences. At test time, an agent retrieves relevant memories from ReasoningBank to inform its interaction and then integrates new learnings back, enabling it to become more capable over time. Building on this powerful experience learner, we further introduce memory-aware test-time scaling (MaTTS), which accelerates and diversifies this learning process by scaling up the agent's interaction experience. By allocating more compute to each task, the agent generates abundant, diverse experiences that provide rich contrastive signals for synthesizing higher-quality memory. The better memory in turn guides more effective scaling, establishing a powerful synergy between memory and test-time scaling. Across web browsing and software engineering benchmarks, ReasoningBank consistently outperforms existing memory mechanisms that store raw trajectories or only successful task routines, improving both effectiveness and efficiency; MaTTS further amplifies these gains. These findings establish memory-driven experience scaling as a new scaling dimension, enabling agents to self-evolve with emergent behaviors naturally arise. Our code can be found at https://github.com/google-research/reasoning-bank."
+    ]
+  },
+  "title": "ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory",
+  "authors": [
+    "Ouyang, Siru",
+    "Yan, Jun",
+    "Hsu, I-Hung",
+    "Chen, Yanfei",
+    "Jiang, Ke",
+    "Wang, Zifeng",
+    "Han, Rujun",
+    "Le, Long T.",
+    "Daruki, Samira",
+    "Tang, Xiangru",
+    "Tirumalashetty, Vishy",
+    "Lee, George",
+    "Rofouei, Mahsan",
+    "Lin, Hangfei",
+    "Han, Jiawei",
+    "Lee, Chen-Yu",
+    "Pfister, Tomas"
+  ],
+  "date": "2025/09/29",
+  "updated": "2026/03/16",
+  "abstract": "With the growing adoption of large language model agents in persistent real-world roles, they naturally encounter continuous streams of tasks. A key limitation, however, is their failure to learn from the accumulated interaction history, forcing them to discard valuable insights and repeat past errors. We propose ReasoningBank, a novel memory framework that distills generalizable reasoning strategies from an agent's self-judged successful and failed experiences. At test time, an agent retrieves relevant memories from ReasoningBank to inform its interaction and then integrates new learnings back, enabling it to become more capable over time. Building on this powerful experience learner, we further introduce memory-aware test-time scaling (MaTTS), which accelerates and diversifies this learning process by scaling up the agent's interaction experience. By allocating more compute to each task, the agent generates abundant, diverse experiences that provide rich contrastive signals for synthesizing higher-quality memory. The better memory in turn guides more effective scaling, establishing a powerful synergy between memory and test-time scaling. Across web browsing and software engineering benchmarks, ReasoningBank consistently outperforms existing memory mechanisms that store raw trajectories or only successful task routines, improving both effectiveness and efficiency; MaTTS further amplifies these gains. These findings establish memory-driven experience scaling as a new scaling dimension, enabling agents to self-evolve with emergent behaviors naturally arise. Our code can be found at https://github.com/google-research/reasoning-bank.",
+  "comments": [
+    "Accepted to ICLR 2026; Code: <a href=\"https://github.com/google-research/reasoning-bank\" rel=\"external noopener nofollow\" class=\"link-external link-https\">this https URL</a>"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.25140",
+  "local_file": "04_经验反思与程序性记忆/2025_ReasoningBank_2509.25140.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 5545249,
+  "sha256": "d9e08c61ab714304a6a88e014f552597d9ac654c4cb23dc63a5d53248715da13",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2509.25140",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 30,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2509.25140v2"
+  ],
+  "id": "M033",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M033_ReasoningBank_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M033_ReasoningBank_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

@@ -1,0 +1,94 @@
+Enhancing Large Language Model with Self-Controlled Memory
+Framework
+Bing Wang1, Xinnian Liang1, Jian Yang1, Hui Huang2
+Shuangzhi Wu3, Peihao Wu3, Lu Lu3, Zejun Ma3 Zhoujun Li1
+1State Key Lab of Software Development Environment, Beihang University, Beijing, China
+2Harbin Institute of Technology, Harbin, China
+3ByteDance AI Lab, Beijing, China
+{bingwang,xnliang,jiaya,lizj}@buaa.edu.cn
+huanghui@stu.hit.edu.cn
+{wufurui,mazejun}@bytedance.com
+Abstract
+Large Language Models (LLMs) are con-
+strained by their inability to process lengthy
+inputs, resulting in the loss of critical histor-
+ical information. To address this limitation,
+in this paper, we propose the Self-Controlled
+Memory (SCM) framework to enhance the abil-
+ity of LLMs to maintain long-term memory
+and recall relevant information. Our SCM
+framework comprises three key components:
+an LLM-based agent serving as the backbone
+of the framework, a memory stream storing
+agent memories, and a memory controller up-
+dating memories and determining when and
+how to utilize memories from memory stream.
+Additionally, the proposed SCM is able to pro-
+cess ultra-long texts without any modification
+or fine-tuning, which can integrate with any in-
+struction following LLMs in a plug-and-play
+paradigm. Furthermore, we annotate a dataset
+to evaluate the effectiveness of SCM for han-
+dling lengthy inputs. The annotated dataset cov-
+ers three tasks: long-term dialogues, book sum-
+marization, and meeting summarization. Ex-
+perimental results demonstrate that our method
+achieves better retrieval recall and generates
+more informative responses compared to com-
+petitive baselines in long-term dialogues. 1
+1 Introduction
+Recently, Large Language Models (LLMs) have at-
+tracted significant attention due to their remarkable
+performance in various tasks (Brown et al., 2020a;
+Zeng et al., 2023; Ouyang et al., 2022; Thoppi-
+lan et al., 2022). Instruction-tuning (Raffel et al.,
+2020; Wei et al., 2022a; Chung et al., 2022) helps
+LLMs comprehend natural language task descrip-
+tions, while reinforcement learning with human
+feedback (Schulman et al., 2017; Stiennon et al.,
+2020; Bai et al., 2022) aligns generated text with
+human preferences.
+1https://github.com/wbbeyourself/SCM4LLMs
+Let me tell you about my favorite sports. I enjoy swimming,
+hiking, and traveling.
+That's wonderful! Swimming, hiking, and traveling are all great
+activities that offer a mix of physical activity, adventure, and
+exploration. 
+Hello, ChatGPT.
+Hello! How can I assist you today?
+That's great to hear about your friend Jack! Being the captain of
+the school basketball ...
+Do you remember my favorite sports? Try to recall them.
+I don't have the ability to recall personal data about individuals
+If you mentioned your favorite sports earlier in this
+conversation, I wouldn't be able to remember them now. 
+We omit 7,000 utterance tokens for brevity.
+...
+history
+LLM Forget History Information
+My best friend Jack, his best sport is basketball, he is the
+captain of our school basketball team.
+Figure 1: An example of LLM forgetting historical
+information. In the long-term dialogue, when the user
+mentions a hobby-related topic discussed in a previous
+conversation, ChatGPT forgets the information due to
+excessive historical noise.
+LLMs offer numerous advantages, but their util-
+ity is hindered by two main factors: the maximum
+input length and the computational complexity of
+self-attention (Wang et al., 2020; Press et al., 2022).
+Although some models (OpenAI, 2022) are capable
+of processing long inputs, they may still struggle to
+capture crucial contextual information in exception-
+ally lengthy texts. As illustrated in Figure 1, even
+ChatGPT can overlook crucial contextual informa-
+tion from preceding text due to the accumulation
+of historical noise.
+To address this limitation, we propose the Self-
+Controlled Memory (SCM) framework, enabling
+LLMs to process text of infinite length without the
+need for any modifications or additional training.
+Our SCM framework consists of three essential
+components: an LLM-based agent that serves as
+the core component, a memory stream that stores
+arXiv:2304.13343v4  [cs.CL]  18 Mar 2025

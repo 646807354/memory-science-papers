@@ -1,0 +1,82 @@
+{
+  "category": "09_2026近期前沿",
+  "arxiv": "2609.32521",
+  "short": "MemAgent_2026",
+  "venue": "arXiv 2026（正式发表未核实）",
+  "note": "异构记忆提供者的内容感知路由",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2609.32521",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "MemAgent: Learning to Manage Heterogeneous Memory Providers for LLM Agents"
+    ],
+    "citation_author": [
+      "Wei, Yongxian",
+      "Zhao, Yilin",
+      "Cheng, Runxi",
+      "Chen, Xinrui",
+      "Yuan, Chun",
+      "Wang, Yaoru",
+      "Yan, Jiahong",
+      "Li, Dian"
+    ],
+    "citation_date": [
+      "2026/09/26"
+    ],
+    "citation_online_date": [
+      "2026/09/26"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2609.32521"
+    ],
+    "citation_arxiv_id": [
+      "2609.32521"
+    ],
+    "citation_abstract": [
+      "Current agents remain largely stateless across tasks, limiting their ability to continually improve from prior interactions and making memory essential for long-horizon agentic behavior. Existing memory methods seek to reuse past experience, but most rely on a single memory representation (e.g., trajectories, reflections, skills, structured knowledge) whose effectiveness varies across task distributions. Rethinking this design space, we evaluate 13 memory methods and find that no single method generalizes across benchmarks, revealing the potential of managing heterogeneous memory providers. We formulate agent memory as a routing problem in which a memory agent decides which memory provider to retrieve from, whether to inject short-term memory, and which providers should store the resulting experience. Based on this perspective, we propose MemAgent, featuring a content-aware routing architecture and a training-data synthesis pipeline. The routing architecture combines content-aware probing before retrieval, short-term memory gating during execution, and selective multi-provider storage, while the training pipeline synthesizes phase-specific supervision for routing decisions. Across GAIA, WebWalkerQA, and xBench-DS, MemAgent improves average accuracy by 10.0% and outperforms every individual memory method across all three benchmarks. These gains come with less than 0.3% routing overhead and a 12% reduction in average task steps."
+    ]
+  },
+  "title": "MemAgent: Learning to Manage Heterogeneous Memory Providers for LLM Agents",
+  "authors": [
+    "Wei, Yongxian",
+    "Zhao, Yilin",
+    "Cheng, Runxi",
+    "Chen, Xinrui",
+    "Yuan, Chun",
+    "Wang, Yaoru",
+    "Yan, Jiahong",
+    "Li, Dian"
+  ],
+  "date": "2026/09/26",
+  "updated": "2026/09/26",
+  "abstract": "Current agents remain largely stateless across tasks, limiting their ability to continually improve from prior interactions and making memory essential for long-horizon agentic behavior. Existing memory methods seek to reuse past experience, but most rely on a single memory representation (e.g., trajectories, reflections, skills, structured knowledge) whose effectiveness varies across task distributions. Rethinking this design space, we evaluate 13 memory methods and find that no single method generalizes across benchmarks, revealing the potential of managing heterogeneous memory providers. We formulate agent memory as a routing problem in which a memory agent decides which memory provider to retrieve from, whether to inject short-term memory, and which providers should store the resulting experience. Based on this perspective, we propose MemAgent, featuring a content-aware routing architecture and a training-data synthesis pipeline. The routing architecture combines content-aware probing before retrieval, short-term memory gating during execution, and selective multi-provider storage, while the training pipeline synthesizes phase-specific supervision for routing decisions. Across GAIA, WebWalkerQA, and xBench-DS, MemAgent improves average accuracy by 10.0% and outperforms every individual memory method across all three benchmarks. These gains come with less than 0.3% routing overhead and a 12% reduction in average task steps.",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2609.32521",
+  "local_file": "09_2026近期前沿/2026_MemAgent_2026_2609.32521.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 1409545,
+  "sha256": "320c2345654b19626f8973cffbb1be174f6b552192af2589ec2fd5ba63876d75",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2609.32521",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 31,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2609.32521v1"
+  ],
+  "id": "M062",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M062_MemAgent_2026_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M062_MemAgent_2026_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

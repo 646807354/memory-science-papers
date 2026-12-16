@@ -1,0 +1,80 @@
+{
+  "category": "05_长期结构化记忆系统",
+  "arxiv": "2512.12818",
+  "short": "Hindsight",
+  "venue": "arXiv 2025（正式发表未核实）",
+  "note": "区分世界事实、经验、实体总结和信念",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2512.12818",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Hindsight is 20/20: Building Agent Memory that Retains, Recalls, and Reflects"
+    ],
+    "citation_author": [
+      "Latimer, Chris",
+      "Boschi, Nicoló",
+      "Neeser, Andrew",
+      "Bartholomew, Chris",
+      "Srivastava, Gaurav",
+      "Wang, Xuan",
+      "Ramakrishnan, Naren"
+    ],
+    "citation_date": [
+      "2025/12/14"
+    ],
+    "citation_online_date": [
+      "2025/12/14"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2512.12818"
+    ],
+    "citation_arxiv_id": [
+      "2512.12818"
+    ],
+    "citation_abstract": [
+      "Agent memory has been touted as a dimension of growth for LLM-based applications, enabling agents that can accumulate experience, adapt across sessions, and move beyond single-shot question answering. The current generation of agent memory systems treats memory as an external layer that extracts salient snippets from conversations, stores them in vector or graph-based stores, and retrieves top-k items into the prompt of an otherwise stateless model. While these systems improve personalization and context carry-over, they still blur the line between evidence and inference, struggle to organize information over long horizons, and offer limited support for agents that must explain their reasoning. We present Hindsight, a memory architecture that treats agent memory as a structured, first-class substrate for reasoning by organizing it into four logical networks that distinguish world facts, agent experiences, synthesized entity summaries, and evolving beliefs. This framework supports three core operations -- retain, recall, and reflect -- that govern how information is added, accessed, and updated. Under this abstraction, a temporal, entity aware memory layer incrementally turns conversational streams into a structured, queryable memory bank, while a reflection layer reasons over this bank to produce answers and to update information in a traceable way. On key long-horizon conversational memory benchmarks like LongMemEval and LoCoMo, Hindsight with an open-source 20B model lifts overall accuracy from 39% to 83.6% over a full-context baseline with the same backbone and outperforms full context GPT-4o. Scaling the backbone further pushes Hindsight to 91.4% on LongMemEval and up to 89.61% on LoCoMo (vs. 75.78% for the strongest prior open system), consistently outperforming existing memory architectures on multi-session and open-domain questions."
+    ]
+  },
+  "title": "Hindsight is 20/20: Building Agent Memory that Retains, Recalls, and Reflects",
+  "authors": [
+    "Latimer, Chris",
+    "Boschi, Nicoló",
+    "Neeser, Andrew",
+    "Bartholomew, Chris",
+    "Srivastava, Gaurav",
+    "Wang, Xuan",
+    "Ramakrishnan, Naren"
+  ],
+  "date": "2025/12/14",
+  "updated": "2025/12/14",
+  "abstract": "Agent memory has been touted as a dimension of growth for LLM-based applications, enabling agents that can accumulate experience, adapt across sessions, and move beyond single-shot question answering. The current generation of agent memory systems treats memory as an external layer that extracts salient snippets from conversations, stores them in vector or graph-based stores, and retrieves top-k items into the prompt of an otherwise stateless model. While these systems improve personalization and context carry-over, they still blur the line between evidence and inference, struggle to organize information over long horizons, and offer limited support for agents that must explain their reasoning. We present Hindsight, a memory architecture that treats agent memory as a structured, first-class substrate for reasoning by organizing it into four logical networks that distinguish world facts, agent experiences, synthesized entity summaries, and evolving beliefs. This framework supports three core operations -- retain, recall, and reflect -- that govern how information is added, accessed, and updated. Under this abstraction, a temporal, entity aware memory layer incrementally turns conversational streams into a structured, queryable memory bank, while a reflection layer reasons over this bank to produce answers and to update information in a traceable way. On key long-horizon conversational memory benchmarks like LongMemEval and LoCoMo, Hindsight with an open-source 20B model lifts overall accuracy from 39% to 83.6% over a full-context baseline with the same backbone and outperforms full context GPT-4o. Scaling the backbone further pushes Hindsight to 91.4% on LongMemEval and up to 89.61% on LoCoMo (vs. 75.78% for the strongest prior open system), consistently outperforming existing memory architectures on multi-session and open-domain questions.",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.12818",
+  "local_file": "05_长期结构化记忆系统/2025_Hindsight_2512.12818.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 2452730,
+  "sha256": "1c0bb9fd4e53f45107e587766d6fc3b4b3441877567b17bdbbb5172015c120d4",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2512.12818",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 28,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2512.12818v1"
+  ],
+  "id": "M043",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M043_Hindsight_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M043_Hindsight_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

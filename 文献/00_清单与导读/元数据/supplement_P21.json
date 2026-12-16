@@ -1,0 +1,132 @@
+{
+  "arxiv": "",
+  "short": "LightMem",
+  "category": "05_长期结构化记忆系统",
+  "title": "Lightweight LLM Agent Memory with Small Language Models",
+  "authors": [
+    "Jiaquan Zhang",
+    "Chaoning Zhang",
+    "Shuxu Chen",
+    "Zhenzhen Huang",
+    "Pengcheng Zheng",
+    "Zhicheng Wang",
+    "Ping Guo",
+    "Fan Mo",
+    "Sung-Ho Bae",
+    "Jie Zou",
+    "Jiwei Wei",
+    "Yang Yang"
+  ],
+  "date": "2026",
+  "updated": "",
+  "venue": "ACL 2026",
+  "venue_source": "https://aclanthology.org/2026.acl-long.588/",
+  "source": "https://aclanthology.org/2026.acl-long.588/",
+  "pdf_url": "https://aclanthology.org/2026.acl-long.588.pdf",
+  "local_file": "05_长期结构化记忆系统/2026_LightMem_P21.pdf",
+  "priority": "P1",
+  "note": "小模型处理与分层记忆，分离在线检索和离线巩固",
+  "abstract": "Although LLM agents can leverage tools for complex tasks, they still need memory to maintain cross-turn consistency and accumulate reusable information in long-horizon interactions. However, retrieval-based external memory systems incur low online overhead but suffer from unstable accuracy due to limited query construction and candidate filtering. In contrast, many systems use repeated large-model calls for online memory operations, improving accuracy but accumulating latency over long interactions. We propose LightMem, a lightweight memory system for better agent memory driven by Small Language Models (SLMs). LightMem modularizes memory retrieval, writing, and long-term consolidation, and separates online processing from offline consolidation to enable efficient memory invocation under bounded compute. We organize memory into short-term memory (STM) for immediate conversational context, mid-term memory (MTM) for reusable interaction summaries, and long-term memory (LTM) for consolidated knowledge, and uses user identifiers to support independent retrieval and incremental maintenance in multi-user settings. Online, LightMem operates under a fixed retrieval budget and selects memories via a two-stage procedure: vector-based coarse retrieval followed by semantic consistency re-ranking. Offline, it abstracts reusable interaction evidence and incrementally integrates it into LTM. Experiments show consistent gains across model scales, with an average F1 improvement of about 2.5 over A-MEM on LoCoMo, while achieving higher efficiency and low median latency (83 ms for retrieval and 581 ms end-to-end).",
+  "metadata": {
+    "": [
+      ""
+    ],
+    "viewport": [
+      "width=device-width,initial-scale=1,shrink-to-fit=no"
+    ],
+    "generator": [
+      "Hugo 0.160.0"
+    ],
+    "citation_title": [
+      "Lightweight LLM Agent Memory with Small Language Models"
+    ],
+    "citation_author": [
+      "Jiaquan Zhang",
+      "Chaoning Zhang",
+      "Shuxu Chen",
+      "Zhenzhen Huang",
+      "Pengcheng Zheng",
+      "Zhicheng Wang",
+      "Ping Guo",
+      "Fan Mo",
+      "Sung-Ho Bae",
+      "Jie Zou",
+      "Jiwei Wei",
+      "Yang Yang"
+    ],
+    "citation_conference_title": [
+      "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+    ],
+    "citation_publication_date": [
+      "2026/7"
+    ],
+    "citation_pdf_url": [
+      "https://aclanthology.org/2026.acl-long.588.pdf"
+    ],
+    "citation_firstpage": [
+      "12914"
+    ],
+    "citation_lastpage": [
+      "12929"
+    ],
+    "citation_doi": [
+      "10.18653/v1/2026.acl-long.588"
+    ],
+    "og:title": [
+      "Lightweight LLM Agent Memory with Small Language Models"
+    ],
+    "og:image": [
+      "https://aclanthology.org/thumb/2026.acl-long.588.jpg"
+    ],
+    "og:image:alt": [
+      "First page of paper PDF."
+    ],
+    "og:type": [
+      "article"
+    ],
+    "og:site_name": [
+      "ACL Anthology"
+    ],
+    "og:url": [
+      "https://aclanthology.org/2026.acl-long.588/"
+    ],
+    "og:description": [
+      "Jiaquan Zhang, Chaoning Zhang, Shuxu Chen, Zhenzhen Huang, Pengcheng Zheng, Zhicheng Wang, Ping Guo, Fan Mo, Sung-Ho Bae, Jie Zou, Jiwei Wei, Yang Yang. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2026."
+    ]
+  },
+  "attempts": [
+    {
+      "url": "https://aclanthology.org/2026.acl-long.588/",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "url": "https://aclanthology.org/2026.acl-long.588.pdf",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "original_report_key": "P21",
+  "source_type": "conference",
+  "date_kind": "正式会议年份；原页面更细日期保留于metadata_date，不据此推断首发日期",
+  "version_note": "会议官方页面链接的公开全文；作者信息取自该页面",
+  "citation_metrics": null,
+  "status": "已下载并通过PDF解析",
+  "bytes": 1363222,
+  "sha256": "8f356cefb591231fbf289630b048a0cab43387d85bf4cc0b13d8986ada18df71",
+  "comments": [],
+  "metadata_date": "2026/7",
+  "pages": 16,
+  "pdf_parse": "通过",
+  "pdf_eof": true,
+  "pdf_version_detected": [],
+  "id": "M070",
+  "translations": [
+    {
+      "provider": "doc2x",
+      "path": "翻译/02_doc2x/2026_LightMem_P21.pdf_ot_dbdhiis91nqc73869aag/2026_LightMem_P21_translated.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/02_doc2x/2026_LightMem_P21.pdf_ot_dbdhiis91nqc73869aag/2026_LightMem_P21_translated.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

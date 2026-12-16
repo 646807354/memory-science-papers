@@ -1,0 +1,99 @@
+arXiv:2506.06326v1  [cs.AI]  30 May 2025
+Memory OS of AI Agent
+Jiazheng Kang
+Beijing University of Posts
+and Telecommunications
+kjz@bupt.edu.cn
+Mingming Ji
+Tencent AI Lab
+matthhewj@tencent.com
+Zhe Zhao
+Tencent AI Lab
+nlpzhezhao@tencent.com
+Ting Bai *
+Beijing University of Posts
+and Telecommunications
+baiting@bupt.edu.cn
+Abstract
+Large Language Models (LLMs) face a cru-
+cial challenge from fixed context windows and
+inadequate memory management, leading to
+a severe shortage of long-term memory capa-
+bilities and limited personalization in the in-
+teractive experience with AI agents. To over-
+come this challenge, we innovatively propose
+a Memory O perating System, i.e., Memo-
+ryOS, to achieve comprehensive and efficient
+memory management for AI agents. Inspired
+by the memory management principles in op-
+erating systems, MemoryOS designs a hierar-
+chical storage architecture and consists of four
+key modules: Memory Storage, Updating, Re-
+trieval, and Generation. Specifically, the archi-
+tecture comprises three levels of storage units:
+short-term memory, mid-term memory, and
+long-term personal memory. Key operations
+within MemoryOS include dynamic updates
+between storage units: short-term to mid-term
+updates follow a dialogue-chain-based FIFO
+principle, while mid-term to long-term updates
+use a segmented page organization strategy.
+Our pioneering MemoryOS enables hierarchi-
+cal memory integration and dynamic updat-
+ing. Extensive experiments on the LoCoMo
+benchmark show an average improvement of
+49.11% on F1 and 46.18% on BLEU-1 over
+the baselines on GPT-4o-mini, showing con-
+textual coherence and personalized memory
+retention in long conversations. The imple-
+mentation code is open-sourced at https://
+github.com/BAI-LAB/MemoryOS.
+1 Introduction
+Large Language Models (LLMs) demonstrate im-
+pressive capabilities in text comprehension and
+generation, but face inherent limitations in sus-
+taining dialogue coherence due to their reliance
+on fixed-length contextual windows for memory
+management. This fixed-length design inherently
+*Corresponding author.
+struggles to preserve continuity in dialogues with
+significant temporal gaps, often resulting in dis-
+jointed memory that manifests as factual incon-
+sistencies and reduced personalization. Long-
+term memory coherence is critical in scenarios re-
+quiring persistent user adaptation, multi-session
+knowledge retention, or stable persona representa-
+tion across extended interactions, where the limi-
+tations of fixed-length memory management in de-
+fault LLMs become particularly acute, constitut-
+ing a significant open challenge in the field.
+To address this challenge, current memory
+mechanisms in default LLMs can be broadly cat-
+egorized into three methodological types: (1)
+Knowledge-organization methods (Xu et al.,
+2025; Liu et al., 2023), such as A-Mem structure
+memory into interconnected semantic networks or
+notes to enable adaptive management and flexible
+retrieval; (2) Retrieval mechanism-oriented ap-
+proaches (Huang et al., 2024; Zhong et al., 2024;
+Li et al., 2024), e.g., MemoryBank integrates se-
+mantic retrieval with a memory forgetting curve
+mechanism to allow long-term memory updating;
+and (3) Architecture-drivenmethods (Packer et al.,
+2023; Chhikara et al., 2025), such as MemGPT use
+hierarchical structures with explicit read and write
+operations to dynamically manage context. Al-
+though these diverse strategies typically operate in
+isolation, i.e., each focusing on single dimensions
+such as storage structure, retrieval machinism, or
+update strategies, no unified operating system has
+been proposed to enable systematic and compre-
+hensive memory management for AI agents.
+Inspired by memory management principles in
+operating systems, we pioneer the proposal of a
+comprehensive memory operating system, termed
+MemoryOS. As illustrated in Fig. 1, MemoryOS
+comprises four core functional modules: mem-
+ory Storage, Updating, Retrieval, and Genera-
+tion. Through their coordinated collaboration, the
+system establishes a unified memory management

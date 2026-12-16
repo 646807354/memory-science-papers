@@ -1,0 +1,100 @@
+{
+  "arxiv": "",
+  "short": "Memento",
+  "category": "11_多模态与主动记忆",
+  "title": "Memento: Toward an All-Day Proactive Assistant for Ultra-Long Streaming Video",
+  "authors": [
+    "Jiang, Hongxiang",
+    "Ge, Zengrui",
+    "Chen, Guo",
+    "Wang, Qixiong",
+    "Jiao, Jile",
+    "Feng, Xuetao",
+    "Wang, Yuan",
+    "Wang, Yan"
+  ],
+  "date": "2026",
+  "updated": "",
+  "venue": "ICLR 2026",
+  "venue_source": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/3b5f4587a0bdb81ecc6ce9d82320a5c2-Abstract-Conference.html",
+  "source": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/3b5f4587a0bdb81ecc6ce9d82320a5c2-Abstract-Conference.html",
+  "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/3b5f4587a0bdb81ecc6ce9d82320a5c2-Paper-Conference.pdf",
+  "local_file": "11_多模态与主动记忆/2026_Memento_P13.pdf",
+  "priority": "P1",
+  "note": "超长连续视频的动态记忆、查询相关选择与主动助理",
+  "abstract": "Multimodal large language models have demonstrated impressive capabilities in visual-language understanding, particularly in offline video tasks. More recently, the emergence of online video modeling has introduced early forms of active interaction. However, existing models, typically limited to tens of minutes, are not yet capable of all-day proactive understanding over ultra-long video streams. They struggle to maintain long-term context online, as they suffer from token accumulation and lack scalable memory mechanisms. These limitations hinder critical tasks such as reminding users that medication was taken hours earlier—an ability that exemplifies the shift from reactive to memory-oriented assistants with long-term reasoning. To bridge this gap, we present Memento, the first proactive vision-language framework for ultra-long streaming video. To avoid token growth and support scalable long-duration understanding, we introduce Dynamic Memory and Query-related Memory Selection, enabling sparse memory retention and efficient retrieval. To address the training challenges of memory-based modeling, we propose Step-Aware Memory Attention, which aligns memory access with temporal steps for stable supervision. To support both training and evaluation of active, long-term behavior, we construct Memento-54K and MementoBench, a dataset-benchmark suite covering diverse tasks on text, object, and action across video streams up to 7 hours. Experiments demonstrate that Memento achieves superior performance, paving the way toward reliable all-day proactive video assistants.",
+  "metadata": {
+    "": [
+      ""
+    ],
+    "viewport": [
+      "width=device-width, initial-scale=1, shrink-to-fit=no"
+    ],
+    "citation_title": [
+      "Memento: Toward an All-Day Proactive Assistant for Ultra-Long Streaming Video"
+    ],
+    "citation_author": [
+      "Jiang, Hongxiang",
+      "Ge, Zengrui",
+      "Chen, Guo",
+      "Wang, Qixiong",
+      "Jiao, Jile",
+      "Feng, Xuetao",
+      "Wang, Yuan",
+      "Wang, Yan"
+    ],
+    "citation_journal_title": [
+      "International Conference on Learning Representations"
+    ],
+    "citation_volume": [
+      "2026"
+    ],
+    "citation_firstpage": [
+      "35267"
+    ],
+    "citation_lastpage": [
+      "35281"
+    ],
+    "citation_pdf_url": [
+      "https://proceedings.iclr.cc/paper_files/paper/2026/file/3b5f4587a0bdb81ecc6ce9d82320a5c2-Paper-Conference.pdf"
+    ],
+    "citation_publication_date": [
+      "2026-04-20"
+    ]
+  },
+  "attempts": [
+    {
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/3b5f4587a0bdb81ecc6ce9d82320a5c2-Abstract-Conference.html",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/3b5f4587a0bdb81ecc6ce9d82320a5c2-Paper-Conference.pdf",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "original_report_key": "P13",
+  "source_type": "conference",
+  "date_kind": "正式会议年份；原页面更细日期保留于metadata_date，不据此推断首发日期",
+  "version_note": "会议官方页面链接的公开全文；作者信息取自该页面",
+  "citation_metrics": null,
+  "status": "已下载并通过PDF解析",
+  "bytes": 1786469,
+  "sha256": "1601a6729e49c629ae00f8a5629eaa1ab707f561fb95ea0445f92351f952d66b",
+  "comments": [],
+  "metadata_date": "2026/04/20",
+  "pages": 15,
+  "pdf_parse": "通过",
+  "pdf_eof": true,
+  "pdf_version_detected": [],
+  "id": "M081",
+  "translations": [
+    {
+      "provider": "doc2x",
+      "path": "翻译/02_doc2x/2026_Memento_P13.pdf_ot_dbdhb5qlb0pc73aja780/2026_Memento_P13_translated.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/02_doc2x/2026_Memento_P13.pdf_ot_dbdhb5qlb0pc73aja780/2026_Memento_P13_translated.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

@@ -1,0 +1,138 @@
+{
+  "arxiv": "",
+  "short": "RMM",
+  "category": "06_学习式记忆管理",
+  "title": "In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents",
+  "authors": [
+    "Zhen Tan",
+    "Jun Yan",
+    "I-Hung Hsu",
+    "Rujun Han",
+    "Zifeng Wang",
+    "Long Le",
+    "Yiwen Song",
+    "Yanfei Chen",
+    "Hamid Palangi",
+    "George Lee",
+    "Anand Rajan Iyer",
+    "Tianlong Chen",
+    "Huan Liu",
+    "Chen-Yu Lee",
+    "Tomas Pfister"
+  ],
+  "date": "2025",
+  "updated": "",
+  "venue": "ACL 2025",
+  "venue_source": "https://aclanthology.org/2025.acl-long.413/",
+  "source": "https://aclanthology.org/2025.acl-long.413/",
+  "pdf_url": "https://aclanthology.org/2025.acl-long.413.pdf",
+  "local_file": "06_学习式记忆管理/2025_RMM_P05.pdf",
+  "priority": "P0",
+  "note": "前瞻反思形成多粒度记忆，回溯反思依据引用证据在线优化检索",
+  "abstract": "Large Language Models (LLMs) have made significant progress in open-ended dialogue, yet their inability to retain and retrieve relevant information from long-term interactions limits their effectiveness in applications requiring sustained personalization. External memory mechanisms have been proposed to address this limitation, enabling LLMs to maintain conversational continuity. However, existing approaches struggle with two key challenges. First, rigid memory granularity fails to capture the natural semantic structure of conversations, leading to fragmented and incomplete representations. Second, fixed retrieval mechanisms cannot adapt to diverse dialogue contexts and user interaction patterns. In this work, we propose Reflective Memory Management (RMM), a novel mechanism for long-term dialogue agents, integrating forward- and backward-looking reflections: (1) Prospective Reflection, which dynamically summarizes interactions across granularities—utterances, turns, and sessions—into a personalized memory bank for effective future retrieval, and (2) Retrospective Reflection, which iteratively refines the retrieval in an online reinforcement learning (RL) manner based on LLMs’ cited evidence. Experiments show that RMM demonstrates consistent improvement across various metrics and benchmarks. For example, RMM shows more than 10% accuracy improvement over the baseline without memory management on the LongMemEval dataset.",
+  "metadata": {
+    "": [
+      ""
+    ],
+    "viewport": [
+      "width=device-width,initial-scale=1,shrink-to-fit=no"
+    ],
+    "generator": [
+      "Hugo 0.160.0"
+    ],
+    "citation_title": [
+      "In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents"
+    ],
+    "citation_author": [
+      "Zhen Tan",
+      "Jun Yan",
+      "I-Hung Hsu",
+      "Rujun Han",
+      "Zifeng Wang",
+      "Long Le",
+      "Yiwen Song",
+      "Yanfei Chen",
+      "Hamid Palangi",
+      "George Lee",
+      "Anand Rajan Iyer",
+      "Tianlong Chen",
+      "Huan Liu",
+      "Chen-Yu Lee",
+      "Tomas Pfister"
+    ],
+    "citation_conference_title": [
+      "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+    ],
+    "citation_publication_date": [
+      "2025/7"
+    ],
+    "citation_pdf_url": [
+      "https://aclanthology.org/2025.acl-long.413.pdf"
+    ],
+    "citation_firstpage": [
+      "8416"
+    ],
+    "citation_lastpage": [
+      "8439"
+    ],
+    "citation_doi": [
+      "10.18653/v1/2025.acl-long.413"
+    ],
+    "og:title": [
+      "In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents"
+    ],
+    "og:image": [
+      "https://aclanthology.org/thumb/2025.acl-long.413.jpg"
+    ],
+    "og:image:alt": [
+      "First page of paper PDF."
+    ],
+    "og:type": [
+      "article"
+    ],
+    "og:site_name": [
+      "ACL Anthology"
+    ],
+    "og:url": [
+      "https://aclanthology.org/2025.acl-long.413/"
+    ],
+    "og:description": [
+      "Zhen Tan, Jun Yan, I-Hung Hsu, Rujun Han, Zifeng Wang, Long Le, Yiwen Song, Yanfei Chen, Hamid Palangi, George Lee, Anand Rajan Iyer, Tianlong Chen, Huan Liu, Chen-Yu Lee, Tomas Pfister. Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2025."
+    ]
+  },
+  "attempts": [
+    {
+      "url": "https://aclanthology.org/2025.acl-long.413/",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "url": "https://aclanthology.org/2025.acl-long.413.pdf",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "original_report_key": "P05",
+  "source_type": "conference",
+  "date_kind": "正式会议年份；原页面更细日期保留于metadata_date，不据此推断首发日期",
+  "version_note": "会议官方页面链接的公开全文；作者信息取自该页面",
+  "citation_metrics": null,
+  "status": "已下载并通过PDF解析",
+  "bytes": 723842,
+  "sha256": "a84e9c5c400566c24a51c5041a27123a66c03ddc8c286faefd3b5a457ab9a021",
+  "comments": [],
+  "metadata_date": "2025/7",
+  "pages": 24,
+  "pdf_parse": "通过",
+  "pdf_eof": true,
+  "pdf_version_detected": [],
+  "id": "M072",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M072_RMM_2503.08026_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M072_RMM_2503.08026_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

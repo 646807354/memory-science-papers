@@ -1,0 +1,48 @@
+{
+  "short": "Soar_Episodic_2007",
+  "title": "Extending Cognitive Architecture with Episodic Memory",
+  "date": "2007",
+  "authors": [
+    "Nuxoll, Andrew M.",
+    "Laird, John E."
+  ],
+  "venue": "AAAI 2007",
+  "priority": "P0",
+  "note": "通用认知智能体中情景记忆的设计空间与功能验证",
+  "source": "https://web.eecs.umich.edu/~soar/sitemaker/docs/pubs/AAAI2007_NuxollLaird_ver14%28final%29.pdf",
+  "pdf_url": "https://web.eecs.umich.edu/~soar/sitemaker/docs/pubs/AAAI2007_NuxollLaird_ver14%28final%29.pdf",
+  "category": "01_历史基础与神经记忆",
+  "arxiv": "",
+  "updated": "",
+  "abstract": "",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [],
+  "attempts": [
+    {
+      "url": "https://web.eecs.umich.edu/~soar/sitemaker/docs/pubs/AAAI2007_NuxollLaird_ver14%28final%29.pdf",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "local_file": "01_历史基础与神经记忆/2007_Soar_Episodic_2007.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 150693,
+  "sha256": "a492819a3cbf1df7eb4e7c9583d452f237fc8ad30a49decfdcae1e26ee13fe60",
+  "pdf_eof": true,
+  "venue_source": "https://web.eecs.umich.edu/~soar/sitemaker/docs/pubs/AAAI2007_NuxollLaird_ver14%28final%29.pdf",
+  "citation_metrics": null,
+  "version_note": "作者大学主页公开稿",
+  "pages": 6,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [],
+  "id": "M003",
+  "translations": [
+    {
+      "provider": "试译",
+      "path": "翻译试用_2026-10-23/Soar_Episodic_2007_doc2x_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91%E8%AF%95%E7%94%A8_2026-10-23/Soar_Episodic_2007_doc2x_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

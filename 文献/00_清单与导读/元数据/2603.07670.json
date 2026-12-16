@@ -1,0 +1,68 @@
+{
+  "category": "08_综述",
+  "arxiv": "2603.07670",
+  "short": "Autonomous_Agent_Memory_Survey",
+  "venue": "arXiv 2026（正式发表未核实）",
+  "note": "写入、管理、读取闭环与评测",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2603.07670",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Memory for Autonomous LLM Agents:Mechanisms, Evaluation, and Emerging Frontiers"
+    ],
+    "citation_author": [
+      "Du, Pengfei"
+    ],
+    "citation_date": [
+      "2026/03/08"
+    ],
+    "citation_online_date": [
+      "2026/03/08"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2603.07670"
+    ],
+    "citation_arxiv_id": [
+      "2603.07670"
+    ],
+    "citation_abstract": [
+      "Large language model (LLM) agents increasingly operate in settings where a single context window is far too small to capture what has happened, what was learned, and what should not be repeated. Memory -- the ability to persist, organize, and selectively recall information across interactions -- is what turns a stateless text generator into a genuinely adaptive agent. This survey offers a structured account of how memory is designed, implemented, and evaluated in modern LLM-based agents, covering work from 2022 through early 2026. We formalize agent memory as a \\emph{write--manage--read} loop tightly coupled with perception and action, then introduce a three-dimensional taxonomy spanning temporal scope, representational substrate, and control policy. Five mechanism families are examined in depth: context-resident compression, retrieval-augmented stores, reflective self-improvement, hierarchical virtual context, and policy-learned management. On the evaluation side, we trace the shift from static recall benchmarks to multi-session agentic tests that interleave memory with decision-making, analyzing four recent benchmarks that expose stubborn gaps in current systems. We also survey applications where memory is the differentiating factor -- personal assistants, coding agents, open-world games, scientific reasoning, and multi-agent teamwork -- and address the engineering realities of write-path filtering, contradiction handling, latency budgets, and privacy governance. The paper closes with open challenges: continual consolidation, causally grounded retrieval, trustworthy reflection, learned forgetting, and multimodal embodied memory."
+    ]
+  },
+  "title": "Memory for Autonomous LLM Agents:Mechanisms, Evaluation, and Emerging Frontiers",
+  "authors": [
+    "Du, Pengfei"
+  ],
+  "date": "2026/03/08",
+  "updated": "2026/03/08",
+  "abstract": "Large language model (LLM) agents increasingly operate in settings where a single context window is far too small to capture what has happened, what was learned, and what should not be repeated. Memory -- the ability to persist, organize, and selectively recall information across interactions -- is what turns a stateless text generator into a genuinely adaptive agent. This survey offers a structured account of how memory is designed, implemented, and evaluated in modern LLM-based agents, covering work from 2022 through early 2026. We formalize agent memory as a \\emph{write--manage--read} loop tightly coupled with perception and action, then introduce a three-dimensional taxonomy spanning temporal scope, representational substrate, and control policy. Five mechanism families are examined in depth: context-resident compression, retrieval-augmented stores, reflective self-improvement, hierarchical virtual context, and policy-learned management. On the evaluation side, we trace the shift from static recall benchmarks to multi-session agentic tests that interleave memory with decision-making, analyzing four recent benchmarks that expose stubborn gaps in current systems. We also survey applications where memory is the differentiating factor -- personal assistants, coding agents, open-world games, scientific reasoning, and multi-agent teamwork -- and address the engineering realities of write-path filtering, contradiction handling, latency budgets, and privacy governance. The paper closes with open challenges: continual consolidation, causally grounded retrieval, trustworthy reflection, learned forgetting, and multimodal embodied memory.",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2603.07670",
+  "local_file": "08_综述/2026_Autonomous_Agent_Memory_Survey_2603.07670.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 313563,
+  "sha256": "ca7d6c5dfb712921da92542454e07af2a09751d61811e76a29066e89dd57cc51",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2603.07670",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 15,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2603.07670v1"
+  ],
+  "id": "M056",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M056_Autonomous_Agent_Memory_Survey_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M056_Autonomous_Agent_Memory_Survey_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

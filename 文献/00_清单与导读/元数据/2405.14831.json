@@ -1,0 +1,87 @@
+{
+  "category": "05_长期结构化记忆系统",
+  "arxiv": "2405.14831",
+  "short": "HippoRAG",
+  "venue": "NeurIPS 2024",
+  "note": "海马索引启发的图检索和关联记忆",
+  "priority": "P0",
+  "source": "https://arxiv.org/abs/2405.14831",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models"
+    ],
+    "citation_author": [
+      "Gutiérrez, Bernal Jiménez",
+      "Shu, Yiheng",
+      "Gu, Yu",
+      "Yasunaga, Michihiro",
+      "Su, Yu"
+    ],
+    "citation_date": [
+      "2024/05/23"
+    ],
+    "citation_online_date": [
+      "2025/01/14"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2405.14831"
+    ],
+    "citation_arxiv_id": [
+      "2405.14831"
+    ],
+    "citation_abstract": [
+      "In order to thrive in hostile and ever-changing natural environments, mammalian brains evolved to store large amounts of knowledge about the world and continually integrate new information while avoiding catastrophic forgetting. Despite the impressive accomplishments, large language models (LLMs), even with retrieval-augmented generation (RAG), still struggle to efficiently and effectively integrate a large amount of new experiences after pre-training. In this work, we introduce HippoRAG, a novel retrieval framework inspired by the hippocampal indexing theory of human long-term memory to enable deeper and more efficient knowledge integration over new experiences. HippoRAG synergistically orchestrates LLMs, knowledge graphs, and the Personalized PageRank algorithm to mimic the different roles of neocortex and hippocampus in human memory. We compare HippoRAG with existing RAG methods on multi-hop question answering and show that our method outperforms the state-of-the-art methods remarkably, by up to 20%. Single-step retrieval with HippoRAG achieves comparable or better performance than iterative retrieval like IRCoT while being 10-30 times cheaper and 6-13 times faster, and integrating HippoRAG into IRCoT brings further substantial gains. Finally, we show that our method can tackle new types of scenarios that are out of reach of existing methods. Code and data are available at https://github.com/OSU-NLP-Group/HippoRAG."
+    ]
+  },
+  "title": "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models",
+  "authors": [
+    "Gutiérrez, Bernal Jiménez",
+    "Shu, Yiheng",
+    "Gu, Yu",
+    "Yasunaga, Michihiro",
+    "Su, Yu"
+  ],
+  "date": "2024/05/23",
+  "updated": "2025/01/14",
+  "abstract": "In order to thrive in hostile and ever-changing natural environments, mammalian brains evolved to store large amounts of knowledge about the world and continually integrate new information while avoiding catastrophic forgetting. Despite the impressive accomplishments, large language models (LLMs), even with retrieval-augmented generation (RAG), still struggle to efficiently and effectively integrate a large amount of new experiences after pre-training. In this work, we introduce HippoRAG, a novel retrieval framework inspired by the hippocampal indexing theory of human long-term memory to enable deeper and more efficient knowledge integration over new experiences. HippoRAG synergistically orchestrates LLMs, knowledge graphs, and the Personalized PageRank algorithm to mimic the different roles of neocortex and hippocampus in human memory. We compare HippoRAG with existing RAG methods on multi-hop question answering and show that our method outperforms the state-of-the-art methods remarkably, by up to 20%. Single-step retrieval with HippoRAG achieves comparable or better performance than iterative retrieval like IRCoT while being 10-30 times cheaper and 6-13 times faster, and integrating HippoRAG into IRCoT brings further substantial gains. Finally, we show that our method can tackle new types of scenarios that are out of reach of existing methods. Code and data are available at https://github.com/OSU-NLP-Group/HippoRAG.",
+  "comments": [
+    "NeurIPS 2024. Code and data: <a href=\"https://github.com/OSU-NLP-Group/HippoRAG\" rel=\"external noopener nofollow\" class=\"link-external link-https\">this https URL</a>"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2",
+    "3"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2405.14831",
+  "local_file": "05_长期结构化记忆系统/2024_HippoRAG_2405.14831.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 3404698,
+  "sha256": "14671c78fc7de99d83bb9e52e2d5b335d4756066925e67df1a25c0e272133aad",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2405.14831",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": {
+    "title": "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models",
+    "count": 144,
+    "doi": "10.52202/079017-1902",
+    "source": "https://api.crossref.org/works?query.title=HippoRAG%3A+Neurobiologically+Inspired+Long-Term+Memory+for+Large+Language+Models&rows=3",
+    "date": "2026-10-20",
+    "scope": "Crossref单一DOI记录；不合并预印本和其他版本，不能直接跨数据库比较"
+  },
+  "pages": 31,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2405.14831v3"
+  ],
+  "id": "M035",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M035_HippoRAG_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M035_HippoRAG_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

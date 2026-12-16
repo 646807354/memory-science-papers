@@ -1,0 +1,83 @@
+{
+  "category": "03_LLM智能体早期代表作",
+  "arxiv": "2308.08239",
+  "short": "MemoChat",
+  "venue": "arXiv 2023（正式发表未核实）",
+  "note": "学习自编备忘录以维持长程对话一致性",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2308.08239",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "MemoChat: Tuning LLMs to Use Memos for Consistent Long-Range Open-Domain Conversation"
+    ],
+    "citation_author": [
+      "Lu, Junru",
+      "An, Siyu",
+      "Lin, Mingbao",
+      "Pergola, Gabriele",
+      "He, Yulan",
+      "Yin, Di",
+      "Sun, Xing",
+      "Wu, Yunsheng"
+    ],
+    "citation_date": [
+      "2023/08/16"
+    ],
+    "citation_online_date": [
+      "2023/08/23"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2308.08239"
+    ],
+    "citation_arxiv_id": [
+      "2308.08239"
+    ],
+    "citation_abstract": [
+      "We propose MemoChat, a pipeline for refining instructions that enables large language models (LLMs) to effectively employ self-composed memos for maintaining consistent long-range open-domain conversations. We demonstrate a long-range open-domain conversation through iterative \"memorization-retrieval-response\" cycles. This requires us to carefully design tailored tuning instructions for each distinct stage. The instructions are reconstructed from a collection of public datasets to teach the LLMs to memorize and retrieve past dialogues with structured memos, leading to enhanced consistency when participating in future conversations. We invite experts to manually annotate a test set designed to evaluate the consistency of long-range conversations questions. Experiments on three testing scenarios involving both open-source and API-accessible chatbots at scale verify the efficacy of MemoChat, which outperforms strong baselines. Our codes, data and models are available here: https://github.com/LuJunru/MemoChat."
+    ]
+  },
+  "title": "MemoChat: Tuning LLMs to Use Memos for Consistent Long-Range Open-Domain Conversation",
+  "authors": [
+    "Lu, Junru",
+    "An, Siyu",
+    "Lin, Mingbao",
+    "Pergola, Gabriele",
+    "He, Yulan",
+    "Yin, Di",
+    "Sun, Xing",
+    "Wu, Yunsheng"
+  ],
+  "date": "2023/08/16",
+  "updated": "2023/08/23",
+  "abstract": "We propose MemoChat, a pipeline for refining instructions that enables large language models (LLMs) to effectively employ self-composed memos for maintaining consistent long-range open-domain conversations. We demonstrate a long-range open-domain conversation through iterative \"memorization-retrieval-response\" cycles. This requires us to carefully design tailored tuning instructions for each distinct stage. The instructions are reconstructed from a collection of public datasets to teach the LLMs to memorize and retrieve past dialogues with structured memos, leading to enhanced consistency when participating in future conversations. We invite experts to manually annotate a test set designed to evaluate the consistency of long-range conversations questions. Experiments on three testing scenarios involving both open-source and API-accessible chatbots at scale verify the efficacy of MemoChat, which outperforms strong baselines. Our codes, data and models are available here: https://github.com/LuJunru/MemoChat.",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2308.08239",
+  "local_file": "03_LLM智能体早期代表作/2023_MemoChat_2308.08239.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 2460662,
+  "sha256": "3112bbcba337349ce6130c46216ae07529f390d6cf6affb781d34bf667c818e1",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2308.08239",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 16,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2308.08239v2"
+  ],
+  "id": "M026",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M026_MemoChat_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M026_MemoChat_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

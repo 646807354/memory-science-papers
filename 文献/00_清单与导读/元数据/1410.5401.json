@@ -1,0 +1,73 @@
+{
+  "category": "01_历史基础与神经记忆",
+  "arxiv": "1410.5401",
+  "short": "Neural_Turing_Machines",
+  "venue": "arXiv 2014（正式发表未核实）",
+  "note": "可微读写外部记忆；现代神经记忆的重要前驱",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/1410.5401",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Neural Turing Machines"
+    ],
+    "citation_author": [
+      "Graves, Alex",
+      "Wayne, Greg",
+      "Danihelka, Ivo"
+    ],
+    "citation_date": [
+      "2014/10/20"
+    ],
+    "citation_online_date": [
+      "2014/12/10"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/1410.5401"
+    ],
+    "citation_arxiv_id": [
+      "1410.5401"
+    ],
+    "citation_abstract": [
+      "We extend the capabilities of neural networks by coupling them to external memory resources, which they can interact with by attentional processes. The combined system is analogous to a Turing Machine or Von Neumann architecture but is differentiable end-to-end, allowing it to be efficiently trained with gradient descent. Preliminary results demonstrate that Neural Turing Machines can infer simple algorithms such as copying, sorting, and associative recall from input and output examples."
+    ]
+  },
+  "title": "Neural Turing Machines",
+  "authors": [
+    "Graves, Alex",
+    "Wayne, Greg",
+    "Danihelka, Ivo"
+  ],
+  "date": "2014/10/20",
+  "updated": "2014/12/10",
+  "abstract": "We extend the capabilities of neural networks by coupling them to external memory resources, which they can interact with by attentional processes. The combined system is analogous to a Turing Machine or Von Neumann architecture but is differentiable end-to-end, allowing it to be efficiently trained with gradient descent. Preliminary results demonstrate that Neural Turing Machines can infer simple algorithms such as copying, sorting, and associative recall from input and output examples.",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/1410.5401",
+  "local_file": "01_历史基础与神经记忆/2014_Neural_Turing_Machines_1410.5401.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 1357690,
+  "sha256": "b8d2939cd7c76097f2cc2e5061188ca824ef8cad12de4500dfbd014b60dd16a9",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/1410.5401",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 26,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "1410.5401v2"
+  ],
+  "id": "M005",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M005_Neural_Turing_Machines_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M005_Neural_Turing_Machines_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

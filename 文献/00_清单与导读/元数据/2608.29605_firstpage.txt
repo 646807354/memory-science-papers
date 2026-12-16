@@ -1,0 +1,50 @@
+Preprint
+HINDSIGHTMEMORY-PRM: SUPERVISINGMEMORY
+MANAGEMENT WITHAUDITABLEHINDSIGHTCREDIT
+Haoxuan Jia1,2∗ Yang Liu3∗ Yingguang Yang4∗ Yancheng Chen5
+Chongyang Zhang1 Hao Zheng1 Qian Li6 Yulin Huang3 Jianshen Zhang3
+Yongzhi Qi3 Shang Luo4 Kefu Xu4 Hao Peng7 Junyu Lu8
+Du Cheng9 Philip S. Yu10 Bin Chong4†
+1Fullive-AI 2Nanyang Technological University 3Supply Chain Tech Team Y , JD.com
+4Peking University 5University of Chinese Academy of Sciences
+6Beijing University of Posts and Telecommunications 7Beihang University
+8Beijing Institute of Technology, Zhuhai 9Northeastern University
+10University of Illinois Chicago
+∗Equal contribution. †Corresponding author:chongbin@pku.edu.cn
+ABSTRACT
+Memory operations of long-horizon LLM agents are difficult to supervise be-
+cause their downstream utility becomes observable only after later retrieval and
+answering. Memory trajectories nevertheless provide machine-readable evidence:
+which entries are retrieved, cited, and necessary for an answer under a con-
+trolled deletion test.Hindsight Memory-PRMuses this evidence offline to train
+an operation-conditioned memory-utility critic and online to assign intervention-
+calibrated, entry-levelpresence credit. The credit is propagated along version
+chains as an action-level proxy reward, without per-operation human labels or
+full-continuation replay for every action. On held-out LoCoMo, a local 8B pol-
+icy reaches 77.5% under a fixed shared reader, compared with 65.1% for its API
+teacher and 74.7% for the strongest reproduced external configuration, while us-
+ing one eighth as many context tokens as that configuration. The method reaches
+79.0% on LongMemEval. Controlled comparisons separate the effect of observa-
+tional feedback from that of intervention-calibrated credit, and the learned policy
+organizes memories into multi-version entries; open-loop controls with similar
+structure do not recover the full improvement.
+1 INTRODUCTION
+LLM agents operating over long horizons must actively manage an external memory (Packer et al.,
+2023; Chhikara et al., 2025), deciding turn by turn what to write, merge, or skip. These operations
+strongly affect downstream success, but their value is not observable when they are taken. A write
+may become the sole basis of an answer thousands of tokens later, while a skip may discard a
+fact that will later be queried. With a single episode-level outcome and dozens of decisions, every
+operation receives the same coarse signal. In our setting, nearly half of the rollout groups receive
+identical exam scores, leaving no within-group gradient for those steps.
+Existing work addresses this problem in two main ways. Prompt-driven managers (Mem0 (Chhikara
+et al., 2025), A-Mem (Xu et al., 2025), MemBuilder (Shen et al., 2026)) select operations from the
+current content, but their standard objectives do not directly use subsequent retrieval or answer sup-
+port. RL-trained managers (Memory-R1 (Yan et al., 2025), Mem-α(Wang et al., 2025)) optimize
+an outcome-level scalar, which does not identify the contribution of each operation. Process reward
+models alleviate an analogous problem in mathematical reasoning through human step labels (Light-
+man et al., 2024; Uesato et al., 2022) or Monte-Carlo resampling with a checkable final result (Wang
+et al., 2024; Setlur et al., 2025; Choudhury, 2025). Memory operations lack a direct step-level cor-
+rectness signal, and naively resampling them would require replaying the remaining stream at a cost
+that grows with the horizon.
+1
+arXiv:2608.29605v1  [cs.CL]  30 Aug 2026

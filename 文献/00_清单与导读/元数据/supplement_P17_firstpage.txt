@@ -1,0 +1,76 @@
+Structurally Aligned Subtask-Level Memory for Software Engineering Agents
+Kangning Shen 1 Jingyuan Zhang 1 Chenxi Sun 1 Wencong Zeng 1 Yang Yue1
+Abstract
+Large Language Models (LLMs) have demon-
+strated significant potential as autonomous soft-
+ware engineering (SWE) agents. Recent work has
+further explored augmenting these agents with
+memory mechanisms to support long-horizon rea-
+soning. However, these approaches typically op-
+erate at a coarse instance granularity, treating the
+entire problem-solving episode as the atomic unit
+of storage and retrieval. We empirically demon-
+strate that instance-level memory suffers from a
+fundamental granularity mismatch, resulting in
+misguided retrieval when tasks with similar sur-
+face descriptions require distinct reasoning logic
+at specific stages. To address this, we propose
+Structurally Aligned Subtask-Level Memory, a
+method that aligns memory storage, retrieval, and
+updating with the agent’s functional decomposi-
+tion. Extensive experiments on SWE-bench Veri-
+fied demonstrate that our method consistently out-
+performs both vanilla agents and strong instance-
+level memory baselines across diverse backbones,
+improving mean Pass@1 over the vanilla agent by
++4.7 pp on average (e.g., +6.8 pp on Gemini 2.5
+Pro). Performance gains grow with more inter-
+action steps, showing that leveraging past experi-
+ence benefits long-horizon reasoning in complex
+software engineering tasks.
+1. Introduction
+Large Language Models (LLMs) have demonstrated signifi-
+cant potential as autonomous agents for software engineer-
+ing (SWE), particularly in resolving repository-level issues
+through multi-turn interactions with execution environments
+(Qwen Team, 2025; Zeng et al., 2025; Chen et al., 2025a).
+Unlike simple code completion, software engineering tasks
+are distinctive in that successful agents typically follow a
+1Kuaishou Technology, Beijing, China. Correspondence to:
+Yang Yue<yyangyue01@gmail.com>.
+Proceedings of the 43 rd International Conference on Machine
+Learning, Seoul, South Korea. PMLR 306, 2026. Copyright 2026
+by the author(s).
+Figure 1.Comparison of Instance-Level vs. Subtask-Level
+Memory. Top:Instance-level memory relies on global task sim-
+ilarity, causing reasoning interference when tasks share surface
+goals but require different reasoning logic.Bottom:Our method
+retrieves by matching stage-consistent subtask intents, enabling
+precise experience reuse even across globally dissimilar tasks.
+structured workflow composed of heterogeneous subtasks,
+such as analyzing the problem description, reproducing the
+bug, localizing the fault, editing code, and validating the fix
+(Yang et al., 2024a; Xia et al., 2025; Applis et al., 2025).
+Motivated by these characteristics, recent work (Park et al.,
+2023; Shinn et al., 2023) has begun to explore memory-
+aware agent systems that enable learning from and reuse of
+past experiences in software engineering tasks. However,
+these approaches typically operate at a coarse instance gran-
+ularity, treating an entire problem-solving episode as the
+atomic unit of storage and retrieval (Ouyang et al., 2025; Mu
+et al., 2025). Despite their success, such designs rely heavily
+on global task similarity, implicitly assuming that similarity
+at the level of overall issue descriptions is sufficient to en-
+sure the transferability of historical solution trajectories in
+their entirety (Xiong et al., 2025; Chen et al., 2025b).
+However, this monolithic treatment is fundamentally mis-
+aligned with the compositional nature of software engineer-
+ing (Xia et al., 2024), creating a granularity mismatch where
+global similarity fails to capture stage-specific reasoning
+needs (Lin et al., 2025). As shown in Figure 1, global simi-
+larity is neither sufficient nor necessary for effective local
+reasoning. Issues such as “Fix Login Button” and “Fix Lo-
+gin Timeout” appear highly similar on the surface, as both
+concern the login functionality. However, they require en-
+tirely different reasoning paths: the former often involves
+1

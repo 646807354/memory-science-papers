@@ -1,0 +1,7 @@
+{
+  "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+  "count": null,
+  "source": "https://api.crossref.org/works?query.title=Retrieval-Augmented+Generation+for+Knowledge-Intensive+NLP+Tasks&rows=3",
+  "date": "2026-10-20",
+  "reason": "curl: (56) The requested URL returned error: 429\n"
+}

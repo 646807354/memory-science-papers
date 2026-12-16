@@ -1,0 +1,79 @@
+{
+  "category": "05_长期结构化记忆系统",
+  "arxiv": "2506.07398",
+  "short": "G_Memory",
+  "venue": "NeurIPS 2025",
+  "note": "多智能体的洞见、查询和交互三层图记忆",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2506.07398",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems"
+    ],
+    "citation_author": [
+      "Zhang, Guibin",
+      "Fu, Muxin",
+      "Wan, Guancheng",
+      "Yu, Miao",
+      "Wang, Kun",
+      "Yan, Shuicheng"
+    ],
+    "citation_date": [
+      "2025/06/09"
+    ],
+    "citation_online_date": [
+      "2025/06/16"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2506.07398"
+    ],
+    "citation_arxiv_id": [
+      "2506.07398"
+    ],
+    "citation_abstract": [
+      "Large language model (LLM)-powered multi-agent systems (MAS) have demonstrated cognitive and execution capabilities that far exceed those of single LLM agents, yet their capacity for self-evolution remains hampered by underdeveloped memory architectures. Upon close inspection, we are alarmed to discover that prevailing MAS memory mechanisms (1) are overly simplistic, completely disregarding the nuanced inter-agent collaboration trajectories, and (2) lack cross-trial and agent-specific customization, in stark contrast to the expressive memory developed for single agents. To bridge this gap, we introduce G-Memory, a hierarchical, agentic memory system for MAS inspired by organizational memory theory, which manages the lengthy MAS interaction via a three-tier graph hierarchy: insight, query, and interaction graphs. Upon receiving a new user query, G-Memory performs bi-directional memory traversal to retrieve both $\\textit{high-level, generalizable insights}$ that enable the system to leverage cross-trial knowledge, and $\\textit{fine-grained, condensed interaction trajectories}$ that compactly encode prior collaboration experiences. Upon task execution, the entire hierarchy evolves by assimilating new collaborative trajectories, nurturing the progressive evolution of agent teams. Extensive experiments across five benchmarks, three LLM backbones, and three popular MAS frameworks demonstrate that G-Memory improves success rates in embodied action and accuracy in knowledge QA by up to $20.89\\%$ and $10.12\\%$, respectively, without any modifications to the original frameworks. Our codes are available at https://github.com/bingreeky/GMemory."
+    ]
+  },
+  "title": "G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems",
+  "authors": [
+    "Zhang, Guibin",
+    "Fu, Muxin",
+    "Wan, Guancheng",
+    "Yu, Miao",
+    "Wang, Kun",
+    "Yan, Shuicheng"
+  ],
+  "date": "2025/06/09",
+  "updated": "2025/06/16",
+  "abstract": "Large language model (LLM)-powered multi-agent systems (MAS) have demonstrated cognitive and execution capabilities that far exceed those of single LLM agents, yet their capacity for self-evolution remains hampered by underdeveloped memory architectures. Upon close inspection, we are alarmed to discover that prevailing MAS memory mechanisms (1) are overly simplistic, completely disregarding the nuanced inter-agent collaboration trajectories, and (2) lack cross-trial and agent-specific customization, in stark contrast to the expressive memory developed for single agents. To bridge this gap, we introduce G-Memory, a hierarchical, agentic memory system for MAS inspired by organizational memory theory, which manages the lengthy MAS interaction via a three-tier graph hierarchy: insight, query, and interaction graphs. Upon receiving a new user query, G-Memory performs bi-directional memory traversal to retrieve both $\\textit{high-level, generalizable insights}$ that enable the system to leverage cross-trial knowledge, and $\\textit{fine-grained, condensed interaction trajectories}$ that compactly encode prior collaboration experiences. Upon task execution, the entire hierarchy evolves by assimilating new collaborative trajectories, nurturing the progressive evolution of agent teams. Extensive experiments across five benchmarks, three LLM backbones, and three popular MAS frameworks demonstrate that G-Memory improves success rates in embodied action and accuracy in knowledge QA by up to $20.89\\%$ and $10.12\\%$, respectively, without any modifications to the original frameworks. Our codes are available at https://github.com/bingreeky/GMemory.",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2506.07398",
+  "local_file": "05_长期结构化记忆系统/2025_G_Memory_2506.07398.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 13280730,
+  "sha256": "63de774e4e3ce854d28b6e61f0d0db14d5b2e6887c3cc8a5ecee66da25c5ea70",
+  "pdf_eof": true,
+  "venue_source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/136a45cd9b841bf785625709a19c6508-Abstract-Conference.html",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 24,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2506.07398v2"
+  ],
+  "id": "M041",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M041_G_Memory_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M041_G_Memory_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

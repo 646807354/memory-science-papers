@@ -1,0 +1,22 @@
+{
+  "date": "2026-10-25",
+  "index_updated": "2026-11-14",
+  "index_files": ["../../00_清单与导读/文献清单.md", "../../00_清单与导读/文献清单.html", "../../00_清单与导读/文献数据库.json"],
+  "source_count": 81,
+  "quality_checked": false,
+  "completed_pdf_count": 79,
+  "providers": {
+    "hjfy.top": {"count": 62, "directory": "../01_hjfy", "filename_suffix": "_hjfy_中文.pdf"},
+    "doc2x": {"count": 15, "directory": "../02_doc2x", "filename_suffix": "_translated.pdf"},
+    "trial_directory": {"count": 2, "directory": "../../翻译试用_2026-10-23"}
+  },
+  "pending": [
+    {"library_id": "M073", "title": "MemGen: Weaving Generative Latent Memory for Self-Evolving Agents", "provider": "doc2x", "reason": "已生成解析结果并提交翻译，尚未发现导出 PDF；doc2x随后提示网络连接异常"},
+    {"library_id": "M074", "title": "Memory-T1: Reinforcement Learning for Temporal Reasoning in Multi-session Agents", "provider": "doc2x", "reason": "已提交翻译配置，尚未发现导出 PDF；doc2x随后提示网络连接异常"}
+  ],
+  "routing_notes": [
+    "M072 RMM 使用 arXiv 2503.08026 走 hjfy.top",
+    "M040 Memory OS 与 M063 JAM 的 hjfy 页面未提供可下载译文，改由 doc2x 处理",
+    "不评价翻译质量、术语或版式"
+  ]
+}

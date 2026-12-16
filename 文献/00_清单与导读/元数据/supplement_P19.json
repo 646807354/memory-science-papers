@@ -1,0 +1,157 @@
+{
+  "arxiv": "",
+  "short": "PlugMem",
+  "category": "05_长期结构化记忆系统",
+  "title": "PlugMem: A Task-Agnostic Plugin Memory Module for LLM Agents",
+  "authors": [
+    "Ke Yang",
+    "Zixi Chen",
+    "Xuan He",
+    "Jize Jiang",
+    "Michel Galley",
+    "Chenglong Wang",
+    "Jianfeng Gao",
+    "Jiawei Han",
+    "Chengxiang Zhai"
+  ],
+  "date": "2026",
+  "updated": "",
+  "venue": "ICML 2026",
+  "venue_source": "https://proceedings.mlr.press/v306/yang26g.html",
+  "source": "https://proceedings.mlr.press/v306/yang26g.html",
+  "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yang26g/yang26g.pdf",
+  "local_file": "05_长期结构化记忆系统/2026_PlugMem_P19.pdf",
+  "priority": "P1",
+  "note": "插件式任务无关记忆，以结构化知识单元复用情景经验",
+  "abstract": "Long-term memory is essential for large language model (LLM) agents operating in complex environments, yet existing memory designs are either task-specific and non-transferable, or task-agnostic but less effective due to low task-relevance and context explosion from raw memory retrieval. We propose PlugMem, a task-agnostic plugin memory module that can be attached to arbitrary LLM agents without task-specific redesign. Motivated by the fact that decision-relevant information is concentrated as abstract knowledge rather than raw experience, we draw on cognitive science to structure episodic memories into a compact, extensible knowledge-centric memory graph that explicitly represents propositional and prescriptive knowledge. This representation enables efficient memory retrieval and reasoning over task-relevant knowledge, rather than verbose raw trajectories, and departs from other graph-based methods like GraphRAG by treating knowledge as the unit of memory access and organization instead of entities or text chunks. We evaluate PlugMem unchanged across three heterogeneous benchmarks (long-horizon conversational question answering, multi-hop knowledge retrieval, and web agent tasks). The results show that PlugMem consistently outperforms task-agnostic baselines and exceeds task-specific memory designs, while also achieving the highest information density under a unified information-theoretic analysis. Code and data are available at https://github.com/TIMAN-group/PlugMem.",
+  "metadata": {
+    "": [
+      "",
+      "IE=edge"
+    ],
+    "viewport": [
+      "width=device-width, initial-scale=1"
+    ],
+    "description": [
+      "PlugMem: A Task-Agnostic Plugin Memory Module for LLM AgentsKe Yang, Zixi Chen, Xuan He, Jize Jiang, Michel Galley, Chenglong Wang,&..."
+    ],
+    "citation_publisher": [
+      "PMLR"
+    ],
+    "citation_title": [
+      "PlugMem: A Task-Agnostic Plugin Memory Module for LLM Agents"
+    ],
+    "citation_language": [
+      "en"
+    ],
+    "citation_abstract_html_url": [
+      "https://proceedings.mlr.press/v306/yang26g.html"
+    ],
+    "citation_pdf_url": [
+      "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yang26g/yang26g.pdf"
+    ],
+    "citation_firstpage": [
+      "144329"
+    ],
+    "citation_lastpage": [
+      "144386"
+    ],
+    "citation_author": [
+      "Ke Yang",
+      "Zixi Chen",
+      "Xuan He",
+      "Jize Jiang",
+      "Michel Galley",
+      "Chenglong Wang",
+      "Jianfeng Gao",
+      "Jiawei Han",
+      "Chengxiang Zhai"
+    ],
+    "citation_publication_date": [
+      "2026/09/29"
+    ],
+    "citation_inbook_title": [
+      "International Conference on Machine Learning"
+    ],
+    "citation_conference_title": [
+      "International Conference on Machine Learning"
+    ],
+    "citation_issn": [
+      "2640-3498"
+    ],
+    "twitter:card": [
+      "summary"
+    ],
+    "twitter:title": [
+      "PlugMem: A Task-Agnostic Plugin Memory Module for LLM Agents"
+    ],
+    "twitter:site": [
+      "@MLResearchPress"
+    ],
+    "twitter:description": [
+      "Long-term memory is essential for large language model (LLM) agents operating in complex environments, yet existing memory designs are either task-specific a..."
+    ],
+    "twitter:image": [
+      "https://proceedings.mlr.press/v306/assets/images/logo-pmlr.png"
+    ],
+    "twitter:image:alt": [
+      "PMLR Logo"
+    ],
+    "og:title": [
+      "PlugMem: A Task-Agnostic Plugin Memory Module for LLM Agents"
+    ],
+    "og:description": [
+      "Long-term memory is essential for large language model (LLM) agents operating in complex environments, yet existing memory designs are either task-specific and non-transferable, or task-agnostic bu..."
+    ],
+    "og:type": [
+      "article"
+    ],
+    "article:published_time": [
+      "2026-09-29T00:00:00+00:00"
+    ],
+    "og:url": [
+      "https://proceedings.mlr.press/v306/yang26g.html"
+    ],
+    "og:image": [
+      "https://proceedings.mlr.press/v306/assets/images/logo-pmlr.png"
+    ],
+    "og:site_name": [
+      "PMLR"
+    ]
+  },
+  "attempts": [
+    {
+      "url": "https://proceedings.mlr.press/v306/yang26g.html",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yang26g/yang26g.pdf",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "original_report_key": "P19",
+  "source_type": "conference",
+  "date_kind": "正式会议年份；原页面更细日期保留于metadata_date，不据此推断首发日期",
+  "version_note": "会议官方页面链接的公开全文；作者信息取自该页面",
+  "citation_metrics": null,
+  "status": "已下载并通过PDF解析",
+  "bytes": 1244186,
+  "sha256": "1b62bf4d0f58c757ce4fba9981d3e96e17be2b8399a172176389715e13ed26eb",
+  "comments": [],
+  "metadata_date": "2026/09/29",
+  "pages": 58,
+  "pdf_parse": "通过",
+  "pdf_eof": true,
+  "pdf_version_detected": [],
+  "id": "M071",
+  "translations": [
+    {
+      "provider": "doc2x",
+      "path": "翻译/02_doc2x/2026_PlugMem_P19.pdf_ot_dbdhetilb0pc73aja8q0/2026_PlugMem_P19_translated.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/02_doc2x/2026_PlugMem_P19.pdf_ot_dbdhetilb0pc73aja8q0/2026_PlugMem_P19_translated.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

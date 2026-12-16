@@ -1,0 +1,209 @@
+Published in Transactions on Machine Learning Research (07/2026)
+A Survey of Agent Memory in the Second Half: Towards
+Self-Evolving and Long-Horizon Agents
+Wei-Chieh Huang1,†, Weizhi Zhang1,†,‡, Yueqing Liang2,†, Yuanchen Bei3,∗, Yankai Chen1,18,∗,
+Tao Feng3,∗, Xinyu Pan4,∗, Zhen Tan5,∗, Yu Wang14,∗, Tianxin Wei3,∗, Shanglin Wu6,∗, Ruiyao
+Xu7,∗, Liangwei Yang22,∗, Rui Yang3,∗, Wooseong Yang1,∗, Chin-Yuan Yeh1,∗, Hanrong Zhang1,∗,
+Haozhen Zhang8,∗, Siqi Zhu3,∗, Henry Peng Zou1, Wanjia Zhao21, Song Wang9, Wujiang Xu 10,
+Zixuan Ke22, Zheng Hui11, Dawei Li5, Yaozu Wu13, Langzhou He1, Chen Wang1, Xiongxiao Xu2,
+Baixiang Huang6, Juntao Tan22, Shelby Heinecke22, Huan Wang22, Caiming Xiong22, Ahmed A.
+Metwally23, Jun Yan23, Chen-Yu Lee23, Hanqing Zeng24, Yinglong Xia24, Xiaokai Wei25, Ali
+Payani26, Yu Wang27, Haitong Ma12, Wenya Wang8, Chenguang Wang15, Yu Zhang16, Xin Eric
+Wang17, Yongfeng Zhang10, Jiaxuan You3, Hanghang Tong3, Xiao Luo4, Xue Liu18,19, Yizhou
+Sun20, Wei Wang20, Julian McAuley14, James Zou21, Jiawei Han3, Philip S. Yu1,¶, Kai Shu6,¶
+†Co-first authors∗Core contributors (listed alphabetically)‡Project organizer¶Core supervisors
+1
+ UIC 2
+ IIT 3
+ UIUC 4
+ UW–Madison5
+ ASU 6
+ Emory 7
+ Northwestern 8
+ NTU 9
+ UCF 10
+ Rutgers
+11
+ Cambridge 12
+ Harvard 13
+ UTokyo 14
+ UCSD 15
+ UCSC 16
+ TAMU 17
+ UCSB 18
+ MBZUAI 19
+ McGill
+20
+ UCLA 21
+ Stanford 22
+ Salesforce 23
+ Google 24
+ Meta 25
+ Roblox 26
+ Cisco 27
+ Capital One
+Reviewed on OpenReview: https: // openreview. net/ forum? id= XycbogUAeJ
+AgentMemoryWorld/Awesome-Agent-Memory
+User-Centric Agent-Centric
+External InternalMixed
+Generative Agents
+March - July
+FOT
+ ChatDev
+S3
+MetaGPT
+Retroformer
+ChatHaruhi
+MemoChat
+RecMind
+InteRecAgent
+TradingGPT
+vLLMPA RoleLLM
+ MetaAgents
+GameGPT
+AgentCF
+ Character-LLM
+JARVIS-1
+ TIM
+ FinMem
+ChemDFM
+ WarAgent
+QuantAgent
+ MemoryLLM
+MemGPT
+ UBSLLM
+Beyond Retrieval
+ MAC
+MAUMB
+January - September
+WISE
+BOT
+ LD-Agent
+Memory3
+ MemoCRS
+October - December
+MemoRAG
+ AWM
+MemSim
+SELF-PARAM
+ATFS
+Memolet
+ LLMECM
+MemTree
+RET-LLM
+MemReasoner
+Titans
+Roadmap of Foundation Agent Memory
+R3Mem
+ A-Mem
+SeCom
+HippoRAG 2 
+ Echo
+Egolife
+ERCM
+ MapDia
+Mem0
+ MMILLM
+LMLM
+Collaborative Memory
+MemoryOS
+Cognee
+G-Memory
+ MIRIX
+MemAgent
+ RMM
+MemInsight
+MLP Memory
+Nemori
+Memory Decoder
+Memp
+Learn to Memorize
+Memento
+Zep
+SMRT
+Memory-R1
+ ReSum
+RLMLR
+ReasoningBank
+MemGen
+Mem-α
+August
+ACON
+ ACE
+PHM
+ LEGOMem
+CAM
+ SUPO
+ToolMem
+ PLTI
+MemW eaver
+ MMS
+M3-Agent
+ EpiCache
+PISAFoldGRPO
+Memory As Action
+MemoTime
+ D-SMART
+ MOM
+ RGMem
+Branch-and-Browse
+LightMem
+Memo
+DeepAgent
+LTMLCQ
+MGA
+AgentFold
+CRMW eaver
+ TheraMind
+DAM
+2023
+Reflexion
+SCM
+ LLM-Rsum
+MPC
+RAP GITM
+ ChatDB
+LONGMEM
+ Synapse
+MemoryBank
+August - December
+2024
+2025
+January- July
+September - October
+October - November
+LiCoMemory
+ EvoMem
+MemSearcher
+ ProjectGen
+IterResearch
+GSW
+TGM
+Smarter Together
+HAR
+ MAICC
+ GCAgent
+We b C o a c h
+ Mem-PAL
+O-Mem
+ AISAC
+CoALA
+ MirrorMind
+MEDU
+EMIAF
+ GAM
+BREW
+LOOM
+November - December
+MADRA
+ ViLoMem
+MG-Nav
+ SCWO
+Adapting Like Humans
+DSM
+ Nested Learning
+Figure 1:Roadmap of Foundation Agent Memory. A timeline illustrating the trend of foundation
+agent memory frameworks released between 2023 and 2025, categorized along two of the three taxonomy
+dimensions: memory substrates (internal, external, or mixed) and memory subjects (user- or agent-centric).
+1
+arXiv:2602.06052v4  [cs.CL]  4 Aug 2026

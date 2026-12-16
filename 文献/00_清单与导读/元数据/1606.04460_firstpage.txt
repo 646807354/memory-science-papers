@@ -1,0 +1,60 @@
+Model-Free Episodic Control
+Charles Blundell
+Google DeepMind
+cblundell@google.com
+Benigno Uria
+Google DeepMind
+buria@google.com
+Alexander Pritzel
+Google DeepMind
+apritzel@google.com
+Yazhe Li
+Google DeepMind
+yazhe@google.com
+Avraham Ruderman
+Google DeepMind
+aruderman@google.com
+Joel Z Leibo
+Google DeepMind
+jzl@google.com
+Jack Rae
+Google DeepMind
+jwrae@google.com
+Daan Wierstra
+Google DeepMind
+wierstra@google.com
+Demis Hassabis
+Google DeepMind
+demishassabis@google.com
+Abstract
+State of the art deep reinforcement learning algorithms take many millions of inter-
+actions to attain human-level performance. Humans, on the other hand, can very
+quickly exploit highly rewarding nuances of an environment upon ﬁrst discovery.
+In the brain, such rapid learning is thought to depend on the hippocampus and
+its capacity for episodic memory. Here we investigate whether a simple model
+of hippocampal episodic control can learn to solve difﬁcult sequential decision-
+making tasks. We demonstrate that it not only attains a highly rewarding strategy
+signiﬁcantly faster than state-of-the-art deep reinforcement learning algorithms, but
+also achieves a higher overall reward on some of the more challenging domains.
+1 Introduction
+Deep reinforcement learning has recently achieved notable successes in a variety of domains [ 23,
+32]. However, it is very data inefﬁcient. For example, in the domain of Atari games [ 2], deep
+Reinforcement Learning (RL) systems typically require tens of millions of interactions with the
+game emulator, amounting to hundreds of hours of game play, to achieve human-level performance.
+As pointed out by [ 13], humans learn to play these games much faster. This paper addresses the
+question of how to emulate such fast learning abilities in a machine—without any domain-speciﬁc
+prior knowledge.
+Current deep RL algorithms may happen upon, or be shown, highly rewarding sequences of actions.
+Unfortunately, due to their slow gradient-based updates of underlying policy or value functions,
+these algorithms require large numbers of steps to assimilate such information and translate it into
+policy improvement. Thus these algorithms lack the ability to rapidly latch onto successful strategies.
+Episodic control, introduced by [16], is a complementary approach that can rapidly re-enact observed,
+successful policies. Episodic control records highly rewarding experiences and follows a policy that
+replays sequences of actions that previously yielded high returns.
+In the brain, this form of very fast learning is critically supported by the hippocampus and related
+medial temporal lobe structures [ 1, 34]. For example, a rat’s performance on a task requiring
+navigation to a hidden platform is impaired by lesions to these structures [ 24, 36]. Hippocampal
+learning is thought to be instance-based [18, 35], in contrast to the cortical system which represents
+generalised statistical summaries of the input distribution [20, 27, 41]. The hippocampal system may
+be used to guide sequential decision-making by co-representing environment states with the returns
+arXiv:1606.04460v1  [stat.ML]  14 Jun 2016

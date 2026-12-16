@@ -1,0 +1,33 @@
+Preprint
+MEMAGENT: LEARNING TOMANAGE
+HETEROGENEOUSMEMORYPROVIDERS
+FORLLM AGENTS
+Yongxian Wei1 Yilin Zhao2 Runxi Cheng1 Xinrui Chen1
+Chun Yuan1 Yaoru Wang2 Jiahong Yan2 Dian Li2
+1Tsinghua University 2Tencent
+ABSTRACT
+Current agents remain largely stateless across tasks, limiting their ability to continu-
+ally improve from prior interactions and making memory essential for long-horizon
+agentic behavior. Existing memory methods seek to reuse past experience, but most
+rely on a single memory representation (e.g., trajectories, reflections, skills, struc-
+tured knowledge) whose effectiveness varies across task distributions. Rethinking
+this design space, we evaluate 13 memory methods and find that no single method
+generalizes across benchmarks, revealing the potential ofmanagingheterogeneous
+memory providers. We formulate agent memory as aroutingproblem in which a
+memory agent decides which memory provider to retrieve from, whether to inject
+short-term memory, and which providers should store the resulting experience.
+Based on this perspective, we proposeMemAgent, featuring a content-aware
+routing architecture and a training-data synthesis pipeline. The routing architec-
+ture combines content-aware probing before retrieval, short-term memory gating
+during execution, and selective multi-provider storage, while the training pipeline
+synthesizes phase-specific supervision for routing decisions. Across GAIA, Web-
+WalkerQA, and xBench-DS, MemAgent improves average accuracy by 10.0% and
+outperforms every individual memory method across all three benchmarks. These
+gains come with less than 0.3% routing overhead and a 12% reduction in average
+task steps. Our code is available here.
+1 INTRODUCTION
+Figure 1: The task agent interacts with tools to solve tasks, while experiences from past tasks are
+stored in heterogeneous memory providers. By routing retrieval to the appropriate provider, the
+memory agent helps the task agent solve the new task correctly in fewer steps.
+1
+arXiv:2609.32521v1  [cs.AI]  26 Sep 2026

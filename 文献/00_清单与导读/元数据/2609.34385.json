@@ -1,0 +1,78 @@
+{
+  "category": "09_2026近期前沿",
+  "arxiv": "2609.34385",
+  "short": "JAM",
+  "venue": "arXiv 2026（正式发表未核实）",
+  "note": "JAM：保留原始历史与导航摘要，在请求到达后通过训练的Researcher构造证据上下文",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2609.34385",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Just-In-Time Agent Memory with Runtime Agentic Research"
+    ],
+    "citation_author": [
+      "Yan, Bingyu",
+      "Li, Chaofan",
+      "Qian, Hongjin",
+      "Lu, Shuqi",
+      "Li, Chaozhuo",
+      "Liu, Zheng"
+    ],
+    "citation_date": [
+      "2026/09/28"
+    ],
+    "citation_online_date": [
+      "2026/09/28"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2609.34385"
+    ],
+    "citation_arxiv_id": [
+      "2609.34385"
+    ],
+    "citation_abstract": [
+      "Memory is critical for AI agents. Many existing agent-memory systems follow an Ahead-of-Time (AOT) design, constructing memory before a specific request arrives. While this reduces online serving cost, such request-agnostic memory construction can discard fine-grained information that later becomes important. To address this limitation, we propose Just-In-Time Agent Memory (JAM), a trainable framework for query-conditioned context construction at runtime. A Memorizer preserves complete raw histories in a hierarchical page-store with compact navigational summaries, while a Researcher iteratively retrieves, inspects, and integrates evidence for each request. To train these memory-use behaviors, we introduce Memory-Gym, an evidence-grounded data synthesis pipeline covering nine task types across six domains, and optimize the Researcher through verified-trajectory supervised fine-tuning followed by Hint-guided Group Relative Policy Optimization. We demonstrate the effectiveness of JAM across a variety of benchmarks on agent memory and long-context processing, where it achieves stronger task performance than AOT-style memory systems while remaining substantially more efficient than prior trained agentic memory approaches. To support reproducibility and future research, we release our anonymized source code at https://github.com/VectorSpaceLab/general-agentic-memory."
+    ]
+  },
+  "title": "Just-In-Time Agent Memory with Runtime Agentic Research",
+  "authors": [
+    "Yan, Bingyu",
+    "Li, Chaofan",
+    "Qian, Hongjin",
+    "Lu, Shuqi",
+    "Li, Chaozhuo",
+    "Liu, Zheng"
+  ],
+  "date": "2026/09/28",
+  "updated": "2026/09/28",
+  "abstract": "Memory is critical for AI agents. Many existing agent-memory systems follow an Ahead-of-Time (AOT) design, constructing memory before a specific request arrives. While this reduces online serving cost, such request-agnostic memory construction can discard fine-grained information that later becomes important. To address this limitation, we propose Just-In-Time Agent Memory (JAM), a trainable framework for query-conditioned context construction at runtime. A Memorizer preserves complete raw histories in a hierarchical page-store with compact navigational summaries, while a Researcher iteratively retrieves, inspects, and integrates evidence for each request. To train these memory-use behaviors, we introduce Memory-Gym, an evidence-grounded data synthesis pipeline covering nine task types across six domains, and optimize the Researcher through verified-trajectory supervised fine-tuning followed by Hint-guided Group Relative Policy Optimization. We demonstrate the effectiveness of JAM across a variety of benchmarks on agent memory and long-context processing, where it achieves stronger task performance than AOT-style memory systems while remaining substantially more efficient than prior trained agentic memory approaches. To support reproducibility and future research, we release our anonymized source code at https://github.com/VectorSpaceLab/general-agentic-memory.",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2609.34385",
+  "local_file": "09_2026近期前沿/2026_JAM_2609.34385.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 3644237,
+  "sha256": "507a4006a0ea41cc2a1a9202b9d24d43c1ec57c45c3d59d0bef253cdef4d2441",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2609.34385",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 24,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2609.34385v1"
+  ],
+  "id": "M063",
+  "translations": [
+    {
+      "provider": "doc2x",
+      "path": "翻译/02_doc2x/2026_JAM_2609.34385.pdf_ot_dbdhovqlb0pc73ajac7g/2026_JAM_2609.34385_translated.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/02_doc2x/2026_JAM_2609.34385.pdf_ot_dbdhovqlb0pc73ajac7g/2026_JAM_2609.34385_translated.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

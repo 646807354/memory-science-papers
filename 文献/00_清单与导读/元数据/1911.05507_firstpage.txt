@@ -1,0 +1,47 @@
+COMPRESSIVE TRANSFORMERS FOR LONG -R ANGE
+SEQUENCE MODELLING
+Jack W. Rae∗∗ † ‡ Anna Potapenko*† Siddhant M. Jayakumar† Chloe Hillier†
+Timothy P . Lillicrap†‡
+ABSTRACT
+We present the Compressive Transformer, an attentive sequence model which
+compresses past memories for long-range sequence learning. We ﬁnd the Com-
+pressive Transformer obtains state-of-the-art language modelling results in the
+WikiText-103 and Enwik8 benchmarks, achieving 17.1 ppl and 0.97 bpc respec-
+tively. We also ﬁnd it can model high-frequency speech effectively and can be
+used as a memory mechanism for RL, demonstrated on an object matching task.
+To promote the domain of long-range sequence learning, we propose a new open-
+vocabulary language modelling benchmark derived from books, PG-19.
+1 I NTRODUCTION
+Humans have a remarkable ability to remember information over long time horizons. When reading
+a book, we build up a compressed representation of the past narrative, such as the characters and
+events that have built up the story so far. We can do this even if they are separated by thousands
+of words from the current text, or long stretches of time between readings. During daily life, we
+make use of memories at varying time-scales: from locating the car keys, placed in the morning,
+to recalling the name of an old friend from decades ago. These feats of memorisation are not
+achieved by storing every sensory glimpse throughout one’s lifetime, but via lossy compression. We
+aggressively select, ﬁlter, or integrate input stimuli based on factors of surprise, perceived danger,
+or repetition — amongst other signals (Richards and Frankland, 2017).
+Memory systems in artiﬁcial neural networks began with very compact representations of the past.
+Recurrent neural networks (RNNs, Rumelhart et al. (1986)) learn to represent the history of obser-
+vations in a compressed state vector. The state is compressed because it uses far less space than the
+history of observations — the model only preserving information that is pertinent to the optimization
+of the loss. The LSTM (Hochreiter and Schmidhuber, 1997) is perhaps the most ubiquitous RNN
+variant; it uses learned gates on its state vector to determine what information is stored or forgotten
+from memory.
+However since the LSTM, there has been great beneﬁt discovered in not bottlenecking all histori-
+cal information in the state, but instead in keeping past activations around in an external memory
+and attending to them. The Transformer (Vaswani et al., 2017) is a sequence model which stores
+the hidden activation of every time-step, and integrates this information using an attention operator
+(Bahdanau et al., 2014). The Transformer will thus represent the past with a tensor (depth × mem-
+ory size × dimension) of past observations that is, in practice, an order of magnitude larger than an
+LSTM’s hidden state. With this granular memory, the Transformer has brought about a step-change
+in state-of-the-art performance, within machine translation (Vaswani et al., 2017), language mod-
+elling (Dai et al., 2019; Shoeybi et al., 2019), video captioning (Zhou et al., 2018), and a multitude
+of language understanding benchmarks (Devlin et al., 2018; Yang et al., 2019) amongst others.
+One drawback in storing everything is the computational cost of attending to every time-step and
+the storage cost of preserving this large memory. Several works have focused on reducing the
+computational cost of attention with sparse access mechanisms (Rae et al., 2016; Child et al., 2019;
+∗Authors contributed equally,† DeepMind, London, UK.‡ CoMPLEX, Computer Science, University Col-
+lege London, UK. Please direct correspondence to{jwrae, apotapenko}@google.com.
+1
+arXiv:1911.05507v1  [cs.LG]  13 Nov 2019

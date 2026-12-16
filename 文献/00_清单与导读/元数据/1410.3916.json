@@ -1,0 +1,89 @@
+{
+  "category": "01_历史基础与神经记忆",
+  "arxiv": "1410.3916",
+  "short": "Memory_Networks",
+  "venue": "ICLR 2015",
+  "note": "可寻址外部记忆与推理结合的奠基工作",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/1410.3916",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Memory Networks"
+    ],
+    "citation_author": [
+      "Weston, Jason",
+      "Chopra, Sumit",
+      "Bordes, Antoine"
+    ],
+    "citation_date": [
+      "2014/10/15"
+    ],
+    "citation_online_date": [
+      "2015/11/29"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/1410.3916"
+    ],
+    "citation_arxiv_id": [
+      "1410.3916"
+    ],
+    "citation_abstract": [
+      "We describe a new class of learning models called memory networks. Memory networks reason with inference components combined with a long-term memory component; they learn how to use these jointly. The long-term memory can be read and written to, with the goal of using it for prediction. We investigate these models in the context of question answering (QA) where the long-term memory effectively acts as a (dynamic) knowledge base, and the output is a textual response. We evaluate them on a large-scale QA task, and a smaller, but more complex, toy task generated from a simulated world. In the latter, we show the reasoning power of such models by chaining multiple supporting sentences to answer questions that require understanding the intension of verbs."
+    ]
+  },
+  "title": "Memory Networks",
+  "authors": [
+    "Weston, Jason",
+    "Chopra, Sumit",
+    "Bordes, Antoine"
+  ],
+  "date": "2014/10/15",
+  "updated": "2015/11/29",
+  "abstract": "We describe a new class of learning models called memory networks. Memory networks reason with inference components combined with a long-term memory component; they learn how to use these jointly. The long-term memory can be read and written to, with the goal of using it for prediction. We investigate these models in the context of question answering (QA) where the long-term memory effectively acts as a (dynamic) knowledge base, and the output is a textual response. We evaluate them on a large-scale QA task, and a smaller, but more complex, toy task generated from a simulated world. In the latter, we show the reasoning power of such models by chaining multiple supporting sentences to answer questions that require understanding the intension of verbs.",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/1410.3916",
+  "local_file": "01_历史基础与神经记忆/2014_Memory_Networks_1410.3916.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 215900,
+  "sha256": "978ecaac3081beb72db3a4c40ca6264eb542008d2ab6dfb7766e1456e2312e99",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/1410.3916",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": {
+    "title": "Memory Networks",
+    "count": null,
+    "source": "https://api.crossref.org/works?query.title=Memory+Networks&rows=3",
+    "date": "2026-10-20",
+    "scope": "Crossref单一DOI记录；不合并预印本和其他版本，不能直接跨数据库比较",
+    "reason": "Crossref返回同名但作者不同的作品，已排除"
+  },
+  "pages": 15,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "1410.3916v11"
+  ],
+  "id": "M004",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M004_Memory_Networks_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M004_Memory_Networks_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

@@ -1,0 +1,108 @@
+AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications
+Yujie Zhao1 Boqin Yuan1 Junbo Huang 1 Haocheng Yuan1 Zhongming Yu1 Haozhou Xu 1 Lanxiang Hu 1
+Abhilash Shankarampeta 1 Zimeng Huang 1 Wentao Ni1 Yuandong Tian2 Jishen Zhao 1
+Abstract
+Large Language Models (LLMs) are increasingly
+used as autonomous agents in complex, long-
+horizon applications, where effective memory is
+critical for sustained performance. Yet existing
+memory benchmarks are largely dialogue-centric,
+while real agent memory consists of continu-
+ous agent-environment interaction trajectories
+composed of states, actions, observations, and
+tool outputs. To address this, we introduce
+AMA-Bench(AgentMemory withAny length), a
+benchmark for evaluating long-horizon memory in
+realistic agentic settings. It combines (i) real-world
+agent trajectories from representative applications
+with expert-curated QA, and (ii) synthetic trajecto-
+ries that scale to arbitrary horizons with rule-based
+QA. Our study shows that existing memory
+systems underperform because they fail to capture
+causal and objective information and rely heavily
+on lossy similarity-based retrieval. We further
+proposeAMA-Agent, a memory system based on
+causality-graph construction and tool-augmented
+retrieval. AMA-Agent achieves 57.2% accuracy
+on AMA-Bench, outperforming the strongest
+baseline by 11.2%. Resources are available at:
+https://ama-bench.github.io/.
+1. Introduction
+Large Language Models (LLMs) have rapidly evolved from
+solving closed-form reasoning tasks (Fig. 1 (a)) and serving
+as chatbots (Fig. 1 (b)), to serving as autonomous agents (Fig.
+1(c)). Autonomous agents require long-horizon reasoning
+and experience reuse to complete tasks like open-space
+navigation, code editing, and web search. To empower LLMs
+with these capabilities, agent memory has become an im-
+1UCSD 2Recursive. Correspondence to: Jishen Zhao
+<jzhao@ucsd.edu>. This work was conducted independently
+and is unrelated to Recursive’s products, services, or commercial
+activities.
+Proceedings of the 43 rd International Conference on Machine
+Learning, Seoul, South Korea. PMLR 306, 2026. Copyright 2026
+by the author(s).
+(a) Reasoning
+Solve: SEND + MORE = MONEY
+(distinct letter represent unique digits)
+<Thinking\>…
+Let me think step by step..., wait, ...,
+ so..., then... </Thinking>
+Final Answer: $9567 + 1085 = 10652$
+Hello, can you help me plan my day.
+Sure. What are the three main things 
+you want to get done today.
+User: I need to finish a short report, 
+reply to emails, and exercise.
+Got it. Do you have any commitments, 
+like meetings or appointments.
+(c) Agentic Applications
+Please buy a 1L stainless steel water bottle under 25 dollars.
+Turn 1
+Observation
+Action(b) Chatbot
+    
+{"url":".../",
+"dom_html":"<html>...<input 
+id='searchBox'...>...",
+"elements": 
+[{"id": "searchBox", "css": 
+"#s"},...]}
+Turn 2
+Observation
+Action
+    
+ Act: 
+{"op":"click","css":"#filte
+r_price"}
+Turn k
+...
+{"op":"type","css":"#searc
+hBox","text":"1L ...”,...}
+{"url":".../",
+"network": {"requests": 12, 
+"errors": 0}
+"dom_html":"<html>...<input 
+id='searchBox'...>...",...
+Figure 1.Comparison of memory across reasoning, chatbots, and
+agent applications. Agent trajectories exhibit unique properties,
+including being causally grounded, diverse symbolic artifacts, and
+dense objective information.
+Figure 2.Model performance across agent task families in AMA-
+Bench.
+portant component of agent design to manage LLM context
+(Wang et al., 2025b; Agashe et al., 2024). Strong memory
+modules are expected to satisfy two core capabilities: (1)
+effective memory processing, where complete agentic trajec-
+tories are transformed into structured factual representations,
+such as summaries, fact tables, or embeddings (Edge et al.,
+2025; Packer et al., 2023; Liu et al., 2026); and (2) effective
+memory retrieval, reliably selecting and leveraging the
+most relevant memory to guide decision-making. Existing
+benchmarks typically evaluate these capabilities in dialogue-
+centric or synthetic retrieval tasks (Hsieh et al., 2024;
+Maharana et al., 2024), focusing on specific subcomponents,
+such as single- or multi-hop questions for memory retrieval
+or state updating and memory condensation questions for
+memory processing. There is a lack of benchmarks and eval-
+1

@@ -1,0 +1,50 @@
+MEMAGENTMEMAGENT : RESHAPINGLONG-CONTEXTLLM
+WITHMULTI-CONVRL-BASEDMEMORYAGENT
+Hongli Yu1,2,3 Tinghong Chen1 Jiangtao Feng1 Jiangjie Chen2,3 Weinan Dai1,2,3
+Qiying Yu1,2,3 Ya-Qin Zhang1,3 Wei-Ying Ma1,3 Jingjing Liu1,3 Mingxuan Wang2,3∗
+Hao Zhou1,3∗
+1 Institute for AI Industry Research (AIR), Tsinghua University
+2 ByteDance Seed
+3 SIA-Lab of Tsinghua AIR and ByteDance Seed
+ABSTRACT
+Despite improvements by length extrapolation, efficient attention and memory
+modules, handling infinitely long documents without performance degradation dur-
+ing extrapolation remains the ultimate challenge in long-text processing. To solve
+this problem, we introduce a novel agent workflow, MEMAGENT, which processes
+text in segments and updates memory through an overwrite strategy, addressing the
+challenge of long-context task through enhanced memory management. We further
+extend the DAPO algorithm to directly optimize memory ability in an end-to-end
+fashion, facilitating training via independent-context multi-conversation genera-
+tion. Experimental results demonstrate that MEMAGENThas superb long-context
+capabilities, being able to extrapolate from an 8K context to a 3.5M QA task with
+a performance loss of less than 10% and achieving over 95% on the 512K NIAH
+test.
+7K 112K 224K 448K 896K 1.75M 3.5M
+Context Length in T okens
+0
+20
+40
+60
+80Score
+RL-Memagent-14B
+RL-Memagent-7B
+QwenLong-L1-32B
+Qwen2.5-Instruct-14B-1M
+Qwen2.5-Instruct-7B-1M
+DS-Distill-Qwen-32B
+DS-Distill-Qwen-14B
+DS-Distill-Qwen-7B
+Truncation
+Figure 1: Accuracy scores of RULER-HQA (Hsieh et al., 2024; Yang et al., 2018) . Even models that
+employ long-context continual pretraining and extrapolation techniques fail to maintain consistent
+performance. In contrast, MEMAGENTwith RL only demonstrates marginal performance dropping.
+1 INTRODUCTION
+While having demonstrated impressive capabilities (OpenAI, 2024; DeepMind, 2024; XAI, 2024;
+Anthropic, 2024; OpenAI, 2023), industry-level Large Language Model (LLM) systems (Anthropic,
+2025; Li et al., 2025a; Liu et al., 2024; Yen et al., 2024) still face a critical challenge: how to handle
+long contexts effectively - processing an entire book, executing a complex chain of reasoning over
+many steps, or managing the long-term memory of an agent system - all these complex tasks can
+generate overflowing text that quickly explodes the typical-size context window of current LLMs.
+∗*Corresponding author.
+1
+arXiv:2507.02259v2  [cs.CL]  29 Jul 2026

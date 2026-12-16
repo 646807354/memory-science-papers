@@ -1,0 +1,89 @@
+RefCon: Iterative Refinement and Contrastive Memory Extraction for
+Context-Evolving Agent
+Ubaidillah Ariq Prathama1, Bo Liu1, Yeo Boon Hong1,
+Yu-Xuan Huang1,Yangkai Ding 1,Tao Yu1
+1Huawei Technologies, Co., Ltd.
+Abstract
+Long-horizon agent interactions generate use-
+ful but noisy experience, and retraining mod-
+els to absorb it is expensive. Context-evolving
+agents therefore need memory extraction meth-
+ods that improve with more test-time com-
+pute without relying on gold labels. We pro-
+pose RefCon, which combines sequential self-
+refinement with parallel self-contrast to extract
+higher-quality memories without gold labels.
+Evaluated on AppWorld and BFCL-V3 across
+multiple context-evolving agent frameworks,
+RefCon delivers strong and consistent gains,
+including relative improvements of 21.6% on
+ACE and 16.6% on ReMe over no-scaling base-
+lines, while a diversity-focused variant (Di-
+vCon) achieves a 35.5% gain on Reasoning-
+Bank. RefCon consistently outperforms exist-
+ing baselines without ground-truth labels, and
+generalizes across model scales and to soft-
+ware engineering tasks, where it surpasses even
+ground-truth baselines. We further analyze the
+accuracy-token trade-off and scaling behavior,
+showing RefCon maintains favorable efficiency
+and continues to improve as more trajectories
+are used, unlike diversity-only scaling which
+saturates earlier.
+1 Introduction
+A few years ago, large language models (LLMs)
+began to be deployed as agents capable of solving
+complex tasks through iterative reasoning and tool
+use. Applications such as web browsing (Wei et al.,
+2025), interactive tool calling (Patil et al., 2025),
+and deep research (Phan et al., 2025) require agents
+to generate long trajectories of actions and obser-
+vations. However, these trajectories are typically
+discarded after task completion, despite often con-
+taining reusable insights that could benefit future
+tasks (Shinn et al., 2023; Zhao et al., 2024). While
+one possible solution is to incorporate such knowl-
+edge through model retraining, updating large lan-
+guage models remains computationally expensive
+due to their growing scale (Hoffmann et al., 2022).
+This motivates lightweight mechanisms that allow
+agents to accumulate and reuse experience directly
+from past interactions without costly retraining.
+More recently, self-evolving agent approaches
+integrate knowledge updates directly into the in-
+ference loop. In this paradigm, agents continu-
+ously write, refine, and retrieve memories to com-
+pose an up-to-date context for each new query, en-
+abling continual learning without expensive model
+retraining (Park et al., 2023; Wang et al., 2024).
+These context-evolving agents typically involve
+three components: memory extraction, memory
+retrieval, and memory management (Zhang et al.,
+2025b; Cao et al., 2025; Yan et al., 2025; Zhang
+et al., 2025a). Memory extraction distills raw trajec-
+tories into reusable heuristics; memory retrieval se-
+lects relevant experiences for the current task; and
+memory management maintains a compact mem-
+ory store by filtering redundancy and irrelevant
+content. Recent work further explores memory-
+aware test-time scaling (MaTTS) to improve mem-
+ory extraction by generating multiple trajectories
+and selecting higher-quality experiences (Ouyang
+et al., 2025). This direction builds on broader find-
+ings that test-time scaling can improve agent per-
+formance (Snell et al., 2025; Zhu et al., 2025).
+Despite recent progress, several challenges re-
+main. Some methods rely on gold labels or ground-
+truth signals to extract memories (Cao et al., 2025;
+Zhang et al., 2025b; Cai et al., 2025b), which are
+often unavailable in real-world settings, while re-
+placing them with LLM-as-a-Judge (Zheng et al.,
+2023) can be unreliable for long-horizon interac-
+tions where trajectories appear plausible yet fail
+to achieve the intended goal (Ouyang et al., 2025;
+Yang et al., 2025; Liu et al., 2025). Reasoning-
+Bank (Ouyang et al., 2025) addresses this by intro-
+ducing self-contrast reasoning over multiple tra-
+jectories for parallel scaling (Figure 1 (a)) and
+self-refinement for sequential scaling (Figure 1
+arXiv:2609.39143v1  [cs.AI]  30 Sep 2026

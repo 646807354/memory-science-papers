@@ -1,0 +1,159 @@
+{
+  "arxiv": "2512.20092",
+  "short": "Memory_T1",
+  "category": "06_学习式记忆管理",
+  "title": "Memory-T1: Reinforcement Learning for Temporal Reasoning in Multi-session Agents",
+  "authors": [
+    "Du, Yiming",
+    "Wang, Baojun",
+    "Xiang, Yifan",
+    "Wang, Zhaowei",
+    "Huang, Wenyu",
+    "Xue, Boyang",
+    "Liang, Bin",
+    "Zeng, Xingshan",
+    "Mi, Fei",
+    "Bai, Haoli",
+    "Shang, Lifeng",
+    "Pan, Jeff Z.",
+    "Jiang, Yuxin",
+    "Wong, Kam-Fai"
+  ],
+  "date": "2025/12/23",
+  "updated": "2025/12/23",
+  "venue": "ICLR 2026",
+  "venue_source": "https://openreview.net/pdf/8f1fcbc51a9ac770c468c14fd43209b5504edbbb.pdf",
+  "source": "https://arxiv.org/abs/2512.20092",
+  "pdf_url": "https://arxiv.org/pdf/2512.20092",
+  "local_file": "06_学习式记忆管理/2025_Memory_T1_2512.20092.pdf",
+  "priority": "P1",
+  "note": "强化学习优化多会话时态推理的记忆证据选择",
+  "abstract": "Temporal reasoning over long, multi-session dialogues is a critical capability for conversational agents. However, existing works and our pilot study have shown that as dialogue histories grow in length and accumulate noise, current long-context models struggle to accurately identify temporally pertinent information, significantly impairing reasoning performance. To address this, we introduce Memory-T1, a framework that learns a time-aware memory selection policy using reinforcement learning (RL). It employs a coarse-to-fine strategy, first pruning the dialogue history into a candidate set using temporal and relevance filters, followed by an RL agent that selects the precise evidence sessions. The RL training is guided by a multi-level reward function optimizing (i) answer accuracy, (ii) evidence grounding, and (iii) temporal consistency. In particular, the temporal consistency reward provides a dense signal by evaluating alignment with the query time scope at both the session-level (chronological proximity) and the utterance-level (chronological fidelity), enabling the agent to resolve subtle chronological ambiguities. On the Time-Dialog benchmark, Memory-T1 boosts a 7B model to an overall score of 67.0\\%, establishing a new state-of-the-art performance for open-source models and outperforming a 14B baseline by 10.2\\%. Ablation studies show temporal consistency and evidence grounding rewards jointly contribute to a 15.0\\% performance gain. Moreover, Memory-T1 maintains robustness up to 128k tokens, where baseline models collapse, proving effectiveness against noise in extensive dialogue histories. The code and datasets are publicly available at https://github.com/Elvin-Yiming-Du/Memory-T1/",
+  "metadata": {
+    "viewport": [
+      "width=device-width, initial-scale=1"
+    ],
+    "msapplication-TileColor": [
+      "#da532c"
+    ],
+    "theme-color": [
+      "#ffffff"
+    ],
+    "description": [
+      "Abstract page for arXiv paper 2512.20092: Memory-T1: Reinforcement Learning for Temporal Reasoning in Multi-session Agents"
+    ],
+    "og:type": [
+      "website"
+    ],
+    "og:site_name": [
+      "arXiv.org"
+    ],
+    "og:title": [
+      "Memory-T1: Reinforcement Learning for Temporal Reasoning in Multi-session Agents"
+    ],
+    "og:url": [
+      "https://arxiv.org/abs/2512.20092v1"
+    ],
+    "og:image": [
+      "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    ],
+    "og:image:secure_url": [
+      "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    ],
+    "og:image:width": [
+      "1200"
+    ],
+    "og:image:height": [
+      "700"
+    ],
+    "og:image:alt": [
+      "arXiv logo"
+    ],
+    "og:description": [
+      "Temporal reasoning over long, multi-session dialogues is a critical capability for conversational agents. However, existing works and our pilot study have shown that as dialogue histories grow in length and accumulate noise, current long-context models struggle to accurately identify temporally pertinent information, significantly impairing reasoning performance. To address this, we introduce Memory-T1, a framework that learns a time-aware memory selection policy using reinforcement learning (RL). It employs a coarse-to-fine strategy, first pruning the dialogue history into a candidate set using temporal and relevance filters, followed by an RL agent that selects the precise evidence sessions. The RL training is guided by a multi-level reward function optimizing (i) answer accuracy, (ii) evidence grounding, and (iii) temporal consistency. In particular, the temporal consistency reward provides a dense signal by evaluating alignment with the query time scope at both the session-level (chronological proximity) and the utterance-level (chronological fidelity), enabling the agent to resolve subtle chronological ambiguities. On the Time-Dialog benchmark, Memory-T1 boosts a 7B model to an overall score of 67.0\\%, establishing a new state-of-the-art performance for open-source models and outperforming a 14B baseline by 10.2\\%. Ablation studies show temporal consistency and evidence grounding rewards jointly contribute to a 15.0\\% performance gain. Moreover, Memory-T1 maintains robustness up to 128k tokens, where baseline models collapse, proving effectiveness against noise in extensive dialogue histories. The code and datasets are publicly available at https://github.com/Elvin-Yiming-Du/Memory-T1/"
+    ],
+    "twitter:site": [
+      "@arxiv"
+    ],
+    "twitter:card": [
+      "summary"
+    ],
+    "twitter:title": [
+      "Memory-T1: Reinforcement Learning for Temporal Reasoning in..."
+    ],
+    "twitter:description": [
+      "Temporal reasoning over long, multi-session dialogues is a critical capability for conversational agents. However, existing works and our pilot study have shown that as dialogue histories grow in..."
+    ],
+    "twitter:image": [
+      "https://static.arxiv.org/icons/twitter/arxiv-logo-twitter-square.png"
+    ],
+    "twitter:image:alt": [
+      "arXiv logo"
+    ],
+    "citation_title": [
+      "Memory-T1: Reinforcement Learning for Temporal Reasoning in Multi-session Agents"
+    ],
+    "citation_author": [
+      "Du, Yiming",
+      "Wang, Baojun",
+      "Xiang, Yifan",
+      "Wang, Zhaowei",
+      "Huang, Wenyu",
+      "Xue, Boyang",
+      "Liang, Bin",
+      "Zeng, Xingshan",
+      "Mi, Fei",
+      "Bai, Haoli",
+      "Shang, Lifeng",
+      "Pan, Jeff Z.",
+      "Jiang, Yuxin",
+      "Wong, Kam-Fai"
+    ],
+    "citation_date": [
+      "2025/12/23"
+    ],
+    "citation_online_date": [
+      "2025/12/23"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2512.20092"
+    ],
+    "citation_arxiv_id": [
+      "2512.20092"
+    ],
+    "citation_abstract": [
+      "Temporal reasoning over long, multi-session dialogues is a critical capability for conversational agents. However, existing works and our pilot study have shown that as dialogue histories grow in length and accumulate noise, current long-context models struggle to accurately identify temporally pertinent information, significantly impairing reasoning performance. To address this, we introduce Memory-T1, a framework that learns a time-aware memory selection policy using reinforcement learning (RL). It employs a coarse-to-fine strategy, first pruning the dialogue history into a candidate set using temporal and relevance filters, followed by an RL agent that selects the precise evidence sessions. The RL training is guided by a multi-level reward function optimizing (i) answer accuracy, (ii) evidence grounding, and (iii) temporal consistency. In particular, the temporal consistency reward provides a dense signal by evaluating alignment with the query time scope at both the session-level (chronological proximity) and the utterance-level (chronological fidelity), enabling the agent to resolve subtle chronological ambiguities. On the Time-Dialog benchmark, Memory-T1 boosts a 7B model to an overall score of 67.0\\%, establishing a new state-of-the-art performance for open-source models and outperforming a 14B baseline by 10.2\\%. Ablation studies show temporal consistency and evidence grounding rewards jointly contribute to a 15.0\\% performance gain. Moreover, Memory-T1 maintains robustness up to 128k tokens, where baseline models collapse, proving effectiveness against noise in extensive dialogue histories. The code and datasets are publicly available at https://github.com/Elvin-Yiming-Du/Memory-T1/"
+    ]
+  },
+  "attempts": [
+    {
+      "url": "https://arxiv.org/abs/2512.20092",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "url": "https://arxiv.org/pdf/2512.20092",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "original_report_key": "P12",
+  "source_type": "arxiv",
+  "date_kind": "首次公开日期",
+  "version_note": "arXiv作者公开版本；ICLR 2026发表另有OpenReview正式PDF及作者出版记录确认",
+  "citation_metrics": null,
+  "status": "已下载并通过PDF解析",
+  "bytes": 1301650,
+  "sha256": "331f0ea098ef02e5c74ef1d887dcf4cef682deafec6319482fd67d1ea1e1218f",
+  "comments": [],
+  "metadata_date": "2025/12/23",
+  "pages": 31,
+  "pdf_parse": "通过",
+  "pdf_eof": true,
+  "pdf_version_detected": [
+    "2512.20092v1"
+  ],
+  "id": "M074",
+  "translations": [],
+  "translation_status": "待导出译文PDF"
+}

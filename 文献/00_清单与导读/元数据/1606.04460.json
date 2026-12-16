@@ -1,0 +1,84 @@
+{
+  "category": "01_历史基础与神经记忆",
+  "arxiv": "1606.04460",
+  "short": "Model_Free_Episodic_Control",
+  "venue": "arXiv 2016（正式发表未核实）",
+  "note": "强化学习中的情景记忆控制",
+  "priority": "P2",
+  "source": "https://arxiv.org/abs/1606.04460",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Model-Free Episodic Control"
+    ],
+    "citation_author": [
+      "Blundell, Charles",
+      "Uria, Benigno",
+      "Pritzel, Alexander",
+      "Li, Yazhe",
+      "Ruderman, Avraham",
+      "Leibo, Joel Z",
+      "Rae, Jack",
+      "Wierstra, Daan",
+      "Hassabis, Demis"
+    ],
+    "citation_date": [
+      "2016/06/14"
+    ],
+    "citation_online_date": [
+      "2016/06/14"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/1606.04460"
+    ],
+    "citation_arxiv_id": [
+      "1606.04460"
+    ],
+    "citation_abstract": [
+      "State of the art deep reinforcement learning algorithms take many millions of interactions to attain human-level performance. Humans, on the other hand, can very quickly exploit highly rewarding nuances of an environment upon first discovery. In the brain, such rapid learning is thought to depend on the hippocampus and its capacity for episodic memory. Here we investigate whether a simple model of hippocampal episodic control can learn to solve difficult sequential decision-making tasks. We demonstrate that it not only attains a highly rewarding strategy significantly faster than state-of-the-art deep reinforcement learning algorithms, but also achieves a higher overall reward on some of the more challenging domains."
+    ]
+  },
+  "title": "Model-Free Episodic Control",
+  "authors": [
+    "Blundell, Charles",
+    "Uria, Benigno",
+    "Pritzel, Alexander",
+    "Li, Yazhe",
+    "Ruderman, Avraham",
+    "Leibo, Joel Z",
+    "Rae, Jack",
+    "Wierstra, Daan",
+    "Hassabis, Demis"
+  ],
+  "date": "2016/06/14",
+  "updated": "2016/06/14",
+  "abstract": "State of the art deep reinforcement learning algorithms take many millions of interactions to attain human-level performance. Humans, on the other hand, can very quickly exploit highly rewarding nuances of an environment upon first discovery. In the brain, such rapid learning is thought to depend on the hippocampus and its capacity for episodic memory. Here we investigate whether a simple model of hippocampal episodic control can learn to solve difficult sequential decision-making tasks. We demonstrate that it not only attains a highly rewarding strategy significantly faster than state-of-the-art deep reinforcement learning algorithms, but also achieves a higher overall reward on some of the more challenging domains.",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/1606.04460",
+  "local_file": "01_历史基础与神经记忆/2016_Model_Free_Episodic_Control_1606.04460.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 915060,
+  "sha256": "884477a1f81d039228bbe5efd31f0fb4b414a47fa708fb1844c9021436565b6a",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/1606.04460",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 12,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "1606.04460v1"
+  ],
+  "id": "M009",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M009_Model_Free_Episodic_Control_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M009_Model_Free_Episodic_Control_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

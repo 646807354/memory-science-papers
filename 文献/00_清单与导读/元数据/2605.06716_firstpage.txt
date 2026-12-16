@@ -1,0 +1,93 @@
+From Storage to Experience: A Survey on the Evolution of LLM Agent
+Memory Mechanisms*
+Jinghao Luo2†, Yuchen Tian1†‡ , Chuxue Cao3, Ziyang Luo1, Hongzhan Lin1,
+Kaixin Li4,Chuyi Kong 1,Ruichao Yang 5,Jing Ma 1§
+1Hong Kong Baptist University 2South China Normal University
+3Hong Kong University of Science and Technology
+4National University of Singapore 5University of Science and Technology Beijing
+FeishuEcho@outlook.com, {yctian, majing}@comp.hkbu.edu.hk
+Abstract
+Large Language Model (LLM)-based agents
+have fundamentally reshaped artificial intelli-
+gence by integrating external tools and plan-
+ning capabilities. While memory mechanisms
+have emerged as the architectural cornerstone
+of these systems, current research remains frag-
+mented, oscillating between operating system
+engineering and cognitive science. This theo-
+retical divide prevents a unified view of tech-
+nological synthesis and a coherent evolution-
+ary perspective. To bridge this gap, this sur-
+vey proposes a novel evolutionary framework
+for LLM agent memory mechanisms, formaliz-
+ing the development process into three stages:
+Storage(trajectory preservation),Reflection
+(trajectory refinement), andExperience(tra-
+jectory abstraction). We first formally define
+these three stages before analyzing the three
+core drivers of this evolution: the necessity for
+long-range consistency, the challenges in dy-
+namic environments, and the ultimate goal of
+continual learning. Furthermore, we specifi-
+cally explore two transformative mechanisms
+in the frontier Experience stage: active explo-
+ration and cross-trajectory abstraction. By syn-
+thesizing these disparate views, this work offers
+robust design principles and a clear roadmap
+for the development of next-generation LLM
+agents.
+1 Introduction
+In recent years, the rapid advancement of Large
+Language Models (LLMs) has fundamentally re-
+shaped the landscape of artificial intelligence (Tou-
+vron et al., 2023; Hurst et al., 2024; Yang et al.,
+2025a). To augment the capabilities of LLMs, re-
+searchers have developed LLM-based agents that
+*Our continuously updated list of papers and resources
+is available at https://github.com/FeishuLuo/
+Evolving-LLM-Agent-Memory-Survey.
+†Equal contribution.
+‡Project leader.
+§Corresponding author.
+integrate LLMs with external tools and modular
+components, thereby enabling planning, tool use,
+and environmental interaction (Yao et al., 2022;
+Qin et al., 2024; Luo et al., 2025c). However,
+the inherent statelessness of LLMs poses a crit-
+ical challenge: it hinders agents from maintain-
+ing logical consistency across complex, multi-step
+tasks and precludes learning from prior interac-
+tions, often resulting in recurring reasoning er-
+rors (Huang et al., 2023a; Xiong et al., 2025; Cao
+et al., 2026b). Consequently, the development of
+effective memory mechanisms has emerged as an
+architectural cornerstone. By mitigating this defi-
+ciency, memory mechanisms underpin the robust
+operation of LLM-based agents and pave the way
+for self-evolution (Wang et al., 2023; Packer et al.,
+2023; Wu et al., 2025a).
+We identify two primary obstacles to advancing
+memory mechanisms for LLM agents: (i)Paradig-
+matic Fragmentation: Existing methodologies os-
+cillate between two weakly integrated paradigms.
+One focuses on engineering, adopting design prin-
+ciples from operating systems for the management
+of memory data (Packer et al., 2023; Hu et al.,
+2024; Kang et al., 2025), while the other draws in-
+spiration from cognitive science and psychology to
+simulate mechanisms for the formation, consolida-
+tion, and retrieval of human memory (Zhong et al.,
+2023; Hou et al., 2024; Xu et al., 2025b). This
+lack of synergistic progress results in a fragmented
+body of research, preventing the formation of a
+coherent and continuous trajectory of evolution.
+(ii)The Absence of Technological Synthesis: Al-
+though numerous methods address isolated stages
+of memory processing, the field lacks a cohesive
+summary of the critical technologies that have his-
+torically propelled memory mechanism advance-
+ment (Xu et al., 2025b; Yang et al., 2025b; Zhang
+et al., 2025j). Existing surveys have not sufficiently
+isolated these key technical drivers from general
+methodologies (Wu et al., 2025b; Du et al., 2025b;
+arXiv:2605.06716v1  [cs.AI]  7 May 2026

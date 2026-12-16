@@ -1,0 +1,78 @@
+{
+  "category": "02_检索与长上下文技术基础",
+  "arxiv": "2401.18059",
+  "short": "RAPTOR",
+  "venue": "ICLR 2024",
+  "note": "树状摘要检索；层级记忆的邻接技术",
+  "priority": "P2",
+  "source": "https://arxiv.org/abs/2401.18059",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval"
+    ],
+    "citation_author": [
+      "Sarthi, Parth",
+      "Abdullah, Salman",
+      "Tuli, Aditi",
+      "Khanna, Shubh",
+      "Goldie, Anna",
+      "Manning, Christopher D."
+    ],
+    "citation_date": [
+      "2024/01/31"
+    ],
+    "citation_online_date": [
+      "2024/01/31"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2401.18059"
+    ],
+    "citation_arxiv_id": [
+      "2401.18059"
+    ],
+    "citation_abstract": [
+      "Retrieval-augmented language models can better adapt to changes in world state and incorporate long-tail knowledge. However, most existing methods retrieve only short contiguous chunks from a retrieval corpus, limiting holistic understanding of the overall document context. We introduce the novel approach of recursively embedding, clustering, and summarizing chunks of text, constructing a tree with differing levels of summarization from the bottom up. At inference time, our RAPTOR model retrieves from this tree, integrating information across lengthy documents at different levels of abstraction. Controlled experiments show that retrieval with recursive summaries offers significant improvements over traditional retrieval-augmented LMs on several tasks. On question-answering tasks that involve complex, multi-step reasoning, we show state-of-the-art results; for example, by coupling RAPTOR retrieval with the use of GPT-4, we can improve the best performance on the QuALITY benchmark by 20% in absolute accuracy."
+    ]
+  },
+  "title": "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval",
+  "authors": [
+    "Sarthi, Parth",
+    "Abdullah, Salman",
+    "Tuli, Aditi",
+    "Khanna, Shubh",
+    "Goldie, Anna",
+    "Manning, Christopher D."
+  ],
+  "date": "2024/01/31",
+  "updated": "2024/01/31",
+  "abstract": "Retrieval-augmented language models can better adapt to changes in world state and incorporate long-tail knowledge. However, most existing methods retrieve only short contiguous chunks from a retrieval corpus, limiting holistic understanding of the overall document context. We introduce the novel approach of recursively embedding, clustering, and summarizing chunks of text, constructing a tree with differing levels of summarization from the bottom up. At inference time, our RAPTOR model retrieves from this tree, integrating information across lengthy documents at different levels of abstraction. Controlled experiments show that retrieval with recursive summaries offers significant improvements over traditional retrieval-augmented LMs on several tasks. On question-answering tasks that involve complex, multi-step reasoning, we show state-of-the-art results; for example, by coupling RAPTOR retrieval with the use of GPT-4, we can improve the best performance on the QuALITY benchmark by 20% in absolute accuracy.",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2401.18059",
+  "local_file": "02_检索与长上下文技术基础/2024_RAPTOR_2401.18059.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 2547113,
+  "sha256": "01319e2e6e6ecfd504ee1bbda41d023f9e060bd3505ab3c161baa1d6d696cf75",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2401.18059",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 23,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2401.18059v1"
+  ],
+  "id": "M017",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M017_RAPTOR_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M017_RAPTOR_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

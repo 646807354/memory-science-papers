@@ -1,0 +1,103 @@
+{
+  "arxiv": "",
+  "short": "MINJA",
+  "category": "10_可靠性与安全",
+  "title": "Memory Injection Attacks on LLM Agents via Query-Only Interaction",
+  "authors": [
+    "Dong, Shen",
+    "Xu, Shaochen",
+    "He, Pengfei",
+    "Li, Yige",
+    "Tang, Jiliang",
+    "Liu, Tianming",
+    "Liu, Hui",
+    "Xiang, Zhen"
+  ],
+  "date": "2025",
+  "updated": "",
+  "venue": "NeurIPS 2025",
+  "venue_source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/42a97bbd9844d2bf68596730af80bcdf-Abstract-Conference.html",
+  "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/42a97bbd9844d2bf68596730af80bcdf-Abstract-Conference.html",
+  "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/42a97bbd9844d2bf68596730af80bcdf-Paper-Conference.pdf",
+  "local_file": "10_可靠性与安全/2025_MINJA_P09.pdf",
+  "priority": "P1",
+  "note": "仅通过查询与输出观察诱导记忆注入；区别于直接修改知识库",
+  "abstract": "Agents powered by large language models (LLMs) have demonstrated strong capabilities in a wide range of complex, real-world applications. However, LLM agents with a compromised memory bank may easily produce harmful outputs when the past records retrieved for demonstration are malicious. In this paper, we propose a novel Memory INJection Attack, MINJA, without assuming that the attacker can directly modify the memory bank of the agent. The attacker injects malicious records into the memory bank by only interacting with the agent via queries and output observations . These malicious records are designed to elicit a sequence of malicious reasoning steps corresponding to a different target query during the agent's execution of the victim user's query. Specifically, we introduce a sequence of bridging steps to link victim queries to the malicious reasoning steps. During the memory injection, we propose an indication prompt that guides the agent to autonomously generate similar bridging steps, with a progressive shortening strategy that gradually removes the indication prompt, such that the malicious record will be easily retrieved when processing later victim queries. Our extensive experiments across diverse agents demonstrate the effectiveness of MINJA in compromising agent memory. With minimal requirements for execution, MINJA enables any user to influence agent memory, highlighting the risk.",
+  "metadata": {
+    "": [
+      ""
+    ],
+    "viewport": [
+      "width=device-width, initial-scale=1, shrink-to-fit=no"
+    ],
+    "citation_title": [
+      "Memory Injection Attacks on LLM Agents via Query-Only Interaction"
+    ],
+    "citation_author": [
+      "Dong, Shen",
+      "Xu, Shaochen",
+      "He, Pengfei",
+      "Li, Yige",
+      "Tang, Jiliang",
+      "Liu, Tianming",
+      "Liu, Hui",
+      "Xiang, Zhen"
+    ],
+    "citation_journal_title": [
+      "Advances in Neural Information Processing Systems"
+    ],
+    "citation_volume": [
+      "38"
+    ],
+    "citation_doi": [
+      "10.52202/085713-1554"
+    ],
+    "citation_firstpage": [
+      "46697"
+    ],
+    "citation_lastpage": [
+      "46731"
+    ],
+    "citation_pdf_url": [
+      "https://proceedings.neurips.cc/paper_files/paper/2025/file/42a97bbd9844d2bf68596730af80bcdf-Paper-Conference.pdf"
+    ],
+    "citation_publication_date": [
+      "2026-04-23"
+    ]
+  },
+  "attempts": [
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/42a97bbd9844d2bf68596730af80bcdf-Abstract-Conference.html",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/42a97bbd9844d2bf68596730af80bcdf-Paper-Conference.pdf",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "original_report_key": "P09",
+  "source_type": "conference",
+  "date_kind": "正式会议年份；原页面更细日期保留于metadata_date，不据此推断首发日期",
+  "version_note": "会议官方页面链接的公开全文；作者信息取自该页面",
+  "citation_metrics": null,
+  "status": "已下载并通过PDF解析",
+  "bytes": 8444801,
+  "sha256": "cf8efceb77e47685584876c63bb1d2245b8a20af2a7dfedaaff12b483ef5be1f",
+  "comments": [],
+  "metadata_date": "2026/04/23",
+  "pages": 35,
+  "pdf_parse": "通过",
+  "pdf_eof": true,
+  "pdf_version_detected": [],
+  "id": "M079",
+  "translations": [
+    {
+      "provider": "doc2x",
+      "path": "翻译/02_doc2x/2025_MINJA_P09.pdf_ot_dbdhco2lb0pc73aja7vg/2025_MINJA_P09_translated.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/02_doc2x/2025_MINJA_P09.pdf_ot_dbdhco2lb0pc73aja7vg/2025_MINJA_P09_translated.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

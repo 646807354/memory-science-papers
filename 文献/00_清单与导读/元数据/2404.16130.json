@@ -1,0 +1,87 @@
+{
+  "category": "02_检索与长上下文技术基础",
+  "arxiv": "2404.16130",
+  "short": "GraphRAG",
+  "venue": "arXiv 2024（正式发表未核实）",
+  "note": "图社区摘要；与智能体自传式记忆区分",
+  "priority": "P2",
+  "source": "https://arxiv.org/abs/2404.16130",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "From Local to Global: A Graph RAG Approach to Query-Focused Summarization"
+    ],
+    "citation_author": [
+      "Edge, Darren",
+      "Trinh, Ha",
+      "Cheng, Newman",
+      "Bradley, Joshua",
+      "Chao, Alex",
+      "Mody, Apurva",
+      "Truitt, Steven",
+      "Metropolitansky, Dasha",
+      "Ness, Robert Osazuwa",
+      "Larson, Jonathan"
+    ],
+    "citation_date": [
+      "2024/04/24"
+    ],
+    "citation_online_date": [
+      "2025/02/19"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2404.16130"
+    ],
+    "citation_arxiv_id": [
+      "2404.16130"
+    ],
+    "citation_abstract": [
+      "The use of retrieval-augmented generation (RAG) to retrieve relevant information from an external knowledge source enables large language models (LLMs) to answer questions over private and/or previously unseen document collections. However, RAG fails on global questions directed at an entire text corpus, such as \"What are the main themes in the dataset?\", since this is inherently a query-focused summarization (QFS) task, rather than an explicit retrieval task. Prior QFS methods, meanwhile, do not scale to the quantities of text indexed by typical RAG systems. To combine the strengths of these contrasting methods, we propose GraphRAG, a graph-based approach to question answering over private text corpora that scales with both the generality of user questions and the quantity of source text. Our approach uses an LLM to build a graph index in two stages: first, to derive an entity knowledge graph from the source documents, then to pregenerate community summaries for all groups of closely related entities. Given a question, each community summary is used to generate a partial response, before all partial responses are again summarized in a final response to the user. For a class of global sensemaking questions over datasets in the 1 million token range, we show that GraphRAG leads to substantial improvements over a conventional RAG baseline for both the comprehensiveness and diversity of generated answers."
+    ]
+  },
+  "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+  "authors": [
+    "Edge, Darren",
+    "Trinh, Ha",
+    "Cheng, Newman",
+    "Bradley, Joshua",
+    "Chao, Alex",
+    "Mody, Apurva",
+    "Truitt, Steven",
+    "Metropolitansky, Dasha",
+    "Ness, Robert Osazuwa",
+    "Larson, Jonathan"
+  ],
+  "date": "2024/04/24",
+  "updated": "2025/02/19",
+  "abstract": "The use of retrieval-augmented generation (RAG) to retrieve relevant information from an external knowledge source enables large language models (LLMs) to answer questions over private and/or previously unseen document collections. However, RAG fails on global questions directed at an entire text corpus, such as \"What are the main themes in the dataset?\", since this is inherently a query-focused summarization (QFS) task, rather than an explicit retrieval task. Prior QFS methods, meanwhile, do not scale to the quantities of text indexed by typical RAG systems. To combine the strengths of these contrasting methods, we propose GraphRAG, a graph-based approach to question answering over private text corpora that scales with both the generality of user questions and the quantity of source text. Our approach uses an LLM to build a graph index in two stages: first, to derive an entity knowledge graph from the source documents, then to pregenerate community summaries for all groups of closely related entities. Given a question, each community summary is used to generate a partial response, before all partial responses are again summarized in a final response to the user. For a class of global sensemaking questions over datasets in the 1 million token range, we show that GraphRAG leads to substantial improvements over a conventional RAG baseline for both the comprehensiveness and diversity of generated answers.",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2404.16130",
+  "local_file": "02_检索与长上下文技术基础/2024_GraphRAG_2404.16130.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 6893854,
+  "sha256": "730f1a9f38d16689900969a3eeeb1b31e45eda1dcc1f37a043afa90aff76c867",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2404.16130",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 26,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2404.16130v2"
+  ],
+  "id": "M019",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M019_GraphRAG_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M019_GraphRAG_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

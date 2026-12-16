@@ -1,0 +1,80 @@
+{
+  "category": "07_评测与基准",
+  "arxiv": "2506.21605",
+  "short": "MemBench",
+  "venue": "Findings of ACL 2025",
+  "note": "事实及反思记忆，效果、效率和容量",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2506.21605",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "MemBench: Towards More Comprehensive Evaluation on the Memory of LLM-based Agents"
+    ],
+    "citation_author": [
+      "Tan, Haoran",
+      "Zhang, Zeyu",
+      "Ma, Chen",
+      "Chen, Xu",
+      "Dai, Quanyu",
+      "Dong, Zhenhua"
+    ],
+    "citation_date": [
+      "2025/06/20"
+    ],
+    "citation_online_date": [
+      "2025/06/20"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2506.21605"
+    ],
+    "citation_arxiv_id": [
+      "2506.21605"
+    ],
+    "citation_abstract": [
+      "Recent works have highlighted the significance of memory mechanisms in LLM-based agents, which enable them to store observed information and adapt to dynamic environments. However, evaluating their memory capabilities still remains challenges. Previous evaluations are commonly limited by the diversity of memory levels and interactive scenarios. They also lack comprehensive metrics to reflect the memory capabilities from multiple aspects. To address these problems, in this paper, we construct a more comprehensive dataset and benchmark to evaluate the memory capability of LLM-based agents. Our dataset incorporates factual memory and reflective memory as different levels, and proposes participation and observation as various interactive scenarios. Based on our dataset, we present a benchmark, named MemBench, to evaluate the memory capability of LLM-based agents from multiple aspects, including their effectiveness, efficiency, and capacity. To benefit the research community, we release our dataset and project at https://github.com/import-myself/Membench."
+    ]
+  },
+  "title": "MemBench: Towards More Comprehensive Evaluation on the Memory of LLM-based Agents",
+  "authors": [
+    "Tan, Haoran",
+    "Zhang, Zeyu",
+    "Ma, Chen",
+    "Chen, Xu",
+    "Dai, Quanyu",
+    "Dong, Zhenhua"
+  ],
+  "date": "2025/06/20",
+  "updated": "2025/06/20",
+  "abstract": "Recent works have highlighted the significance of memory mechanisms in LLM-based agents, which enable them to store observed information and adapt to dynamic environments. However, evaluating their memory capabilities still remains challenges. Previous evaluations are commonly limited by the diversity of memory levels and interactive scenarios. They also lack comprehensive metrics to reflect the memory capabilities from multiple aspects. To address these problems, in this paper, we construct a more comprehensive dataset and benchmark to evaluate the memory capability of LLM-based agents. Our dataset incorporates factual memory and reflective memory as different levels, and proposes participation and observation as various interactive scenarios. Based on our dataset, we present a benchmark, named MemBench, to evaluate the memory capability of LLM-based agents from multiple aspects, including their effectiveness, efficiency, and capacity. To benefit the research community, we release our dataset and project at https://github.com/import-myself/Membench.",
+  "comments": [
+    "17 pages, 5 figures. Accepted by ACL 2025 findings"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2506.21605",
+  "local_file": "07_评测与基准/2025_MemBench_2506.21605.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 1858980,
+  "sha256": "499acafb5507457a69d57448ed61ff0911c93882abf1aaa4f95615d8ea13ffff",
+  "pdf_eof": true,
+  "venue_source": "https://aclanthology.org/2025.findings-acl.989/",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 17,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2506.21605v1"
+  ],
+  "id": "M050",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M050_MemBench_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M050_MemBench_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

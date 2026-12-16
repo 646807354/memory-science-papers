@@ -1,0 +1,57 @@
+Are Online Skill and Memory Modules Always
+Worth Their T okens?
+A Budget-Constrained Study of Web Agents
+Sina Hajimiri 1,2,Masih Aminbeidokhti 1,2,Jose Dolz 2,Ismail Ben Ayed 2,
+Issam H. Laradji 1,3,Spandana Gella 1,4,∗,Nicolas Gontier 1,∗
+1ServiceNow AI Research,2ÉTS Montreal
+3University of British Columbia,4McGill University
+∗Equal advising
+Online web agents often augment a base actor with memory, workflow, or skill modules.
+These modules can improve performance, but they also consume test-time tokens, a cost
+rarely reported alongside the actor’s inference cost. We study online augmentation, where
+this overhead is paid on every task, and re-evaluate its benefits under a fixed total inference
+budget. We compare AWM, ASI, and ReasoningBank with a token-matched vanilla baseline
+that uses the same budget for additional actor steps. Across four WebArena domains and
+three models, Gemini 3 Flash, GPT-5.4-mini, and Qwen 3.6-27B, the vanilla baseline matches
+or surpasses all three augmentation methods in aggregate success rate while often using fewer
+total tokens. We observe a similar trend on WorkArena-L1 with Qwen 3.6-27B, indicating
+that the effect extends to enterprise knowledge-work tasks. Our results suggest that skills and
+workflow memory can be useful in specific domains, but their apparent gains often vanish
+against a budget-matched actor. We further show that run-to-run variance materially affects
+outcomes and should be reported as a core evaluation criterion for online web agents.
+/gl⌢be:https://sinahmr.github.io/budget-constrained-web-agents
+1 Introduction
+Web agents are evaluated on how often they solve
+tasks under a test-time budget. A growing line
+of work augments a base actor with modules that
+induce reusable workflows, maintain memory, or
+distill skills from prior trajectories (Wang et al.,
+2025a,b; Ouyang et al., 2026; Yu et al., 2026).
+Following Agent Skill Induction (Wang et al.,
+2025a) and SkillWeaver (Zheng et al., 2025), we
+use the termskillfor executable code, typically a
+Python function, that wraps a reusable sequence
+of low-level actions.
+These auxiliary modules are not free. They con-
+sume tokens, add prompts and control logic, and
+in the online setting, couple performance to the
+order in which tasks are processed. Their token
+cost is rarely reported next to the actor’s, which
+makes it hard to tell whether observed gains are
+justified within a fixed budget. This creates a
+simple allocation problem: tokens spent induc-
+ing, retrieving, verifying, or injecting reusable
+knowledge are tokens unavailable for direct task
+execution, such as observing the current page,
+reasoning over its state, or taking additional ac-
+tions.
+Figure 1 illustrates this tradeoff. Under the
+same total inference budget, an online augmented
+agent splits its budget between direct environ-
+mentinteractionandauxiliarymemory, workflow,
+or skill machinery. A budget-matched vanilla
+actor instead redirects that budget toward ad-
+ditional observe-act steps. The bottom panel
+previews the main empirical pattern we observe
+1
+arXiv:2606.15017v2  [cs.CL]  30 Aug 2026

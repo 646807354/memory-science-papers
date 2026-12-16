@@ -1,0 +1,7 @@
+{
+  "title": "A-MEM: Agentic Memory for LLM Agents",
+  "count": null,
+  "source": "https://api.crossref.org/works?query.title=A-MEM%3A+Agentic+Memory+for+LLM+Agents&rows=3",
+  "date": "2026-10-20",
+  "reason": "curl: (56) The requested URL returned error: 429\n"
+}

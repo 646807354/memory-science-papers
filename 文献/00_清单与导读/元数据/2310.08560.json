@@ -1,0 +1,89 @@
+{
+  "category": "03_LLM智能体早期代表作",
+  "arxiv": "2310.08560",
+  "short": "MemGPT",
+  "venue": "arXiv 2023（正式发表未核实）",
+  "note": "操作系统式分层记忆及主动上下文管理",
+  "priority": "P0",
+  "source": "https://arxiv.org/abs/2310.08560",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "MemGPT: Towards LLMs as Operating Systems"
+    ],
+    "citation_author": [
+      "Packer, Charles",
+      "Wooders, Sarah",
+      "Lin, Kevin",
+      "Fang, Vivian",
+      "Patil, Shishir G.",
+      "Stoica, Ion",
+      "Gonzalez, Joseph E."
+    ],
+    "citation_date": [
+      "2023/10/12"
+    ],
+    "citation_online_date": [
+      "2024/02/12"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2310.08560"
+    ],
+    "citation_arxiv_id": [
+      "2310.08560"
+    ],
+    "citation_abstract": [
+      "Large language models (LLMs) have revolutionized AI, but are constrained by limited context windows, hindering their utility in tasks like extended conversations and document analysis. To enable using context beyond limited context windows, we propose virtual context management, a technique drawing inspiration from hierarchical memory systems in traditional operating systems that provide the appearance of large memory resources through data movement between fast and slow memory. Using this technique, we introduce MemGPT (Memory-GPT), a system that intelligently manages different memory tiers in order to effectively provide extended context within the LLM's limited context window, and utilizes interrupts to manage control flow between itself and the user. We evaluate our OS-inspired design in two domains where the limited context windows of modern LLMs severely handicaps their performance: document analysis, where MemGPT is able to analyze large documents that far exceed the underlying LLM's context window, and multi-session chat, where MemGPT can create conversational agents that remember, reflect, and evolve dynamically through long-term interactions with their users. We release MemGPT code and data for our experiments at https://memgpt.ai."
+    ]
+  },
+  "title": "MemGPT: Towards LLMs as Operating Systems",
+  "authors": [
+    "Packer, Charles",
+    "Wooders, Sarah",
+    "Lin, Kevin",
+    "Fang, Vivian",
+    "Patil, Shishir G.",
+    "Stoica, Ion",
+    "Gonzalez, Joseph E."
+  ],
+  "date": "2023/10/12",
+  "updated": "2024/02/12",
+  "abstract": "Large language models (LLMs) have revolutionized AI, but are constrained by limited context windows, hindering their utility in tasks like extended conversations and document analysis. To enable using context beyond limited context windows, we propose virtual context management, a technique drawing inspiration from hierarchical memory systems in traditional operating systems that provide the appearance of large memory resources through data movement between fast and slow memory. Using this technique, we introduce MemGPT (Memory-GPT), a system that intelligently manages different memory tiers in order to effectively provide extended context within the LLM's limited context window, and utilizes interrupts to manage control flow between itself and the user. We evaluate our OS-inspired design in two domains where the limited context windows of modern LLMs severely handicaps their performance: document analysis, where MemGPT is able to analyze large documents that far exceed the underlying LLM's context window, and multi-session chat, where MemGPT can create conversational agents that remember, reflect, and evolve dynamically through long-term interactions with their users. We release MemGPT code and data for our experiments at https://memgpt.ai.",
+  "comments": [
+    "Code and data available at <a href=\"https://research.memgpt.ai\" rel=\"external noopener nofollow\" class=\"link-external link-https\">this https URL</a>"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2310.08560",
+  "local_file": "03_LLM智能体早期代表作/2023_MemGPT_2310.08560.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 663708,
+  "sha256": "9f674bcff69c86f11c813dcfad613d8841f5f8ed17979e3c4df06a91df7762e0",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2310.08560",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": {
+    "title": "MemGPT: Towards LLMs as Operating Systems",
+    "count": null,
+    "source": "https://api.crossref.org/works?query.title=MemGPT%3A+Towards+LLMs+as+Operating+Systems&rows=3",
+    "date": "2026-10-20",
+    "reason": "未匹配到完全一致的Crossref题名"
+  },
+  "pages": 13,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2310.08560v2"
+  ],
+  "id": "M027",
+  "translations": [
+    {
+      "provider": "试译",
+      "path": "翻译试用_2026-10-23/MemGPT_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91%E8%AF%95%E7%94%A8_2026-10-23/MemGPT_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

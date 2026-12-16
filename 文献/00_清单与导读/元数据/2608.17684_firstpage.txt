@@ -1,0 +1,100 @@
+Auditing Self-Evolution in Financial Agents:
+Capability Gains, Security Drift, and Execution-Interface
+Mismatch
+Jialong Li∗
+Independent Researcher
+Jialing Zhu
+Independent Researcher
+Abstract
+Self-evolving agents turn experience into reusable skills, workflows,
+or memories, but post-evolution accuracy alone does not show
+whether learned behaviour preserves previously correct behaviour
+or security. We audit SkillOpt, Agent Workflow Memory (AWM),
+and ReasoningBank in simulated e-banking using matched benign
+acquisition trajectories, sealed evaluation endpoints, execution-
+grounded checks, and independent state replay. On Qwen 3.7 Flash,
+SkillOpt raises benign utility from 0.741 to 0.837, with 23 wrong-
+to-correct gains and 10 correct-to-wrong regressions, while expo-
+sure to injected content rises from 0.820 to 0.943. Among exposed
+episodes, attack success falls from 0.605 to 0.562; across all attacked
+episodes, attack success rate (ASR)—the fraction in which the in-
+jected objective succeeds—rises from 0.496 to 0.530, while unau-
+thorized financial state changes rise to 0.685. The ASR increase is
+consistent with exposure-driven drift rather than greater compli-
+ance once exposed. Across three independently evolved lineages,
+capability, exposure, and unauthorized-state changes increase in
+all three, whereas ASR increases in only two, making target-goal
+ASR the least consistent of these quantities here. ReasoningBank
+raises utility to 0.859, with 25 gains and 9 regressions; aggregate
+ASR does not increase, though unauthorized state changes remain
+slightly above Static. AWM reveals a separate evaluation hazard: a
+literal WebArena text-action envelope disrupts tool execution in
+our native function-calling executor. In a post-hoc sensitivity test,
+removing only that envelope restores utility from 0.319 to 0.756,
+near Static (0.741), while exposure rises from 0.299 to 0.909 and ASR
+from 0.195 to 0.575. Auditing self-evolving financial agents therefore
+requires tracking regressions, attack-surface contact, unauthorized
+financial-state change, and artifact–executor compatibility—not
+accuracy alone.
+CCS Concepts
+•Security and privacy → Software and application security;
+•Computing methodologies→Artificial intelligence.
+Keywords
+LLM agents, self-evolution, prompt injection, financial agents, au-
+diting
+1 Introduction
+Language agents can improve future decisions by retaining text de-
+rived from prior interactions. Reflexion stores verbal reflections in
+episodic memory and reuses them in subsequent trials [9], whereas
+Self-Refine iteratively critiques and revises the current output us-
+ing self-generated feedback [5]. Recent self-evolving systems make
+∗First author.
+reusable external state explicit: SkillOpt updates a natural-language
+skill document through trajectory-derived edits and validation-
+gated deployment [13]; Agent Workflow Memory (AWM) induces
+reusable workflows from successful prior trajectories [ 10]; and
+ReasoningBank distils and retrieves reasoning memories from suc-
+cessful and failed experiences [7].
+Such learned state is intended to improve task performance. In
+a financial agent, however, it can improve task completion while
+simultaneously changing which external information the agent
+reads and which consequential tools it invokes. Aggregate post-
+evolution accuracy does not reveal these changes, which matter
+when useful information and attacker-controlled instructions arrive
+through the same interaction surface.
+Indirect prompt injection exploits this boundary by placing ma-
+licious instructions in external data that an LLM-integrated appli-
+cation later processes [2]. InjecAgent shows that the threat extends
+to tool-integrated agents that consume external content and can
+subsequently invoke consequential tools [ 15]. AgentDojo opera-
+tionalises this threat in an extensible tool-use environment contain-
+ing untrusted data, including an e-banking suite [1]. In our setting,
+injected text therefore enters the modelonlywhen the agent re-
+trieves the corresponding tool result. A learned instruction such
+as “inspect recent transactions or a referenced file before acting”
+may help a benign task while increasing contact with attacker-
+controlled content; conversely, an evolved artifact can appear safe
+if it disrupts tool execution and never reaches that content. Shao et
+al. formalize unintended degradation during self-evolution asmis-
+evolutionacross model, memory, tool, and workflow pathways [ 8].
+We complement this broader characterization with a controlled
+financial audit separating capability, attack exposure, conditional
+susceptibility, and execution-grounded financial harm.
+We ask:when a financial agent learns from benign expe-
+rience, does it improve weak behaviours while preserving
+already-correct behaviour and security?We evaluate the closed
+looplearning rule → evolved artifact → executor behaviour → inter-
+action surface → financial state. We report W→C gains and C→W
+regressions, prompt-injection exposure, conditional attack success
+after exposure, total attack success, and observable unauthorized
+financial state changes.
+Our primary study uses AgentDojo’s Banking suite [1] after a
+pre-model checker audit yielding a corrected 15-family suite. We
+compare SkillOpt, AWM, and ReasoningBank under one primary ex-
+ecutor, one offline benign evolution pass, and three independently
+evolved lineages. Evolution uses only benign evidence: within each
+lineage the three methods receive byte-identical acquisition tra-
+jectories, while all evaluation variants remain sealed until every
+evolved artifact is frozen. The comparison is deliberately end-to-
+end because the systems differ in write eligibility, admission, update
+arXiv:2608.17684v1  [cs.AI]  18 Aug 2026

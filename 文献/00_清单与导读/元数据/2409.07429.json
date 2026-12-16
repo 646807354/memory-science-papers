@@ -1,0 +1,74 @@
+{
+  "category": "04_经验反思与程序性记忆",
+  "arxiv": "2409.07429",
+  "short": "Agent_Workflow_Memory",
+  "venue": "ICML 2025",
+  "note": "从轨迹归纳可复用工作流",
+  "priority": "P0",
+  "source": "https://arxiv.org/abs/2409.07429",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Agent Workflow Memory"
+    ],
+    "citation_author": [
+      "Wang, Zora Zhiruo",
+      "Mao, Jiayuan",
+      "Fried, Daniel",
+      "Neubig, Graham"
+    ],
+    "citation_date": [
+      "2024/09/11"
+    ],
+    "citation_online_date": [
+      "2024/09/11"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2409.07429"
+    ],
+    "citation_arxiv_id": [
+      "2409.07429"
+    ],
+    "citation_abstract": [
+      "Despite the potential of language model-based agents to solve real-world tasks such as web navigation, current methods still struggle with long-horizon tasks with complex action trajectories. In contrast, humans can flexibly solve complex tasks by learning reusable task workflows from past experiences and using them to guide future actions. To build agents that can similarly benefit from this process, we introduce Agent Workflow Memory (AWM), a method for inducing commonly reused routines, i.e., workflows, and selectively providing workflows to the agent to guide subsequent generations. AWM flexibly applies to both offline and online scenarios, where agents induce workflows from training examples beforehand or from test queries on the fly. We experiment on two major web navigation benchmarks -- Mind2Web and WebArena -- that collectively cover 1000+ tasks from 200+ domains across travel, shopping, and social media, among others. AWM substantially improves the baseline results by 24.6% and 51.1% relative success rate on Mind2Web and WebArena while reducing the number of steps taken to solve WebArena tasks successfully. Furthermore, online AWM robustly generalizes in cross-task, website, and domain evaluations, surpassing baselines from 8.9 to 14.0 absolute points as train-test task distribution gaps widen."
+    ]
+  },
+  "title": "Agent Workflow Memory",
+  "authors": [
+    "Wang, Zora Zhiruo",
+    "Mao, Jiayuan",
+    "Fried, Daniel",
+    "Neubig, Graham"
+  ],
+  "date": "2024/09/11",
+  "updated": "2024/09/11",
+  "abstract": "Despite the potential of language model-based agents to solve real-world tasks such as web navigation, current methods still struggle with long-horizon tasks with complex action trajectories. In contrast, humans can flexibly solve complex tasks by learning reusable task workflows from past experiences and using them to guide future actions. To build agents that can similarly benefit from this process, we introduce Agent Workflow Memory (AWM), a method for inducing commonly reused routines, i.e., workflows, and selectively providing workflows to the agent to guide subsequent generations. AWM flexibly applies to both offline and online scenarios, where agents induce workflows from training examples beforehand or from test queries on the fly. We experiment on two major web navigation benchmarks -- Mind2Web and WebArena -- that collectively cover 1000+ tasks from 200+ domains across travel, shopping, and social media, among others. AWM substantially improves the baseline results by 24.6% and 51.1% relative success rate on Mind2Web and WebArena while reducing the number of steps taken to solve WebArena tasks successfully. Furthermore, online AWM robustly generalizes in cross-task, website, and domain evaluations, surpassing baselines from 8.9 to 14.0 absolute points as train-test task distribution gaps widen.",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2409.07429",
+  "local_file": "04_经验反思与程序性记忆/2024_Agent_Workflow_Memory_2409.07429.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 941281,
+  "sha256": "ddc6f6fedec48c88ae743b43a464f7eb4aecaab05acd18c29cfb657ab445ebe4",
+  "pdf_eof": true,
+  "venue_source": "https://proceedings.mlr.press/v267/wang25bx.html",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 16,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2409.07429v1"
+  ],
+  "id": "M032",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M032_Agent_Workflow_Memory_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M032_Agent_Workflow_Memory_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

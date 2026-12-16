@@ -1,0 +1,98 @@
+Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (V olume 1: Long Papers) , pages 8416–8439
+July 27 - August 1, 2025 ©2025 Association for Computational Linguistics
+In Prospect and Retrospect : Reﬂective Memory Management
+for Long-term Personalized Dialogue Agents
+Zhen Tan1* Jun Yan2 I-Hung Hsu2 Rujun Han2 Zifeng Wang2
+Long T. Le2 Yiwen Song2 Yanfei Chen2 Hamid Palangi2 George Lee2
+Anand Iyer3 Tianlong Chen4 Huan Liu1 Chen-Yu Lee2 Tomas Pﬁster2
+1Arizona State University 2Google Cloud AI Research 3Google Cloud AI
+4University of North Carolina at Chapel Hill
+Abstract
+Large Language Models (LLMs) have made
+signiﬁcant progress in open-ended dialogue,
+yet their inability to retain and retrieve rele-
+vant information from long-term interactions
+limits their effectiveness in applications requir-
+ing sustained personalization. External mem-
+ory mechanisms have been proposed to ad-
+dress this limitation, enabling LLMs to main-
+tain conversational continuity. However, ex-
+isting approaches struggle with two key chal-
+lenges. First, rigid memory granularity fails
+to capture the natural semantic structure of
+conversations, leading to fragmented and in-
+complete representations. Second, ﬁxed re-
+trieval mechanisms cannot adapt to diverse di-
+alogue contexts and user interaction patterns.
+In this work, we propose Reﬂective Memory
+Management (RMM), a novel mechanism
+for long-term dialogue agents, integrating
+forward- and backward-looking reﬂections:
+(1) Prospective Reﬂection , which dynami-
+cally summarizes interactions across granular-
+ities—utterances, turns, and sessions—into a
+personalized memory bank for effective fu-
+ture retrieval, and (2) Retrospective Reﬂec-
+tion, which iteratively reﬁnes the retrieval in
+an online reinforcement learning (RL) man-
+ner based on LLMs’ cited evidence. Ex-
+periments show that RMM demonstrates con-
+sistent improvement across various metrics
+and benchmarks. For example, RMM shows
+more than 10 % accuracy improvement over
+the baseline without memory management on
+the LongMemEval dataset.
+1 Introduction
+Large Language Models (LLMs) have demon-
+strated remarkable capabilities in engaging in open-
+ended dialogue (Lee et al., 2023; Mendonça et al.,
+*This work was done while Zhen Tan was a Research
+Intern at Google Cloud AI Research. Corresponding authors:
+ztan36@asu.edu, {junyann, chenyulee}@google.com
+I now have a headache, and the fever is gone.
+So the fever subsided, the cough persists, 
+and a headache started. Considering your 
+allergy, let's explore …
+Relevant History (Yesterday)
+I have a persistent 
+cough and a fever.
+Sorry to hear that …
+Current Dialogue Session (Today)
+Agent
+User
+Relevant History (A Week Ago)
+I am allergic to penicillin.
+Noted: Penicillin allergy.
+… …
+User’s Full Dialogue History
+Figure 1: An illustration of a personalized healthcare
+dialog agent. Key information about a user’s allergy
+and previous symptoms mentioned in the past sessions
+is needed to provide a more informed response in the
+current session.
+2024), yet their inherent statelessness poses a sig-
+niﬁcant challenge for maintaining coherent, per-
+sonalized conversations over time (Chen et al.,
+2024; Li et al., 2024c; Tseng et al., 2024), which
+are crucial across various real-world applications
+(e.g., customer service (Kolasani, 2023), virtual
+assistants (Guan et al., 2024), and education plat-
+forms (Zhang et al., 2024d; Wen et al., 2024)).
+As illustrated in Figure 1, effective personaliza-
+tion requires not only understanding the immedi-
+ate context but also recalling relevant information
+from the user’s previous interactions (Williams and
+Hollan, 1981; Whittaker et al., 2002; Dong et al.,
+2024). The limitations with current LLMs to natu-
+rally retain and recall information from past inter-
+actions beyond their context windows sparked the
+development of external memory mechanisms for
+LLMs (Zhang et al., 2024c; Li et al., 2024a; Kim
+et al., 2024). These memory systems serve as cru-
+cial components in personalized dialogue agents,
+enabling them to maintain consistent personality
+traits, remember user preferences, and build upon
+previous interactions.
+While external memory mechanisms represent
+a signiﬁcant step towards enabling persistent dia-
+8416

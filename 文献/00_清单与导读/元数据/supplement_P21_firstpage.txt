@@ -1,0 +1,83 @@
+Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (V olume 1: Long Papers), pages 12914–12929
+July 2-7, 2026 ©2026 Association for Computational Linguistics
+Lightweight LLM Agent Memory with Small Language Models
+Jiaquan Zhang1, Chaoning Zhang1,*, Shuxu Chen2, Zhenzhen Huang1, Pengcheng Zheng1,
+Zhicheng Wang1,Ping Guo 3,Fan Mo 4,Sung-Ho Bae 2,Jie Zou 1,Jiwei Wei 1,Yang Yang1
+1University of Electronic Science and Technology of China;
+2Kyung Hee University; 3City University of Hong Kong; 4University of Oxford
+*Corresponding author:chaoningzhang1990@gmail.com
+Abstract
+Although LLM agents can leverage tools for
+complex tasks, they still need memory to main-
+tain cross-turn consistency and accumulate
+reusable information in long-horizon interac-
+tions. However, retrieval-based external mem-
+ory systems incur low online overhead but suf-
+fer from unstable accuracy due to limited query
+construction and candidate filtering. In con-
+trast, many systems use repeated large-model
+calls for online memory operations, improv-
+ing accuracy but accumulating latency over
+long interactions. We proposeLightMem, a
+lightweight memory system for better agent
+memory driven by Small Language Models
+(SLMs).LightMemmodularizes memory re-
+trieval, writing, and long-term consolidation,
+and separates online processing from offline
+consolidation to enable efficient memory in-
+vocation under bounded compute. We orga-
+nize memory into short-term memory (STM)
+for immediate conversational context, mid-term
+memory (MTM) for reusable interaction sum-
+maries, and long-term memory (LTM) for con-
+solidated knowledge, and uses user identifiers
+to support independent retrieval and incremen-
+tal maintenance in multi-user settings. Online,
+LightMemoperates under a fixed retrieval bud-
+get and selects memories via a two-stage pro-
+cedure: vector-based coarse retrieval followed
+by semantic consistency re-ranking. Offline,
+it abstracts reusable interaction evidence and
+incrementally integrates it into LTM. Experi-
+ments show gains across model scales, with an
+average F1 improvement of about 2.5 on Lo-
+CoMo, more effective and low median latency
+(83 ms retrieval; 581 ms end-to-end).
+1 Introduction
+LLM-driven agents excel at long-term dialogue,
+multi-step reasoning, and task-oriented interaction
+(Zhang et al., 2026c; Huang et al., 2024; Zhu et al.,
+2025; Zhang et al., 2026a,b, 2025a). To maintain
+cross-turn consistency beyond the context window,
+Figure 1:LightMemcombines enhanced retrieval with
+SLMs, achieving high retrieval accuracy while signif-
+icantly reducing online latency compared to retrieval-
+based and LLM-based memory systems.
+many systems augment agents with external mem-
+ory (Lee et al., 2024; Xu et al., 2025; Hu et al.,
+2025; Wang et al., 2026). Long-term memory sup-
+ports continual learning and planning.
+Existing memory systems can be broadly di-
+vided into two categories. One line is based on
+retrieval–driven external memory, where past in-
+teractions are compressed into retrievable entries
+(Asai et al.; Maharana et al., 2024) and the top-K
+memories are recalled via similarity search (Zhong
+et al., 2024). These methods are efficient, but lim-
+ited query construction and candidate filtering often
+introduce retrieval noise, resulting in unstable an-
+swer accuracy. Another line of methods (Tan et al.,
+2025; Zhang et al., 2025b) introduces LLM-driven
+memory operations on top of external memory, re-
+peatedly invoking large models for memory writ-
+ing, retrieval and controlling. As these operations
+are typically implemented via repeated model in-
+vocations, they can introduce non-trivial runtime
+overhead over long interactions (Packer et al., 2023;
+Park et al., 2023). This contrast suggests a natu-
+ral separation: keep high-frequency online mem-
+ory decisions lightweight and controllable, while
+deferring heavy abstraction and consolidation to
+offline processing (see Figure 1). Recent advances
+in SLMs (Magister et al., 2023; Han et al., 2024)
+12914

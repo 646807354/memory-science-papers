@@ -1,0 +1,79 @@
+Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks
+Zexue He * 1 Yu Wang* 2 Churan Zhi * 2 Yuanzhe Hu* 2 Tzu-Ping Chen * 2 Lang Yin * 3 Ze Chen 4
+Tong Arthur Wu5 Siru Ouyang 3 Zihan Wang 6 Jiaxin Pei 1 Julian McAuley 2 Yejin Choi1 Alex Pentland 1
+Abstract
+Existing evaluations of agents with memory typi-
+cally assessmemorizationandactionin isolation.
+One class of benchmarks evaluates memorization
+by testing recall of past conversations or text but
+fails to capture how memory is used to guide fu-
+ture decisions. Another class focuses on agent
+acting in single-session tasks without the need
+for long-term memory. However, in realistic set-
+tings, memorization and action are tightly cou-
+pled: agents acquire memory while interacting
+with the environment, and subsequently rely on
+that memory to solve future tasks. To capture
+this setting, we introduce MEMORYARENA, a uni-
+fied evaluation gym for benchmarking agent mem-
+ory inmulti-session Memory-Agent-Environment
+loops. The benchmark consists of human-crafted
+agentic tasks with explicitly interdependent sub-
+tasks, where agents must learn from earlier
+actions and feedback by distilling experiences
+into memory, and subsequently use that mem-
+ory to guide later actions to solve the overall
+task. MEMORYARENAsupports evaluation across
+web navigation, preference-constrained planning,
+progressive information searching, and sequen-
+tial formal reasoning, and reveals that agents
+with near-saturated performance on existing long-
+context memory benchmarks like LoCoMo per-
+form poorly in our agentic setting, exposing a
+gap in current evaluations for agents with mem-
+ory. MEMORYARENAis released at https:
+//memoryarena.github.io/.
+1. Introduction
+Large language model (LLM) agents have two complemen-
+tary core capabilities: the ability to memorize task-relevant
+*Equal contribution 1Stanford University 2UCSD 3UIUC
+4Princeton University 5University of Pittsburgh 62077AI. Corre-
+spondence to: Zexue He<zexueh@stanford.edu>.
+Proceedings of the 43 rd International Conference on Machine
+Learning, Seoul, South Korea. PMLR 306, 2026. Copyright 2026
+by the author(s).
+RetrievedMem.	Subtask	Inst.	_LLM	AgentEnvironment
+MemorySession	D
+Memory	systemOrganizingUpdating
+Memory-Agent-Environment	Loop
+Multi-Session	Working	Flow		
+Agent	ActionEnvironmentFeedback
+MemoryUpdate
+Figure 1.MEMORYARENAEvaluates agents with Memory with
+multi-session tasks in a Memory-Agent-Environment Loop.
+knowledge over time (memorization) and the ability to act
+through interaction with an environment (action) (Hu et al.,
+2025b). However, existing evaluations of LLM agents with
+memory typically isolate and assess only one aspect. The
+first class of benchmarks focuses on evaluatingmemoriza-
+tionthrough recall or retrieval over static long-context inputs
+in question answering or summarization settings (Wu et al.,
+2025; Zhong et al., 2024; Maharana et al., 2024; Hu et al.,
+2025b), including benchmarks such as LoCoMo (Maharana
+et al., 2024) and LongMemEval (Wu et al., 2025). In these
+setups, agents are required to memorize provided conver-
+sations or text chunks, and are evaluated on whether they
+can recall specific information through downstream QA
+tasks. However, despite being effective at measuring factual
+recall, such benchmarks do not involve agentic decision-
+making, environment dynamics, or action-dependent con-
+sequences. As a result, although contemporary memory
+systems achieve near-saturated performance on these bench-
+marks, it remains unclear whether such gains meaningfully
+translate to improved performance for LLM agents operat-
+ing in goal-driven, interactive settings.
+In contrast, the second class of benchmarks (Yao et al.,
+2022; Zhou et al.; Deng et al., 2023), such as SWE-
+Bench (Jimenez et al., 2023) and WebArena (Zhou et al.),
+primarily evaluateactionby placing agents in dynamic en-
+1

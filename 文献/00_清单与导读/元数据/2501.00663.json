@@ -1,0 +1,72 @@
+{
+  "category": "02_检索与长上下文技术基础",
+  "arxiv": "2501.00663",
+  "short": "Titans",
+  "venue": "NeurIPS 2025",
+  "note": "测试时学习神经长期记忆；模型级邻接研究",
+  "priority": "P2",
+  "source": "https://arxiv.org/abs/2501.00663",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Titans: Learning to Memorize at Test Time"
+    ],
+    "citation_author": [
+      "Behrouz, Ali",
+      "Zhong, Peilin",
+      "Mirrokni, Vahab"
+    ],
+    "citation_date": [
+      "2024/12/31"
+    ],
+    "citation_online_date": [
+      "2024/12/31"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2501.00663"
+    ],
+    "citation_arxiv_id": [
+      "2501.00663"
+    ],
+    "citation_abstract": [
+      "Over more than a decade there has been an extensive research effort on how to effectively utilize recurrent models and attention. While recurrent models aim to compress the data into a fixed-size memory (called hidden state), attention allows attending to the entire context window, capturing the direct dependencies of all tokens. This more accurate modeling of dependencies, however, comes with a quadratic cost, limiting the model to a fixed-length context. We present a new neural long-term memory module that learns to memorize historical context and helps attention to attend to the current context while utilizing long past information. We show that this neural memory has the advantage of fast parallelizable training while maintaining a fast inference. From a memory perspective, we argue that attention due to its limited context but accurate dependency modeling performs as a short-term memory, while neural memory due to its ability to memorize the data, acts as a long-term, more persistent, memory. Based on these two modules, we introduce a new family of architectures, called Titans, and present three variants to address how one can effectively incorporate memory into this architecture. Our experimental results on language modeling, common-sense reasoning, genomics, and time series tasks show that Titans are more effective than Transformers and recent modern linear recurrent models. They further can effectively scale to larger than 2M context window size with higher accuracy in needle-in-haystack tasks compared to baselines."
+    ]
+  },
+  "title": "Titans: Learning to Memorize at Test Time",
+  "authors": [
+    "Behrouz, Ali",
+    "Zhong, Peilin",
+    "Mirrokni, Vahab"
+  ],
+  "date": "2024/12/31",
+  "updated": "2024/12/31",
+  "abstract": "Over more than a decade there has been an extensive research effort on how to effectively utilize recurrent models and attention. While recurrent models aim to compress the data into a fixed-size memory (called hidden state), attention allows attending to the entire context window, capturing the direct dependencies of all tokens. This more accurate modeling of dependencies, however, comes with a quadratic cost, limiting the model to a fixed-length context. We present a new neural long-term memory module that learns to memorize historical context and helps attention to attend to the current context while utilizing long past information. We show that this neural memory has the advantage of fast parallelizable training while maintaining a fast inference. From a memory perspective, we argue that attention due to its limited context but accurate dependency modeling performs as a short-term memory, while neural memory due to its ability to memorize the data, acts as a long-term, more persistent, memory. Based on these two modules, we introduce a new family of architectures, called Titans, and present three variants to address how one can effectively incorporate memory into this architecture. Our experimental results on language modeling, common-sense reasoning, genomics, and time series tasks show that Titans are more effective than Transformers and recent modern linear recurrent models. They further can effectively scale to larger than 2M context window size with higher accuracy in needle-in-haystack tasks compared to baselines.",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2501.00663",
+  "local_file": "02_检索与长上下文技术基础/2024_Titans_2501.00663.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 3657065,
+  "sha256": "a65e4a7d02784df1a040b487127e6dd09fff4474e5caf94d93263af3d50cfbc2",
+  "pdf_eof": true,
+  "venue_source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/a4ca07aa108036f80cbb5b82285fd4b1-Abstract-Conference.html",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 27,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2501.00663v1"
+  ],
+  "id": "M020",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M020_Titans_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M020_Titans_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

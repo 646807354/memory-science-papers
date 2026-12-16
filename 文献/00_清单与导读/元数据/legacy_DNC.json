@@ -1,0 +1,66 @@
+{
+  "short": "DNC",
+  "title": "Hybrid computing using a neural network with dynamic external memory",
+  "date": "2016",
+  "authors": [
+    "Graves, Alex",
+    "Wayne, Greg",
+    "Reynolds, Malcolm",
+    "Harley, Tim",
+    "Danihelka, Ivo",
+    "Grabska-Barwińska, Agnieszka",
+    "Gómez Colmenarejo, Sergio",
+    "Grefenstette, Edward",
+    "Ramalho, Tiago",
+    "Agapiou, John",
+    "Puigdomènech Badia, Adrià",
+    "Hermann, Karl Moritz",
+    "Zwols, Yori",
+    "Ostrovski, Georg",
+    "Cain, Adam",
+    "King, Helen",
+    "Summerfield, Christopher",
+    "Blunsom, Phil",
+    "Kavukcuoglu, Koray",
+    "Hassabis, Demis"
+  ],
+  "venue": "Nature 2016",
+  "priority": "P1",
+  "note": "可微神经计算机，神经控制器与可读写外部矩阵结合",
+  "source": "https://doi.org/10.1038/nature20101",
+  "pdf_url": "https://ora.ox.ac.uk/objects/uuid:dd8473bd-2d70-424d-881b-86d9c9c66b51/files/m3e245240c75381f2c3b847442dd4fcf1",
+  "category": "01_历史基础与神经记忆",
+  "arxiv": "",
+  "updated": "",
+  "abstract": "",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [],
+  "attempts": [
+    {
+      "url": "https://www.nature.com/articles/nature20101.pdf",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "local_file": "01_历史基础与神经记忆/2016_DNC.pdf",
+  "status": "已下载并通过PDF解析",
+  "venue_source": "https://doi.org/10.1038/nature20101",
+  "citation_metrics": null,
+  "version_note": "牛津大学标注的accepted manuscript；稿内题名为Symbolic Reasoning with Differentiable Neural Computers，正式发表题名见清单；含补充内容",
+  "pages": 64,
+  "bytes": 3584954,
+  "sha256": "57bd3da8945471ce076ba3684ba66af96a879a956e7ea581b732f3477d673415",
+  "pdf_parse": "通过",
+  "pdf_eof": true,
+  "pdf_version_detected": [],
+  "id": "M007",
+  "translations": [
+    {
+      "provider": "doc2x",
+      "path": "翻译/02_doc2x/2016_DNC.pdf_ot_dbdhjbc91nqc73869aj0/2016_DNC_translated.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/02_doc2x/2016_DNC.pdf_ot_dbdhjbc91nqc73869aj0/2016_DNC_translated.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

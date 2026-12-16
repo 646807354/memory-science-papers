@@ -1,0 +1,91 @@
+arXiv:2506.21605v1  [cs.CL]  20 Jun 2025
+MemBench: Towards More Comprehensive Evaluation on the Memory of
+LLM-based Agents
+Haoran Tan1*‡§, Zeyu Zhang1*‡§, Chen Ma1‡§, Xu Chen1†‡§ ,
+Quanyu Dai2†, Zhenhua Dong2
+1Gaoling School of Artificial, Renmin University of China, Beijing, China,
+2Huawei Noah’s Ark Lab
+{tanhaoran1321,zeyuzhang,xu.chen}@ruc.edu.cn, daiquanyu@huawei.com
+Abstract
+Recent works have highlighted the significance
+of memory mechanisms in LLM-based agents,
+which enable them to store observed informa-
+tion and adapt to dynamic environments. How-
+ever, evaluating their memory capabilities still
+remains challenges. Previous evaluations are
+commonly limited by the diversity of memory
+levels and interactive scenarios. They also lack
+comprehensive metrics to reflect the memory
+capabilities from multiple aspects. To address
+these problems, in this paper, we construct a
+more comprehensive dataset and benchmark
+to evaluate the memory capability of LLM-
+based agents. Our dataset incorporates fac-
+tual memory and reflective memory as different
+levels, and proposes participation and observa-
+tion as various interactive scenarios. Based on
+our dataset, we present a benchmark, named
+MemBench, to evaluate the memory capability
+of LLM-based agents from multiple aspects,
+including their effectiveness, efficiency, and
+capacity. To benefit the research community,
+we release our dataset and project at https:
+//github.com/import-myself/Membench.
+1 Introduction
+In recent years, large language models (LLMs)
+have demonstrated remarkable capabilities in pro-
+cessing natural languages and performing complex
+tasks across various domains (Zhao et al., 2023;
+Wu et al., 2024b). However, vanilla LLMs typi-
+cally operate in static scenarios, without interact-
+ing with external environments, thereby limiting
+their potential advancement toward artificial gen-
+eral intelligence (AGI). To address this limitation,
+many recent works propose LLM-based agents
+*Co-first authors.
+†Corresponding authors.
+‡Beijing Key Laboratory of Research on Large Models
+and Intelligent Governance
+§Engineering Research Center of Next-Generation Intelli-
+gent Search and Recommendation, MOE
+with extra modules besides the foundation mod-
+els, enabling them to interact with environments
+with autonomous learning and dynamic adapta-
+tion (Wang et al., 2024a; Xi et al., 2025). Among
+them, the memory module serves as an essential
+foundation for saving critical information and ac-
+cumulating experiences. It empowers LLM-based
+agents to better meet the demands of dynamic tasks,
+as well as evolve within their environments contin-
+uously (Zhang et al., 2024a).
+Some previous studies evaluate the memory
+capability of LLM-based agents in a subjective
+way, which adopts human evaluators or LLMs to
+score the memory process (Zhong et al., 2024).
+Other studies focus on the evaluation in an indi-
+rect way (Packer et al., 2023). They measure the
+task performances of agents conditional on dif-
+ferent memory mechanisms, where a better mem-
+ory mechanism generally leads to better perfor-
+mances. Recently, some studies introduce long-
+term dialogue datasets, which can be used to eval-
+uate the long-term memory capabilities of LLM-
+based agents objectively (Wu et al., 2024a).
+However, previous works have some limitations
+on evaluating the memory capability of LLM-based
+agents. First of all, most of them provide insuffi-
+cient evaluation of the different levels of memory
+capabilities, which primarily focus on factual mem-
+ory while neglecting reflective memory. Here, we
+define the factual memory as a low-level type of
+memory that involves information that is explic-
+itly provided. In contrast, the reflective memory
+stands a higher level, which is not explicitly stated
+but can be implicitly reflected. For example, a
+user’s taste preferences represent reflective mem-
+ory, while their preference for specific dishes is
+factual memory. Second, most of them are limited
+to participation scenarios, where the agent interacts
+with the user from a first-person perspective. How-
+ever, in the agent’s daily usage, there are also ob-
+servation scenarios, where the agent observes and

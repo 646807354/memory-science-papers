@@ -1,0 +1,87 @@
+{
+  "category": "06_学习式记忆管理",
+  "arxiv": "2506.15841",
+  "short": "MEM1",
+  "venue": "ICLR 2026",
+  "note": "强化学习联合优化紧凑记忆与长期推理",
+  "priority": "P0",
+  "source": "https://arxiv.org/abs/2506.15841",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon Agents"
+    ],
+    "citation_author": [
+      "Zhou, Zijian",
+      "Qu, Ao",
+      "Wu, Zhaoxuan",
+      "Kim, Sunghwan",
+      "Prakash, Alok",
+      "Rus, Daniela",
+      "Zhao, Jinhua",
+      "Low, Bryan Kian Hsiang",
+      "Liang, Paul Pu"
+    ],
+    "citation_date": [
+      "2025/06/18"
+    ],
+    "citation_online_date": [
+      "2025/07/17"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2506.15841"
+    ],
+    "citation_arxiv_id": [
+      "2506.15841"
+    ],
+    "citation_abstract": [
+      "Modern language agents must operate over long-horizon, multi-turn interactions, where they retrieve external information, adapt to observations, and answer interdependent queries. Yet, most LLM systems rely on full-context prompting, appending all past turns regardless of their relevance. This leads to unbounded memory growth, increased computational costs, and degraded reasoning performance on out-of-distribution input lengths. We introduce MEM1, an end-to-end reinforcement learning framework that enables agents to operate with constant memory across long multi-turn tasks. At each turn, MEM1 updates a compact shared internal state that jointly supports memory consolidation and reasoning. This state integrates prior memory with new observations from the environment while strategically discarding irrelevant or redundant information. To support training in more realistic and compositional settings, we propose a simple yet effective and scalable approach to constructing multi-turn environments by composing existing datasets into arbitrarily complex task sequences. Experiments across three domains, including internal retrieval QA, open-domain web QA, and multi-turn web shopping, show that MEM1-7B improves performance by 3.5x while reducing memory usage by 3.7x compared to Qwen2.5-14B-Instruct on a 16-objective multi-hop QA task, and generalizes beyond the training horizon. Our results demonstrate the promise of reasoning-driven memory consolidation as a scalable alternative to existing solutions for training long-horizon interactive agents, where both efficiency and performance are optimized."
+    ]
+  },
+  "title": "MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon Agents",
+  "authors": [
+    "Zhou, Zijian",
+    "Qu, Ao",
+    "Wu, Zhaoxuan",
+    "Kim, Sunghwan",
+    "Prakash, Alok",
+    "Rus, Daniela",
+    "Zhao, Jinhua",
+    "Low, Bryan Kian Hsiang",
+    "Liang, Paul Pu"
+  ],
+  "date": "2025/06/18",
+  "updated": "2025/07/17",
+  "abstract": "Modern language agents must operate over long-horizon, multi-turn interactions, where they retrieve external information, adapt to observations, and answer interdependent queries. Yet, most LLM systems rely on full-context prompting, appending all past turns regardless of their relevance. This leads to unbounded memory growth, increased computational costs, and degraded reasoning performance on out-of-distribution input lengths. We introduce MEM1, an end-to-end reinforcement learning framework that enables agents to operate with constant memory across long multi-turn tasks. At each turn, MEM1 updates a compact shared internal state that jointly supports memory consolidation and reasoning. This state integrates prior memory with new observations from the environment while strategically discarding irrelevant or redundant information. To support training in more realistic and compositional settings, we propose a simple yet effective and scalable approach to constructing multi-turn environments by composing existing datasets into arbitrarily complex task sequences. Experiments across three domains, including internal retrieval QA, open-domain web QA, and multi-turn web shopping, show that MEM1-7B improves performance by 3.5x while reducing memory usage by 3.7x compared to Qwen2.5-14B-Instruct on a 16-objective multi-hop QA task, and generalizes beyond the training horizon. Our results demonstrate the promise of reasoning-driven memory consolidation as a scalable alternative to existing solutions for training long-horizon interactive agents, where both efficiency and performance are optimized.",
+  "comments": [],
+  "journal_ref": [
+    "Revised-June18-2025"
+  ],
+  "versions": [
+    "1",
+    "2"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2506.15841",
+  "local_file": "06_学习式记忆管理/2025_MEM1_2506.15841.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 4492356,
+  "sha256": "9fd4873473d5721d3e3622021188ceca4021f614a60bfc38351ad4a05929168f",
+  "pdf_eof": true,
+  "venue_source": "https://github.com/MIT-MI/MEM1",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 23,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2506.15841v2"
+  ],
+  "id": "M044",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M044_MEM1_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M044_MEM1_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

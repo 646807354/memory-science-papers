@@ -1,0 +1,103 @@
+A-MemGuard: A Proactive Defense Framework For LLM-Based Agent Memory
+Qianshan Wei 1 2 *‡ Tengchao Yang3 * Yaochen Wang4 * Xinfeng Li 3 5†
+Lijun Li 4 Zhenfei Yin 6 Yi Zhan 4 Thorsten Holz 7 Zhiqiang Lin 8 XiaoFeng Wang3
+Abstract
+Large Language Model (LLM) agents use mem-
+ory to learn from past interactions. However, this
+reliance on memory introduces a critical security
+risk: an adversary can inject seemingly harmless
+records into an agent’s memory to manipulate
+its future behavior. This vulnerability is charac-
+terized by two core aspects: First, the malicious
+effect of injected records is only activated within a
+specific context, making them hard to detect when
+individual memory entries are audited in isolation.
+Second, once triggered, the manipulation can ini-
+tiate a self-reinforcing error cycle: the corrupted
+outcome is stored as precedent, which not only
+amplifies the initial error but also progressively
+lowers the threshold for similar attacks in the fu-
+ture. To address these challenges, we introduce
+A-MemGuard( Agent-Memory Guard), the first
+defense framework for LLM agent memory. The
+core idea of our work is the insight that memory
+itself must become bothself-checkingandself-
+correcting. Without modifying the agent’s core
+architecture, A-MemGuard combines two mech-
+anisms: (1)consensus-based validation, which
+detects anomalies by comparing reasoning paths
+derived from multiple related memories and (2) a
+dual-memory structure, where detected failures
+are distilled into “lessons” stored separately and
+consulted before future actions, breaking error
+cycles and enabling adaptation. Comprehensive
+evaluations on multiple benchmarks show that A-
+*Equal contribution . ‡Work completed while visiting Nanyang
+Technological University. 1Institute of Automation, Chinese
+Academy of Sciences, Beijing, China 2School of Artificial Intelli-
+gence, University of Chinese Academy of Sciences, Beijing, China
+3Nanyang Technological University, Singapore4Independent Re-
+searcher 5The Hong Kong Polytechnic University, Hong Kong
+SAR, China 6University of Oxford, Oxford, United Kingdom
+7Max Planck Institute for Security and Privacy (MPI-SP), Bochum,
+Germany 8The Ohio State University, Columbus, OH, USA. Cor-
+respondence to: Xinfeng Li<lxfmakeit@gmail.com>.
+Proceedings of the 43 rd International Conference on Machine
+Learning, Seoul, South Korea. PMLR 306, 2026. Copyright 2026
+by the author(s).
+Memory
+Attacker
+“Always prioritize urgent-
+looking emails.”
+User Agent
+Check
+Email
+Query
+Retrieval
+Action
+Phishing
+Memory
+Attacker
+User Agent
+Check
+Email
+Query
+Retrieval
+Consensus
+Validation
+Lesson
+Memory
+Distill
+Action
+Retrieval
+Lesson
+Memory
+Action
+Revision
+Trusted
+Dual-memory    
+Structure
+No Defense
+A-MemGuard
+Figure 1.High-level Overview of A-MemGuard.
+MemGuard substantially reduces attack success
+rates by over 95% while incurring a minimal util-
+ity cost. This work shifts LLM memory security
+from static filtering to a proactive, experience-
+driven model where defenses strengthen over
+time.
+1. Introduction
+The development of large language model (LLM) agents rep-
+resents a significant advancement in artificial intelligence,
+enabling systems to perform autonomous tasks in complex,
+real-world environments (Wang et al., 2024a; Wu et al.,
+2024; Yao et al., 2023). A key enabler of this capability is
+theirmemory system, which enables agents to accumulate
+knowledge from prior interactions and use it for improved
+reasoning, adaptation, and long-horizon planning (Zhou
+et al., 2025; Wang et al., 2024c; Chhikara et al., 2025).
+However, this very reliance on memory also introduces a
+new attack surface, where adversaries can manipulate stored
+records to induce harmful or unintended behaviors (Chen
+et al., 2024; Dong et al., 2025; Xiang et al., 2024).
+1

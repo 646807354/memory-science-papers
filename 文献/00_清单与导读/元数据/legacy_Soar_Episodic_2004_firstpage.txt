@@ -1,0 +1,95 @@
+A Cognitive Model of Episodic Memory Integrated  
+With a General Cognitive Architecture 
+ 
+Andrew Nuxoll (anuxoll@umich.edu) 
+University of Michigan, 1101 Beal Ave. 
+Ann Arbor MI 48109-2110 USA 
+ 
+John E. Laird (laird@umich.edu) 
+University of Michigan, 1101 Beal Ave. 
+Ann Arbor MI 48109-2110 USA 
+ 
+ 
+ 
+Abstract 
+Episodic memory provides a mechanism for accessing past 
+experiences and has been relatively ignored in comp utational 
+models of cognition. In this paper, we present a fr amework 
+for describing the functional stages for computatio nal models 
+of episodic memory: encoding, storage, retrieval an d use of 
+the retrieved memories. We present two implementati ons of a 
+computational model of episodic memory in Soar. We 
+demonstrate all four stages of the model for a simp le 
+interactive task. 
+Introduction  
+Episodic memory, as described by Tulving (1983, 200 2), 
+captures a history of what happens to an entity. In  contrast 
+to semantic learning, episodic learning remembers e vents 
+and history that are embedded in experience, while semantic 
+learning attempts to extract out facts from their e xperiential 
+context. Thus a memory of looking out over the gran d 
+canyon during your last family vacation is an episo dic 
+memory; however, if someone asks what state the Gra nd 
+Canyon is in, we would typically use semantic memor y to 
+answer (unless the answer relies on the recall of a  specific 
+episode where someone is telling you where the Gran d 
+Canyon is). 
+In humans, episodic memory has several characterist ics 
+that define it and may have an impact on its implem entation. 
+Below are some of the most distinguishing aspects o f 
+episodic learning: 
+1.  Architectural: The mechanism is used for all tasks and 
+does not compete with knowledge-based reasoning.  
+Reasoning can impact episodic memory by affecting 
+the determination of what is stored such as through  
+deliberate rehearsal. 
+2.  Automatic: Memories are created without a deliberat e 
+decision. 
+3.  Autonoetic: A retrieved memory is distinguished fro m 
+current sensing. 
+4.  Autobiographical: The rememberer remembers the 
+episode from his or her own perspective. 
+5.  Variable Duration: The time period spanned by a 
+memory is not fixed. 
+6.  Temporally Indexed: The rememberer has a sense of 
+the time when the episode occurred. 
+ 
+The obvious value of episodic learning is that it g ives an 
+entity a personal history. The recorded history can  later be 
+recalled to answer questions about the past, to aid  in 
+decision making through predicting the outcome of p ossible 
+courses of action, possibly by creating an internal  model of 
+the entity and its environment, or to help keep tra ck of 
+progress on long-term goals. The history can also b e used 
+for deliberate reflection about past events that ca n improve 
+behavior through other types of learning, such as 
+reinforcement learning (such as the classic “I can’ t believe I 
+was so stupid! I’ll never do that again.”). The mov ie 
+Memento  (Nolan 2001) gives a taste for how crippled 
+humans would be without it.  
+There are many challenges in creating computational  
+episodic memory, but the one that stands out is the  design of 
+the episodic memory storage and retrieval system. B y its 
+very nature, the possible cues for retrieving an ep isode are 
+not known when it is stored – will your memory of d ancing 
+at your high school prom be useful for remembering the 
+name of your date, your favorite song that was play ing in 
+the background, or how uncomfortable you felt in th at pair 
+of shoes? A further challenge is that, the number o f 
+memories continually increases as new episodes are stored 
+without significantly degrading the time it takes t o retrieve 
+specific memories. 
+The goal of our research is to explore models of ep isodic 
+learning that are useful both for creating AI entit ies and for 
+modeling human behavior. From the AI side, current agents 
+have no general automatic mechanisms for rememberin g 
+and accessing their past. From the cognitive modeli ng side, 
+current models are restricted to single tasks where  prior 
+behavior is either forgotten or must be deliberatel y 
+remembered. Although in the future it may be worthw hile to 
+deviate from some of the details of human episodic learning 
+when building artificial systems, there is such a d earth of 
+understanding of both human and artificial episodic  
+learning, it is worthwhile to use whatever sources of 
+knowledge and research available to advance our 
+understanding of both. 

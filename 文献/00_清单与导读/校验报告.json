@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-20",
+  "records": 81,
+  "unique_pdf_hashes": 81,
+  "parsed_pdfs": 81,
+  "manual_downloads": 0,
+  "supplemented_records": 13,
+  "original_report_references_covered": "25/25",
+  "broken_local_html_links": [],
+  "bibtex_entries": 81,
+  "ris_entries": 81,
+  "total_bytes": 311140623,
+  "note": "81篇PDF结构和头尾完整性通过；既有编号保持稳定，未逐页精读或复现全部实验"
+}

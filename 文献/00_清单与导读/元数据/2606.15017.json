@@ -1,0 +1,83 @@
+{
+  "category": "09_2026近期前沿",
+  "arxiv": "2606.15017",
+  "short": "Token_Budget_Memory_Study",
+  "venue": "arXiv 2026（正式发表未核实）",
+  "note": "等token预算下检验记忆收益",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2606.15017",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Are Online Skill and Memory Modules Always Worth Their Tokens? A Budget-Constrained Study of Web Agents"
+    ],
+    "citation_author": [
+      "Hajimiri, Sina",
+      "Aminbeidokhti, Masih",
+      "Dolz, Jose",
+      "Ayed, Ismail Ben",
+      "Laradji, Issam H.",
+      "Gella, Spandana",
+      "Gontier, Nicolas"
+    ],
+    "citation_date": [
+      "2026/06/12"
+    ],
+    "citation_online_date": [
+      "2026/08/30"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2606.15017"
+    ],
+    "citation_arxiv_id": [
+      "2606.15017"
+    ],
+    "citation_abstract": [
+      "Online web agents often augment a base actor with memory, workflow, or skill modules. These modules can improve performance, but they also consume test-time tokens, a cost rarely reported alongside the actor's inference cost. We study online augmentation, where this overhead is paid on every task, and re-evaluate its benefits under a fixed total inference budget. We compare AWM, ASI, and ReasoningBank with a token-matched vanilla baseline that uses the same budget for additional actor steps. Across four WebArena domains and three models, Gemini 3 Flash, GPT-5.4-mini, and Qwen 3.6-27B, the vanilla baseline matches or surpasses all three augmentation methods in aggregate success rate while often using fewer total tokens. We observe a similar trend on WorkArena-L1 with Qwen 3.6-27B, indicating that the effect extends to enterprise knowledge-work tasks. Our results suggest that skills and workflow memory can be useful in specific domains, but their apparent gains often vanish against a budget-matched actor. We further show that run-to-run variance materially affects outcomes and should be reported as a core evaluation criterion for online web agents."
+    ]
+  },
+  "title": "Are Online Skill and Memory Modules Always Worth Their Tokens? A Budget-Constrained Study of Web Agents",
+  "authors": [
+    "Hajimiri, Sina",
+    "Aminbeidokhti, Masih",
+    "Dolz, Jose",
+    "Ayed, Ismail Ben",
+    "Laradji, Issam H.",
+    "Gella, Spandana",
+    "Gontier, Nicolas"
+  ],
+  "date": "2026/06/12",
+  "updated": "2026/08/30",
+  "abstract": "Online web agents often augment a base actor with memory, workflow, or skill modules. These modules can improve performance, but they also consume test-time tokens, a cost rarely reported alongside the actor's inference cost. We study online augmentation, where this overhead is paid on every task, and re-evaluate its benefits under a fixed total inference budget. We compare AWM, ASI, and ReasoningBank with a token-matched vanilla baseline that uses the same budget for additional actor steps. Across four WebArena domains and three models, Gemini 3 Flash, GPT-5.4-mini, and Qwen 3.6-27B, the vanilla baseline matches or surpasses all three augmentation methods in aggregate success rate while often using fewer total tokens. We observe a similar trend on WorkArena-L1 with Qwen 3.6-27B, indicating that the effect extends to enterprise knowledge-work tasks. Our results suggest that skills and workflow memory can be useful in specific domains, but their apparent gains often vanish against a budget-matched actor. We further show that run-to-run variance materially affects outcomes and should be reported as a core evaluation criterion for online web agents.",
+  "comments": [
+    "Accepted to EMNLP 2026"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2606.15017",
+  "local_file": "09_2026近期前沿/2026_Token_Budget_Memory_Study_2606.15017.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 604520,
+  "sha256": "08dcb6d1288b43e5622ec2cdbbe79708424b3af339b03f6d1e92ffdfd91a2d1d",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2606.15017",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 22,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2606.15017v2"
+  ],
+  "id": "M059",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M059_Token_Budget_Memory_Study_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M059_Token_Budget_Memory_Study_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

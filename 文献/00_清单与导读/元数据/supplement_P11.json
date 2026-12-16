@@ -1,0 +1,137 @@
+{
+  "arxiv": "2509.24704",
+  "short": "MemGen",
+  "category": "06_学习式记忆管理",
+  "title": "MemGen: Weaving Generative Latent Memory for Self-Evolving Agents",
+  "authors": [
+    "Zhang, Guibin",
+    "Fu, Muxin",
+    "Yan, Shuicheng"
+  ],
+  "date": "2025/09/29",
+  "updated": "2025/10/12",
+  "venue": "ICLR 2026",
+  "venue_source": "https://openreview.net/pdf/5502f3ee13172b87f448fa27ffdf174d66216628.pdf",
+  "source": "https://arxiv.org/abs/2509.24704",
+  "pdf_url": "https://arxiv.org/pdf/2509.24704",
+  "local_file": "06_学习式记忆管理/2025_MemGen_2509.24704.pdf",
+  "priority": "P1",
+  "note": "Trigger决定调用时机，Weaver生成潜在记忆并与推理交织",
+  "abstract": "Agent memory shapes how Large Language Model (LLM)-powered agents, akin to the human brain, progressively refine themselves through environment interactions. Existing paradigms remain constrained: parametric memory forcibly adjusts model parameters, and retrieval-based memory externalizes experience into structured databases, yet neither captures the fluid interweaving of reasoning and memory that underlies human cognition. To address this gap, we propose MemGen, a dynamic generative memory framework that equips agents with a human-esque cognitive faculty. It consists of a \\textit{memory trigger}, which monitors the agent's reasoning state to decide explicit memory invocation, and a \\textit{memory weaver}, which takes the agent's current state as stimulus to construct a latent token sequence as machine-native memory to enrich its reasoning. In this way, MemGen enables agents to recall and augment latent memory throughout reasoning, producing a tightly interwoven cycle of memory and cognition. Extensive experiments across eight benchmarks show that MemGen surpasses leading external memory systems such as ExpeL and AWM by up to $38.22\\%$, exceeds GRPO by up to $13.44\\%$, and exhibits strong cross-domain generalization ability. More importantly, we find that without explicit supervision, MemGen spontaneously evolves distinct human-like memory faculties, including planning memory, procedural memory, and working memory, suggesting an emergent trajectory toward more naturalistic forms of machine cognition.",
+  "metadata": {
+    "viewport": [
+      "width=device-width, initial-scale=1"
+    ],
+    "msapplication-TileColor": [
+      "#da532c"
+    ],
+    "theme-color": [
+      "#ffffff"
+    ],
+    "description": [
+      "Abstract page for arXiv paper 2509.24704: MemGen: Weaving Generative Latent Memory for Self-Evolving Agents"
+    ],
+    "og:type": [
+      "website"
+    ],
+    "og:site_name": [
+      "arXiv.org"
+    ],
+    "og:title": [
+      "MemGen: Weaving Generative Latent Memory for Self-Evolving Agents"
+    ],
+    "og:url": [
+      "https://arxiv.org/abs/2509.24704v2"
+    ],
+    "og:image": [
+      "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    ],
+    "og:image:secure_url": [
+      "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    ],
+    "og:image:width": [
+      "1200"
+    ],
+    "og:image:height": [
+      "700"
+    ],
+    "og:image:alt": [
+      "arXiv logo"
+    ],
+    "og:description": [
+      "Agent memory shapes how Large Language Model (LLM)-powered agents, akin to the human brain, progressively refine themselves through environment interactions. Existing paradigms remain constrained: parametric memory forcibly adjusts model parameters, and retrieval-based memory externalizes experience into structured databases, yet neither captures the fluid interweaving of reasoning and memory that underlies human cognition. To address this gap, we propose MemGen, a dynamic generative memory framework that equips agents with a human-esque cognitive faculty. It consists of a \\textit{memory trigger}, which monitors the agent's reasoning state to decide explicit memory invocation, and a \\textit{memory weaver}, which takes the agent's current state as stimulus to construct a latent token sequence as machine-native memory to enrich its reasoning. In this way, MemGen enables agents to recall and augment latent memory throughout reasoning, producing a tightly interwoven cycle of memory and cognition. Extensive experiments across eight benchmarks show that MemGen surpasses leading external memory systems such as ExpeL and AWM by up to $38.22\\%$, exceeds GRPO by up to $13.44\\%$, and exhibits strong cross-domain generalization ability. More importantly, we find that without explicit supervision, MemGen spontaneously evolves distinct human-like memory faculties, including planning memory, procedural memory, and working memory, suggesting an emergent trajectory toward more naturalistic forms of machine cognition."
+    ],
+    "twitter:site": [
+      "@arxiv"
+    ],
+    "twitter:card": [
+      "summary"
+    ],
+    "twitter:title": [
+      "MemGen: Weaving Generative Latent Memory for Self-Evolving Agents"
+    ],
+    "twitter:description": [
+      "Agent memory shapes how Large Language Model (LLM)-powered agents, akin to the human brain, progressively refine themselves through environment interactions. Existing paradigms remain constrained:..."
+    ],
+    "twitter:image": [
+      "https://static.arxiv.org/icons/twitter/arxiv-logo-twitter-square.png"
+    ],
+    "twitter:image:alt": [
+      "arXiv logo"
+    ],
+    "citation_title": [
+      "MemGen: Weaving Generative Latent Memory for Self-Evolving Agents"
+    ],
+    "citation_author": [
+      "Zhang, Guibin",
+      "Fu, Muxin",
+      "Yan, Shuicheng"
+    ],
+    "citation_date": [
+      "2025/09/29"
+    ],
+    "citation_online_date": [
+      "2025/10/12"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2509.24704"
+    ],
+    "citation_arxiv_id": [
+      "2509.24704"
+    ],
+    "citation_abstract": [
+      "Agent memory shapes how Large Language Model (LLM)-powered agents, akin to the human brain, progressively refine themselves through environment interactions. Existing paradigms remain constrained: parametric memory forcibly adjusts model parameters, and retrieval-based memory externalizes experience into structured databases, yet neither captures the fluid interweaving of reasoning and memory that underlies human cognition. To address this gap, we propose MemGen, a dynamic generative memory framework that equips agents with a human-esque cognitive faculty. It consists of a \\textit{memory trigger}, which monitors the agent's reasoning state to decide explicit memory invocation, and a \\textit{memory weaver}, which takes the agent's current state as stimulus to construct a latent token sequence as machine-native memory to enrich its reasoning. In this way, MemGen enables agents to recall and augment latent memory throughout reasoning, producing a tightly interwoven cycle of memory and cognition. Extensive experiments across eight benchmarks show that MemGen surpasses leading external memory systems such as ExpeL and AWM by up to $38.22\\%$, exceeds GRPO by up to $13.44\\%$, and exhibits strong cross-domain generalization ability. More importantly, we find that without explicit supervision, MemGen spontaneously evolves distinct human-like memory faculties, including planning memory, procedural memory, and working memory, suggesting an emergent trajectory toward more naturalistic forms of machine cognition."
+    ]
+  },
+  "attempts": [
+    {
+      "url": "https://arxiv.org/abs/2509.24704",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "url": "https://arxiv.org/pdf/2509.24704",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "original_report_key": "P11",
+  "source_type": "arxiv",
+  "date_kind": "首次公开日期",
+  "version_note": "arXiv作者公开版本；ICLR 2026发表另有OpenReview正式PDF确认",
+  "citation_metrics": null,
+  "status": "已下载并通过PDF解析",
+  "bytes": 10743928,
+  "sha256": "f4565d36adbf927d4aff8bd025606af23c94c16cbc61c1fa4730650ddc1d977e",
+  "comments": [],
+  "metadata_date": "2025/09/29",
+  "pages": 30,
+  "pdf_parse": "通过",
+  "pdf_eof": true,
+  "pdf_version_detected": [
+    "2509.24704v2"
+  ],
+  "id": "M073",
+  "translations": [],
+  "translation_status": "待导出译文PDF"
+}

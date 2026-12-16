@@ -1,0 +1,89 @@
+{
+  "category": "03_LLM智能体早期代表作",
+  "arxiv": "2304.13343",
+  "short": "Self_Controlled_Memory",
+  "venue": "arXiv 2023（正式发表未核实）",
+  "note": "控制器决定何时和如何调用记忆流",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2304.13343",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "SCM: Enhancing Large Language Model with Self-Controlled Memory Framework"
+    ],
+    "citation_author": [
+      "Wang, Bing",
+      "Liang, Xinnian",
+      "Yang, Jian",
+      "Huang, Hui",
+      "Wu, Shuangzhi",
+      "Wu, Peihao",
+      "Lu, Lu",
+      "Ma, Zejun",
+      "Li, Zhoujun"
+    ],
+    "citation_date": [
+      "2023/04/26"
+    ],
+    "citation_online_date": [
+      "2025/03/18"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2304.13343"
+    ],
+    "citation_arxiv_id": [
+      "2304.13343"
+    ],
+    "citation_abstract": [
+      "Large Language Models (LLMs) are constrained by their inability to process lengthy inputs, resulting in the loss of critical historical information. To address this limitation, in this paper, we propose the Self-Controlled Memory (SCM) framework to enhance the ability of LLMs to maintain long-term memory and recall relevant information. Our SCM framework comprises three key components: an LLM-based agent serving as the backbone of the framework, a memory stream storing agent memories, and a memory controller updating memories and determining when and how to utilize memories from memory stream. Additionally, the proposed SCM is able to process ultra-long texts without any modification or fine-tuning, which can integrate with any instruction following LLMs in a plug-and-play paradigm. Furthermore, we annotate a dataset to evaluate the effectiveness of SCM for handling lengthy inputs. The annotated dataset covers three tasks: long-term dialogues, book summarization, and meeting summarization. Experimental results demonstrate that our method achieves better retrieval recall and generates more informative responses compared to competitive baselines in long-term dialogues. (https://github.com/wbbeyourself/SCM4LLMs)"
+    ]
+  },
+  "title": "SCM: Enhancing Large Language Model with Self-Controlled Memory Framework",
+  "authors": [
+    "Wang, Bing",
+    "Liang, Xinnian",
+    "Yang, Jian",
+    "Huang, Hui",
+    "Wu, Shuangzhi",
+    "Wu, Peihao",
+    "Lu, Lu",
+    "Ma, Zejun",
+    "Li, Zhoujun"
+  ],
+  "date": "2023/04/26",
+  "updated": "2025/03/18",
+  "abstract": "Large Language Models (LLMs) are constrained by their inability to process lengthy inputs, resulting in the loss of critical historical information. To address this limitation, in this paper, we propose the Self-Controlled Memory (SCM) framework to enhance the ability of LLMs to maintain long-term memory and recall relevant information. Our SCM framework comprises three key components: an LLM-based agent serving as the backbone of the framework, a memory stream storing agent memories, and a memory controller updating memories and determining when and how to utilize memories from memory stream. Additionally, the proposed SCM is able to process ultra-long texts without any modification or fine-tuning, which can integrate with any instruction following LLMs in a plug-and-play paradigm. Furthermore, we annotate a dataset to evaluate the effectiveness of SCM for handling lengthy inputs. The annotated dataset covers three tasks: long-term dialogues, book summarization, and meeting summarization. Experimental results demonstrate that our method achieves better retrieval recall and generates more informative responses compared to competitive baselines in long-term dialogues. (https://github.com/wbbeyourself/SCM4LLMs)",
+  "comments": [
+    "Accepted by DASFAA 2025 main conference"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2304.13343",
+  "local_file": "03_LLM智能体早期代表作/2023_Self_Controlled_Memory_2304.13343.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 4297152,
+  "sha256": "e151fa1fab6e00b64b9b5a873b89482f25917c888f2d2d0d418e76816ff5d0cc",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2304.13343",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 16,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2304.13343v4"
+  ],
+  "id": "M024",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M024_Self_Controlled_Memory_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M024_Self_Controlled_Memory_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

@@ -1,0 +1,80 @@
+{
+  "category": "02_检索与长上下文技术基础",
+  "arxiv": "2306.07174",
+  "short": "LongMem",
+  "venue": "NeurIPS 2023",
+  "note": "解耦记忆编码器与读取器",
+  "priority": "P2",
+  "source": "https://arxiv.org/abs/2306.07174",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "Augmenting Language Models with Long-Term Memory"
+    ],
+    "citation_author": [
+      "Wang, Weizhi",
+      "Dong, Li",
+      "Cheng, Hao",
+      "Liu, Xiaodong",
+      "Yan, Xifeng",
+      "Gao, Jianfeng",
+      "Wei, Furu"
+    ],
+    "citation_date": [
+      "2023/06/12"
+    ],
+    "citation_online_date": [
+      "2023/06/12"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2306.07174"
+    ],
+    "citation_arxiv_id": [
+      "2306.07174"
+    ],
+    "citation_abstract": [
+      "Existing large language models (LLMs) can only afford fix-sized inputs due to the input length limit, preventing them from utilizing rich long-context information from past inputs. To address this, we propose a framework, Language Models Augmented with Long-Term Memory (LongMem), which enables LLMs to memorize long history. We design a novel decoupled network architecture with the original backbone LLM frozen as a memory encoder and an adaptive residual side-network as a memory retriever and reader. Such a decoupled memory design can easily cache and update long-term past contexts for memory retrieval without suffering from memory staleness. Enhanced with memory-augmented adaptation training, LongMem can thus memorize long past context and use long-term memory for language modeling. The proposed memory retrieval module can handle unlimited-length context in its memory bank to benefit various downstream tasks. Typically, LongMem can enlarge the long-form memory to 65k tokens and thus cache many-shot extra demonstration examples as long-form memory for in-context learning. Experiments show that our method outperforms strong long-context models on ChapterBreak, a challenging long-context modeling benchmark, and achieves remarkable improvements on memory-augmented in-context learning over LLMs. The results demonstrate that the proposed method is effective in helping language models to memorize and utilize long-form contents. Our code is open-sourced at https://aka.ms/LongMem."
+    ]
+  },
+  "title": "Augmenting Language Models with Long-Term Memory",
+  "authors": [
+    "Wang, Weizhi",
+    "Dong, Li",
+    "Cheng, Hao",
+    "Liu, Xiaodong",
+    "Yan, Xifeng",
+    "Gao, Jianfeng",
+    "Wei, Furu"
+  ],
+  "date": "2023/06/12",
+  "updated": "2023/06/12",
+  "abstract": "Existing large language models (LLMs) can only afford fix-sized inputs due to the input length limit, preventing them from utilizing rich long-context information from past inputs. To address this, we propose a framework, Language Models Augmented with Long-Term Memory (LongMem), which enables LLMs to memorize long history. We design a novel decoupled network architecture with the original backbone LLM frozen as a memory encoder and an adaptive residual side-network as a memory retriever and reader. Such a decoupled memory design can easily cache and update long-term past contexts for memory retrieval without suffering from memory staleness. Enhanced with memory-augmented adaptation training, LongMem can thus memorize long past context and use long-term memory for language modeling. The proposed memory retrieval module can handle unlimited-length context in its memory bank to benefit various downstream tasks. Typically, LongMem can enlarge the long-form memory to 65k tokens and thus cache many-shot extra demonstration examples as long-form memory for in-context learning. Experiments show that our method outperforms strong long-context models on ChapterBreak, a challenging long-context modeling benchmark, and achieves remarkable improvements on memory-augmented in-context learning over LLMs. The results demonstrate that the proposed method is effective in helping language models to memorize and utilize long-form contents. Our code is open-sourced at https://aka.ms/LongMem.",
+  "comments": [],
+  "journal_ref": [],
+  "versions": [
+    "1"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2306.07174",
+  "local_file": "02_检索与长上下文技术基础/2023_LongMem_2306.07174.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 682858,
+  "sha256": "6036d59b87763ef304b2bef4e6bc1ee295abf83604b88fd5b854d46ba2ca4f61",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2306.07174",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 14,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2306.07174v1"
+  ],
+  "id": "M015",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M015_LongMem_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M015_LongMem_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

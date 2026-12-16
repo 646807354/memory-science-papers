@@ -1,0 +1,76 @@
+Seeing, Maintaining, and Learning:
+The Evolution of Multimodal Agent Memory
+Minghao Guo1,*,§ Qingyue Jiao2,*,§ Xiujin Liu3,* Jianhong Pang4,* Ruimeng Yang4,* Naihao Xu2,‡
+Liwei Che1,‡ Haochen Xue5,‡ Ziqi Wang1,‡ Xinying Cai1,‡ Jiaxuan Luo6,‡ Jiaxin Deng7,‡ Xuesong Ye9,‡
+Jintao Qu11,‡ Wenyao Gao10,‡ Jingwen Gu8,‡ Chenyang Zhao12 Shichun Liu4 Guibin Zhang13
+Zefang Liu14 Siyin Wang4 Wujiang Xu15 Danrui Li1 Zeru Shi1 Woongyeong Yeo18 Shuang Liu16
+Wei-Chieh Huang17 Weizhi Zhang17 Tianyu Yang2 Kangsan Kim18 Yebowen Hu19 Bowen Wen20
+Bowen Jiang21 Haohao Su22 Ming Yin23 Sheldon Yu8 Mian Zhang24 Yuyan Chen25,26 Hanrong Zhang17
+Kai Mei15 Zihao Zhang15 Mingyu Jin1 Xi Zhu1 Hengyi Wang1 Tianxin Wei34 Linyong Nan19
+Zhenwen Liang2 Zhendong Chu29 Ziqi Huang30 Yongye Su31 Sixun Dong28 Shujian Liu19 Kaiqu Liang27
+Jiaojiao Han15 Zhaoye Fei4 Kun Wang30 Shihan Dou4 Zhichun Guo32 Xingjian Diao33 Zeqi Gu37
+Heng Wang34 Tao Feng34 Cheng Qian34 Hamid Palangi35 Silei Xu19 Xi Yun19 Yi Zhu36 Shilong Liu27
+Qingsong Wen29 Sung Ju Hwang18 Zuxuan Wu4 Yu-Gang Jiang4 Yiyu Shi2 Dimitris N. Metaxas1
+Jiaxuan You34 Julian McAuley8 Mengdi Wang27 Jiawei Han34 Philip S. Yu17 Ziyi Ye4,†,§
+1
+ Rutgers 2
+ Notre Dame 3
+ Michigan 4
+ Fudan 5
+ MBZUAI 6
+ JHU 7
+ Peer AI 8
+ UC San Diego
+9
+ Georgia Tech 10
+ SemiAnalysis 11
+ USC 12
+ LMSYS Org 13
+ NUS 14
+ Capital One 15Independent Researcher
+16
+ CMU 17
+ UIC 18
+ KAIST 19
+ Zoom 20
+ NVIDIA 21
+ Penn 22
+ MSU 23
+ Duke 24
+ UT Dallas
+25
+ Cornell 26
+ ModelsLive 27
+ Princeton 28
+ UCF 29
+ Squirrel AI 30
+ NTU 31
+ Purdue
+32
+ TikTok 33
+ Dartmouth 34
+ UIUC 35
+ Washington 36
+ Humani Labs 37
+ Meta
+Multimodal models and agents have emerged to enable AI systems to learn from and interact with the real world
+more like humans by integrating information across multiple modalities. However, enabling multimodal agents
+to continually acquire useful information from complex, heterogeneous multimodal data remains a significant
+challengeastheymovetowardlong-horizontasksandlifelongsettings. Addressingthischallengerequireseffective
+memory mechanisms that can maintain continuity across sessions, adapt to changing users and environments,
+and refine memory-management policies through accumulated experience. We introduce a two-axis analytical
+framework for multimodal agent memory structured around two key questions: how multimodal information is
+formed and represented (Axis I,Formation and Representation), and how its management adapts with accumulated
+experience (Axis II,Memory Management). Axis I,Formation and Representation, characterizes what information
+is retained and how it is encoded (e.g., modality-specific embeddings, textual and structured records, latent
+and parametric representations) to support subsequent reasoning and action. Axis II,Memory Management,
+distinguishes three tiers: T1 Static Memory reuses fixed memory; T2 Dynamic Memory updates memory through a
+stable policy; and T3 Self-Evolving Memory updates memory through an evolving policy. Based on this framework,
+we synthesize recurring design patterns and derive principles for balancing source fidelity with abstraction,
+maintaining temporal validity and provenance, grounding memory use in recoverable evidence, and evolving
+memory policies over time. Furthermore, we discuss the challenges and potential future directions for the memory
+mechanism of multimodal agents.
+/envel⌢peminghao.guo@rutgers.edu, qjiao@nd.edu, zyye@fudan.edu.cn
+Seeing-Maintaining-Learning/multimodal-agent-memory-evolution
+* Equal first authors; ‡ Core authors; † Corresponding author; § Project organizers.
+arXiv:2610.19366v1  [cs.AI]  14 Oct 2026

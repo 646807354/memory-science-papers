@@ -1,0 +1,80 @@
+{
+  "category": "04_经验反思与程序性记忆",
+  "arxiv": "2402.09727",
+  "short": "ReadAgent",
+  "venue": "ICML 2024",
+  "note": "摘要与原文回看支持长文任务",
+  "priority": "P1",
+  "source": "https://arxiv.org/abs/2402.09727",
+  "attempts": [],
+  "metadata": {
+    "citation_title": [
+      "A Human-Inspired Reading Agent with Gist Memory of Very Long Contexts"
+    ],
+    "citation_author": [
+      "Lee, Kuang-Huei",
+      "Chen, Xinyun",
+      "Furuta, Hiroki",
+      "Canny, John",
+      "Fischer, Ian"
+    ],
+    "citation_date": [
+      "2024/02/15"
+    ],
+    "citation_online_date": [
+      "2024/07/22"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2402.09727"
+    ],
+    "citation_arxiv_id": [
+      "2402.09727"
+    ],
+    "citation_abstract": [
+      "Current Large Language Models (LLMs) are not only limited to some maximum context length, but also are not able to robustly consume long inputs. To address these limitations, we propose ReadAgent, an LLM agent system that increases effective context length up to 20x in our experiments. Inspired by how humans interactively read long documents, we implement ReadAgent as a simple prompting system that uses the advanced language capabilities of LLMs to (1) decide what content to store together in a memory episode, (2) compress those memory episodes into short episodic memories called gist memories, and (3) take actions to look up passages in the original text if ReadAgent needs to remind itself of relevant details to complete a task. We evaluate ReadAgent against baselines using retrieval methods, using the original long contexts, and using the gist memories. These evaluations are performed on three long-document reading comprehension tasks: QuALITY, NarrativeQA, and QMSum. ReadAgent outperforms the baselines on all three tasks while extending the effective context window by 3.5-20x."
+    ]
+  },
+  "title": "A Human-Inspired Reading Agent with Gist Memory of Very Long Contexts",
+  "authors": [
+    "Lee, Kuang-Huei",
+    "Chen, Xinyun",
+    "Furuta, Hiroki",
+    "Canny, John",
+    "Fischer, Ian"
+  ],
+  "date": "2024/02/15",
+  "updated": "2024/07/22",
+  "abstract": "Current Large Language Models (LLMs) are not only limited to some maximum context length, but also are not able to robustly consume long inputs. To address these limitations, we propose ReadAgent, an LLM agent system that increases effective context length up to 20x in our experiments. Inspired by how humans interactively read long documents, we implement ReadAgent as a simple prompting system that uses the advanced language capabilities of LLMs to (1) decide what content to store together in a memory episode, (2) compress those memory episodes into short episodic memories called gist memories, and (3) take actions to look up passages in the original text if ReadAgent needs to remind itself of relevant details to complete a task. We evaluate ReadAgent against baselines using retrieval methods, using the original long contexts, and using the gist memories. These evaluations are performed on three long-document reading comprehension tasks: QuALITY, NarrativeQA, and QMSum. ReadAgent outperforms the baselines on all three tasks while extending the effective context window by 3.5-20x.",
+  "comments": [
+    "Website: <a href=\"https://read-agent.github.io\" rel=\"external noopener nofollow\" class=\"link-external link-https\">this https URL</a>"
+  ],
+  "journal_ref": [],
+  "versions": [
+    "1",
+    "2",
+    "3"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2402.09727",
+  "local_file": "04_经验反思与程序性记忆/2024_ReadAgent_2402.09727.pdf",
+  "status": "已下载并通过PDF解析",
+  "bytes": 603200,
+  "sha256": "02927f6c19de32c4c1eae7beac57ef3dc0fd16851897cae3c6841f16b4e0e873",
+  "pdf_eof": true,
+  "venue_source": "https://arxiv.org/abs/2402.09727",
+  "version_note": "arXiv公开版本；正式发表信息单列，引用前请核对正式版作者和页码",
+  "citation_metrics": null,
+  "pages": 20,
+  "pdf_parse": "通过",
+  "pdf_version_detected": [
+    "2402.09727v3"
+  ],
+  "id": "M031",
+  "translations": [
+    {
+      "provider": "hjfy.top",
+      "path": "翻译/01_hjfy/M031_ReadAgent_hjfy_中文.pdf",
+      "link": "../%E7%BF%BB%E8%AF%91/01_hjfy/M031_ReadAgent_hjfy_%E4%B8%AD%E6%96%87.pdf"
+    }
+  ],
+  "translation_status": "已生成译文PDF"
+}

@@ -1,0 +1,38 @@
+MemOS: A Memory OS for AI System
+Zhiyu Li 1,2,Chenyang Xi 1,Chunyu Li 1,Ding Chen 3,Boyu Chen 1,Shichao Song 1,8,Simin
+Niu1,8,Hanyu W ang 1,8,Jiawei Y ang 1,8,Chen T ang 1,Qingchen Y u 1,9,Jihao Zhao 1,8,
+Y ezhaohui W ang1,Peng Liu 8,Zehao Lin 1,Pengyuan W ang 1,Jiahao Huo 1,Tianyi
+Chen1,10,Kai Chen 1,2,Kehang Li 1,3,Zhen T ao 8,Huayi Lai 1,Hao W u 1,Bo T ang 1,
+Zhengren W ang7,2,Zhaoxin F an 9,Ningyu Zhang 5,Linfeng Zhang 10,Junchi Y an 10,
+Mingchuan Y ang3,T ong Xu 6,W ei Xu 8,Huajun Chen 5,Haofen W ang 4,Hongkang
+Y ang1,2,W entao Zhang 7,†,Zhi-Qin John Xu 10,†,Siheng Chen 10,†,F eiyu Xiong 1,2,†
+1MemT ensor (Shanghai) T echnology Co., Ltd., 2Institute for Advanced Algorithms Research,
+Shanghai, 3Research Institute of China T elecom, 4T ongji University, 5Zhejiang University,
+6University of Science and T echnology of China, 7Peking University, 8Renmin University of
+China, 9Beihang University, 10Shanghai Jiao T ong University
+Abstract
+Large Language Models (LLMs) have become an essential infrastructure for Artificial General
+Intelligence (AGI), yet their lack of well-defined memory management systems hinders the devel-
+opment of long-context reasoning, continual personalization, and knowledge consistency.Existing
+models mainly rely on static parameters and short-lived contextual states, limiting their ability to
+track user preferences or update knowledge over extended periods.While Retrieval-Augmented
+Generation (RAG) introduces external knowledge in plain text, it remains a stateless workaround
+without lifecycle control or integration with persistent representations.Recent work has modeled the
+training and inference cost of LLMs from a memory hierarchy perspective, showing that introducing
+an explicit memory layer between parameter memory and external retrieval can substantially
+reduce these costs by externalizing specific knowledge [1]. Beyond computational efficiency, LLMs
+face broader challenges arising from how information is distributed over time and context, requiring
+systems capable of managing heterogeneous knowledge spanning different temporal scales and
+sources. To address this challenge, we proposeMemOS, a memory operating system that treats
+memory as a manageable system resource. It unifies the representation, scheduling, and evolution
+of plaintext, activation-based, and parameter-level memories, enabling cost-efficient storage and
+retrieval. As the basic unit, a MemCube encapsulates both memory content and metadata such as
+provenance and versioning. MemCubes can be composed, migrated, and fused over time, enabling
+flexible transitions between memory types and bridging retrieval with parameter-based learning.
+MemOSestablishes a memory-centric system framework that brings controllability, plasticity, and
+evolvability to LLMs, laying the foundation for continual learning and personalized modeling.
+Author Legend:†Correspondence
+Project W ebsite:https://memos.openmem.net/
+Code:https://github.com/MemTensor/MemOS
+1
+arXiv:2507.03724v4  [cs.CL]  3 Dec 2025
